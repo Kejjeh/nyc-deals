@@ -2,6 +2,7 @@
 
     python scripts/build.py [--today YYYY-MM-DD] [--season-index PATH_OR_URL]
 
+Also writes docs/links.json, the place_id index the other sites read (deals/links.py).
 Reads data/set_menus.json, data/checks.json and data/rankings.json, plus the
 running Restaurant Week season (if any) from nyc-restaurants' published export.
 Free: no billed call. Prints what was left out and why.
@@ -20,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from deals import store  # noqa: E402
 from deals.model import load_set_menus  # noqa: E402
 from deals.restaurant_week import set_menus_from_season  # noqa: E402
+from deals.links import build_links  # noqa: E402
 from deals.site import build_site, recheck_list_markdown  # noqa: E402
 
 
@@ -57,9 +59,12 @@ def main(argv=None) -> None:
     rankings = store.read_json(store.RANKINGS)["index"] if store.RANKINGS.exists() else {}
     data, report = build_site(menus + rw, store.load_checks(), rankings, args.today)
     store.write_json(store.SITE_DATA, data)
+    links = build_links(rankings, data["deals"])
+    store.LINKS.write_text(json.dumps(links, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     store.RECHECK_LIST.write_text(recheck_list_markdown(report, args.today), encoding="utf-8")
 
     print(f"Built {store.SITE_DATA.relative_to(store.ROOT)} for {args.today}")
+    print(f"Built {store.LINKS.relative_to(store.ROOT)}: {len(links['places'])} restaurants more than one site knows")
     for k, v in sorted(report["counts"].items()):
         print(f"  {k}: {v}")
     for k, v in sorted(dict(rw_skipped).items()):

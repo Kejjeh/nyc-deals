@@ -56,6 +56,11 @@ export function boroughs(deals) {
   return [...new Set(deals.map((d) => d.borough).filter(Boolean))].sort();
 }
 
+/** The Deals a `#place=<place_id>` link asks for: that restaurant's only, or all when none is asked. */
+export function forPlace(deals, placeId) {
+  return placeId ? deals.filter((d) => d.place_id === placeId) : deals;
+}
+
 /** The price line: Deal Price, with any required supplement spelled out. Empty when it would only repeat the price. */
 export function priceLine(d) {
   if (!d.required_supplements && d.courses == null) return "";
@@ -68,7 +73,9 @@ export function priceLine(d) {
 // ---------------------------------------------------------------- browser only
 if (typeof document !== "undefined") {
   const $ = (id) => document.getElementById(id);
-  const state = { meal: "any", day: "any", borough: "any", maxPrice: null, data: null };
+  const state = { meal: "any", day: "any", borough: "any", maxPrice: null, data: null, place: null };
+  // A link from another of the owner's sites opens one restaurant: #place=<place_id> (family.js).
+  const readPlace = () => { state.place = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null; };
   const fmtDate = (s) => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
   function text(tag, cls, value) {
@@ -113,8 +120,13 @@ if (typeof document !== "undefined") {
 
   function render() {
     const today = nycWeekday();
-    const shown = state.data.deals.filter((d) => matches(d, state, today));
+    const shown = forPlace(state.data.deals, state.place).filter((d) => matches(d, state, today));
     $("count").textContent = `${shown.length} of ${state.data.deals.length} Deals`;
+    if (state.place) {
+      const all = document.createElement("a");
+      all.href = "#"; all.textContent = "Show every Deal";
+      $("count").append(" for the restaurant you followed a link to · ", all);
+    }
     $("list").replaceChildren(...shown.map(card));
     $("none").hidden = shown.length > 0 || state.data.deals.length === 0;
     $("empty").hidden = state.data.deals.length > 0;
@@ -141,6 +153,8 @@ if (typeof document !== "undefined") {
     $("day").addEventListener("change", (e) => { state.day = e.target.value; render(); });
     sel.addEventListener("change", (e) => { state.borough = e.target.value; render(); });
     $("max").addEventListener("change", (e) => { state.maxPrice = e.target.value === "any" ? null : Number(e.target.value); render(); });
+    readPlace();
+    addEventListener("hashchange", () => { readPlace(); render(); });
     render();
   }
 

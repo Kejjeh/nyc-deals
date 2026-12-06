@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/checks.json docs/data.json data/recheck_list.md
+          git add data/checks.json docs/data.json docs/links.json data/recheck_list.md
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -m "Weekly recheck $(date -u +%F)"
           git push

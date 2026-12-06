@@ -12,9 +12,11 @@ from __future__ import annotations
 
 from collections import Counter
 
-OMAKASE_URL = "https://kejjeh.github.io/omakase/{list}/"
-NYC_EATS_URL = "https://kejjeh.github.io/nyc-eats/"
-AWARDS_URL = "https://kejjeh.github.io/nyc-restaurants/"
+# Each badge links to its own row on the other site: every site opens `#place=<place_id>`
+# on that restaurant (docs/links.json, ADR 0003).
+OMAKASE_URL = "https://kejjeh.github.io/omakase/{list}/#place={pid}"
+NYC_EATS_URL = "https://kejjeh.github.io/nyc-eats/#place={pid}"
+AWARDS_URL = "https://kejjeh.github.io/nyc-restaurants/#place={pid}"
 
 
 def omakase_badges(rows: list[dict], ratings_cache: dict, list_name: str) -> tuple[dict, dict]:
@@ -31,8 +33,8 @@ def omakase_badges(rows: list[dict], ratings_cache: dict, list_name: str) -> tup
         if not pid:
             report["no place_id"] += 1
             continue
-        badges[pid] = {"site": "Omakase", "label": f"{list_name.capitalize()} list #{i} of {n}",
-                       "url": OMAKASE_URL.format(list=list_name)}
+        badges[pid] = {"site": "Omakase", "key": list_name, "label": f"{list_name.capitalize()} list #{i} of {n}",
+                       "url": OMAKASE_URL.format(list=list_name, pid=pid)}
         report["badges"] += 1
     return badges, dict(report)
 
@@ -44,7 +46,8 @@ def nyc_eats_badges(rows: list[dict]) -> tuple[dict, dict]:
         if not pid.startswith("ChIJ") or r.get("score") is None:
             report["no place_id or score"] += 1
             continue
-        badges[pid] = {"site": "NYC Eats", "label": f"NYC Eats score {r['score']:.2f}", "url": NYC_EATS_URL}
+        badges[pid] = {"site": "NYC Eats", "key": "eats", "label": f"NYC Eats score {r['score']:.2f}",
+                       "url": NYC_EATS_URL.format(pid=pid)}
         report["badges"] += 1
     return badges, dict(report)
 
@@ -65,7 +68,8 @@ def nyc_restaurants_badges(venues: list[dict], top_honor_labels: dict) -> tuple[
         elif not top_honor_labels.get(v["venue_slug"]):
             report["no award"] += 1
         else:
-            badges[pid] = {"site": "NYC award roster", "label": top_honor_labels[v["venue_slug"]], "url": AWARDS_URL}
+            badges[pid] = {"site": "NYC award roster", "key": "roster", "label": top_honor_labels[v["venue_slug"]],
+                           "url": AWARDS_URL.format(pid=pid)}
             report["badges"] += 1
     return badges, dict(report)
 
