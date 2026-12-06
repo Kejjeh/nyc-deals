@@ -8,8 +8,8 @@ A public, year-round list of New York City fixed-price menus that are cheap enou
 
 ```bash
 pip install -r requirements.txt            # pytest only
-python -m pytest -q                        # ~0.3s, offline. Expect: 72 passed
-python scripts/build.py                    # -> docs/data.json + data/recheck_list.md (fetches nyc-restaurants' public season index; free)
+python -m pytest -q                        # ~0.3s, offline. Expect: 79 passed
+python scripts/build.py                    # -> docs/data.json, docs/links.json + data/recheck_list.md (fetches nyc-restaurants' public season index; free)
 python scripts/recheck.py                  # fetch every research Proof page -> data/checks.json (free)
 python scripts/recheck.py --accept ID ...  # owner has checked this Proof page: store it, Checked On = today
 python scripts/build_rankings.py           # -> data/rankings.json from local checkouts of Omakase, NYC Eats, NYC Restaurant Week (free)
@@ -27,11 +27,14 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 | `deals/recheck.py` | Proof page fingerprint and Recheck classification |
 | `deals/freshness.py` | Checked On and the 30-day stale rule |
 | `deals/rankings.py` | Each source -> `{place_id: badge}`; attach badges to Deals (ADR 0002) |
+| `deals/links.py` | `docs/links.json`: the place_id index every site of the family reads (ADR 0003) |
+| `docs/family.js` | Badges from the other sites + `#place=` links. Copied identically into nyc-eats, nyc-restaurants and omakase |
+| `deals/google_ledger.py` | Counts each billed lookup in the Google ledger shared with omakase, nyc-restaurants and nyc-eats |
 | `deals/geo.py` | Neighborhood from coordinates (copied from Omakase; NTA file in `data/geo/`) |
 | `deals/site.py` | Builds the site's data and the Recheck List; counts everything left out |
 | `scripts/*.py` | The commands above |
 | `data/set_menus.json` | **Source of truth**: research Set Menus, each added after the owner checked its Proof |
-| `data/checks.json`, `data/rankings.json`, `data/recheck_list.md`, `docs/data.json` | Generated. Never hand-edit |
+| `data/checks.json`, `data/rankings.json`, `data/recheck_list.md`, `docs/data.json`, `docs/links.json` | Generated. Never hand-edit |
 | `research/Deals_Research_Prompt.md` | The monthly research prompt |
 | `.github/workflows/recheck.yml` | Weekly: recheck, rebuild, commit, update the one "Recheck List" issue |
 
@@ -55,9 +58,9 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 
 ## Before you finish any task
 
-1. `python -m pytest -q` -> `72 passed` (more if you added tests).
+1. `python -m pytest -q` -> `79 passed` (more if you added tests).
 2. `python scripts/build.py` -> exits 0. Read the counts. Out of season, expect `no Restaurant Week season running: 1`.
-3. `git diff --stat` -> only intended files, plus `docs/data.json` and `data/recheck_list.md`.
+3. `git diff --stat` -> only intended files, plus `docs/data.json`, `docs/links.json` and `data/recheck_list.md`.
 
 ## Model routing
 

@@ -49,7 +49,7 @@ def build_site(menus: list[SetMenu], checks: dict, rankings_index: dict, today: 
             "courses": m.courses, "price_per_course": m.price_per_course,
             "borough": area.borough if area else None, "neighborhood": area.name if area else None,
             "proof_url": m.proof_url, "checked_on": checked_on, "source": m.source,
-            "saving_usd": m.saving_usd, "notes": m.notes, "rankings": ranked[m.id],
+            "saving_usd": m.saving_usd, "notes": m.notes, "rankings": ranked[m.id], "place_id": m.place_id,
         })
     deals.sort(key=_sort_key)
     counts["Deals published"] = len(deals)

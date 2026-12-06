@@ -6,7 +6,9 @@
 Billed: about $0.032 per lookup (Places API Text Search, ~$32 per 1,000). Run
 --spend only with the owner's OK for that run (CLAUDE.md). The key is read from
 the GOOGLE_PLACES_KEY environment variable or the gitignored scripts/config.py;
-it is never printed.
+it is never printed. Each call is counted first in the Google ledger shared with
+omakase, nyc-restaurants and nyc-eats (deals/google_ledger.py), which stops a run
+at 950 Text Search Pro calls a month across all of them.
 
 A match counts only when Google's name is close to ours (similarity >= 0.80
 after normalising). Otherwise nothing is stored but a `place_match` note, so a
@@ -28,12 +30,16 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from deals import store  # noqa: E402
+from deals.google_ledger import QuotaExhausted, reserve  # noqa: E402
 from deals.model import load_set_menus  # noqa: E402
 
 COST_PER_LOOKUP = 0.032
 TRUST_THRESHOLD = 0.80
 ENDPOINT = "https://places.googleapis.com/v1/places:searchText"
 FIELDS = "places.id,places.displayName,places.location,places.formattedAddress"
+# The SKU that field mask bills (displayName, location and formattedAddress are Pro fields).
+# Counted in the ledger shared with omakase, nyc-restaurants and nyc-eats before each call.
+SKU = "text_search_pro"
 
 
 def normalise(name: str) -> str:
@@ -70,6 +76,7 @@ def _key() -> str:
 
 
 def search(name: str, address: str, key: str) -> dict | None:
+    reserve([SKU])  # counted before it is sent; at the monthly cap, raises with nothing sent
     body = json.dumps({"textQuery": f"{name}, {address}", "maxResultCount": 1}).encode()
     req = urllib.request.Request(ENDPOINT, data=body, method="POST", headers={
         "Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELDS})
@@ -106,7 +113,12 @@ def main(argv=None) -> None:
     key = _key()
     menus = load_set_menus(store.SET_MENUS)
     for m in todo:
-        fields = decide(m.restaurant, search(m.restaurant, m.address, key))
+        try:
+            place = search(m.restaurant, m.address, key)
+        except QuotaExhausted as e:
+            # Every lookup before this one is already stored; the rest wait for next month.
+            raise SystemExit(f"STOPPED at the monthly cap, nothing sent for {m.restaurant}: {e}")
+        fields = decide(m.restaurant, place)
         for other in menus:  # every Set Menu of the same restaurant gets the same result
             if (other.restaurant, other.address) == (m.restaurant, m.address):
                 store.update_set_menu(store.SET_MENUS, other.id, **fields)

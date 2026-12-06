@@ -32,8 +32,8 @@ def test_nyc_restaurants_shows_the_top_honor_and_skips_venues_without_one():
     labels = {"100-feast": None, "1803-nyc": "Michelin Bib Gourmand"}
     badges, report = nyc_restaurants_badges(venues, labels)
     assert badges == {"ChIJ0yKXaB9awokR6WFqdEE9aBY": {
-        "site": "NYC award roster", "label": "Michelin Bib Gourmand",
-        "url": "https://kejjeh.github.io/nyc-restaurants/"}}
+        "site": "NYC award roster", "key": "roster", "label": "Michelin Bib Gourmand",
+        "url": "https://kejjeh.github.io/nyc-restaurants/#place=ChIJ0yKXaB9awokR6WFqdEE9aBY"}}
     assert report == {"badges": 1, "no award": 1, "no place_id": 1}
 
 

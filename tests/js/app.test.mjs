@@ -1,6 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { boroughs, formatDays, isFresh, matches, money, nycIsoDate, nycWeekday, priceLine } from "../../docs/app.js";
+import { createRequire } from "node:module";
+import { boroughs, forPlace, formatDays, isFresh, matches, money, nycIsoDate, nycWeekday, priceLine } from "../../docs/app.js";
+
+const Family = createRequire(import.meta.url)("../../docs/family.js");
 
 test("days read like a menu", () => {
   assert.equal(formatDays(["mon", "tue", "wed", "thu", "fri"]), "Mon–Fri");
@@ -45,4 +48,42 @@ test("a page not rebuilt for weeks still hides Deals past the window", () => {
   assert.ok(isFresh({ checked_on: "2026-10-23" }, "2026-11-22", 30));   // 30 days: shown
   assert.ok(!isFresh({ checked_on: "2026-10-22" }, "2026-11-22", 30));  // 31 days: hidden
   assert.equal(nycIsoDate(new Date("2026-11-24T03:00:00Z")), "2026-11-23");
+});
+
+test("a #place= link from another site shows that restaurant's Deals only", () => {
+  const deals = [{ id: "a", place_id: "ChIJaaaaaaaaaa" }, { id: "b", place_id: "ChIJbbbbbbbbbb" }, { id: "c", place_id: null }];
+  assert.deepEqual(forPlace(deals, "ChIJbbbbbbbbbb").map((d) => d.id), ["b"]);
+  assert.equal(forPlace(deals, null).length, 3);
+});
+
+test("family.js reads a place_id from the hash and nothing else", () => {
+  assert.equal(Family.placeFromHash("#place=ChIJ0yKXaB9awokR6WFqdEE9aBY"), "ChIJ0yKXaB9awokR6WFqdEE9aBY");
+  assert.equal(Family.placeFromHash("#q=sushi&place=ChIJ0yKXaB9awokR6WFqdEE9aBY"), "ChIJ0yKXaB9awokR6WFqdEE9aBY");
+  assert.equal(Family.placeFromHash("#place=<script>"), null);
+  assert.equal(Family.placeFromHash("#q=sushi"), null);
+  assert.equal(Family.placeFromHash(""), null);
+});
+
+test("family.js badges: other sites only, deep links on the family's origin only", () => {
+  const links = {
+    sites: {
+      eats: { name: "NYC Eats", url: "https://kejjeh.github.io/nyc-eats/#place={place_id}" },
+      roster: { name: "NYC award roster", url: "https://kejjeh.github.io/nyc-restaurants/#place={place_id}" },
+      evil: { name: "Elsewhere", url: "https://example.com/#place={place_id}" },
+    },
+    places: { P1234567890: { eats: "NYC Eats score 4.50", roster: "Michelin star", evil: "x" } },
+  };
+  const got = Family.badgesFor(links, "P1234567890", ["eats"]);
+  assert.deepEqual(got, [{ key: "roster", site: "NYC award roster", label: "Michelin star",
+                           url: "https://kejjeh.github.io/nyc-restaurants/#place=P1234567890" }]);
+  assert.deepEqual(Family.badgesFor(links, "unknown_place", []), []);
+  assert.deepEqual(Family.badgesFor(null, "P1234567890", []), []);
+});
+
+test("family.js: a missing or broken index is null, never an error", async () => {
+  assert.equal(await Family.loadLinks(async () => ({ ok: false })), null);
+  assert.equal(await Family.loadLinks(async () => { throw new Error("offline"); }), null);
+  assert.equal(await Family.loadLinks(async () => ({ ok: true, json: async () => ({ nope: 1 }) })), null);
+  const ok = { sites: {}, places: {} };
+  assert.deepEqual(await Family.loadLinks(async () => ({ ok: true, json: async () => ok })), ok);
 });
