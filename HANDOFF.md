@@ -21,9 +21,19 @@ Added as a second category (ADR 0004). 17 rows for 13 restaurants are in `data/h
 
 Checked and left out: Maison Premiere (its site says the oyster happy hour is not offered), The Lions Bar and Golden HOF (happy hour only as an image), La Nacional (PDF prices can't be matched to items), Paris Cafe (no days), Felice and Fresh Salt (no prices), Mad Dog & Beans (page doesn't say which of its two locations).
 
-Bronx (added later the same day): Royal Fusion, Bronx Alehouse and Suyo Gastrofusion. Suyo also needs `lookup_places.py --spend` (4 lookups in all, about $0.13). Checked and left out in the Bronx: Charlie's Bar & Kitchen and iNine Bistro (times or prices missing from their own pages), The Bronx Public (no times), Hacienda Agave (no times in its PDF), Rosa's at Park (a week-by-week calendar, no prices), Clinton Hall Bronx, Beatstro, City Island Lobster House, Rambling House, An Beal Bocht, Tin Marín, Talavera Cantina, Sobro Garden, Maisonetta and Zero Otto Nove (no happy hour on their sites), Casa Del Mar (its domain is no longer the restaurant's).
+Bronx (added later the same day): Royal Fusion, Bronx Alehouse and Suyo Gastrofusion. Suyo also needs `lookup_places.py --spend` (4 lookups in all, about $0.13). Checked and left out in the Bronx: Charlie's Bar & Kitchen and iNine Bistro (times or prices missing from their own pages), The Bronx Public (no times), Hacienda Agave (no times in its PDF), Clinton Hall Bronx, Beatstro, City Island Lobster House, Rambling House, An Beal Bocht, Talavera Cantina, Sobro Garden, Maisonetta and Zero Otto Nove (no happy hour on their sites), Casa Del Mar (its domain is no longer the restaurant's).
 
-Next: the owner opens each proof_url and runs `python scripts/recheck.py --accept <ids>` (until then the weekly Recheck lists them as "no baseline"). Run `research/Happy_Hours_Research_Prompt.md` monthly for more.
+All 20 were accepted 2026-12-08 (PR 12).
+
+### More happy hours near the owner (2026-12-08, second pass)
+
+The owner lives in the Bronx, is often in Manhattan and sometimes in Brooklyn. Priority: 1) the Bronx, 2) Manhattan near the 1/2/3 or 4/5/6, 3) Brooklyn near the same lines. `scripts/find_happy_hours.py` crawled every NYC Eats restaurant's own site in those areas on the owner's PC (`research/candidates/`: Bronx 34 of 583 sites mention a happy hour, Manhattan within 400 m of a 1/2/3/4/5/6 station 465 of 2,356, Brooklyn 35 of 246). Claude added the ones whose own page gives days, times and prices: 69 rows (Bronx 15 rows for 10 restaurants, Brooklyn 10, Manhattan 44 for 37 restaurants). 66 got place_ids free from NYC Eats; The Rutherford has no building number in NYC Eats.
+
+Rosa's at Park and Tin Marín, left out in the first pass, are in now: their food menu pages carry the happy hour. Bondi Sushi's site states one happy hour for the chain, so each of its 5 Manhattan locations has a row with that note.
+
+Left out this pass: pages that are a dated week-by-week calendar (Wine:30, Mason Jar, Lupe's, Gosuke, Ryan Maguire's, Siena Cafe, Nacho Macho, Seven Sins), no prices (Mezcali, AperiBar, Cafe Luce, Lure Fishbar, Code Red's own times and prices are on two different pages, Sweet Catch, Yukka, Fiorentina), prices only as "$X off" (Handcraft, 5 Napkin, Emily, Bird in Hand), one page for several locations or another city (Olio e Più, Carnegie Diner), unclear price pairing (Mamasushi, Green Room PLG, Del Frisco's Grille). About 150 more Manhattan candidates in `research/candidates/manhattan-123-456.json` were not reviewed yet.
+
+Next: run `python scripts/recheck.py --accept <ids>` for any row whose proof isn't stored yet (on the owner's PC; the cloud can't reach restaurant sites). Run `research/Happy_Hours_Research_Prompt.md` or `find_happy_hours.py` monthly for more.
 
 ## Next, in order
 
