@@ -1,4 +1,175 @@
 {
  "_doc": "Last Recheck of each research Set Menu's Proof page. Written by scripts/recheck.py.",
- "checked": {}
+ "checked": {
+  "becketts-hh": {
+   "url": "https://www.beckettsny.com/menu/",
+   "status": "no baseline",
+   "fingerprint": "0c07b4605c266478",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "becketts-surfside-hh": {
+   "url": "https://www.beckettsny.com/menu/",
+   "status": "no baseline",
+   "fingerprint": "0c07b4605c266478",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "clover-club-hh": {
+   "url": "https://www.cloverclubny.com/happy-hour",
+   "status": "no baseline",
+   "fingerprint": "93dedaf9e6b5e870",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "conwell-golden-hour": {
+   "url": "https://conwellhall.com/app/uploads/2026/03/CCH_Golden-Hour_WEB.pdf",
+   "status": "no baseline",
+   "fingerprint": "ab46f3665038a2c2",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "el-vez-hh": {
+   "url": "https://elveznyc.com/",
+   "status": "no baseline",
+   "fingerprint": "69bd1ae8846585ef",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "el-vez-hh-fri": {
+   "url": "https://elveznyc.com/",
+   "status": "no baseline",
+   "fingerprint": "69bd1ae8846585ef",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "fraunces-tavern-hh": {
+   "url": "https://frauncestavern.com/new-york-fidi-battery-park-downtown-lower-east-side-tribeca-city-hall-south-street-seaport-fraunces-tavern-menus-happy-hour",
+   "status": "no baseline",
+   "fingerprint": "13aed3466f743fa1",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "mermaid-inn-uws-hh": {
+   "url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
+   "status": "no baseline",
+   "fingerprint": "94c821a274f395cd",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "mermaid-inn-uws-hh-mon": {
+   "url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
+   "status": "no baseline",
+   "fingerprint": "94c821a274f395cd",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "mezcali-hh": {
+   "url": "https://www.mezcalinyc.com/menu",
+   "status": "no baseline",
+   "fingerprint": "b13d78b13c491433",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "mezze-on-the-river-hh": {
+   "url": "https://www.mezzeontheriver.com/menu/happy-hour/",
+   "status": "no baseline",
+   "fingerprint": "0b77fd332b7b87e2",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "ms-alice-hh": {
+   "url": "https://www.msalicenyc.com/menu",
+   "status": "no baseline",
+   "fingerprint": "a4d22d788da840de",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "red-hook-lobster-pound-hh": {
+   "url": "https://redhooklobster.getbento.com/menus/",
+   "status": "no baseline",
+   "fingerprint": "8fc94a2c4ec51dba",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "ten-bells-hh": {
+   "url": "https://www.tenbellsbk.com/",
+   "status": "no baseline",
+   "fingerprint": "ffb24a9ae721d389",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "trinity-place-hh": {
+   "url": "https://trinityplacenyc.com/new-york-fidi-trinity-place-bar-and-restaurant-happy-hour-menu",
+   "status": "no baseline",
+   "fingerprint": "2aeca3423f0a0e7c",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "watermark-hh": {
+   "url": "https://www.watermarkny.com/menu/happy-hour/",
+   "status": "no baseline",
+   "fingerprint": "18308c4bb24ecdb0",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  },
+  "watermark-hh-fri": {
+   "url": "https://www.watermarkny.com/menu/happy-hour/",
+   "status": "no baseline",
+   "fingerprint": "18308c4bb24ecdb0",
+   "checked_on": "2026-12-08",
+   "http": 200,
+   "error": null,
+   "last_unchanged_on": null,
+   "last_unchanged_fingerprint": null
+  }
+ }
 }
