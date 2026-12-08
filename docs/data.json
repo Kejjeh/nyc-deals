@@ -1,12 +1,20 @@
 {
- "generated_at": "2026-12-08T03:28:18+00:00",
+ "generated_at": "2026-12-08T03:30:55+00:00",
  "today": "2026-12-08",
  "caps": {
   "lunch": 45,
   "dinner": 75
  },
  "stale_after_days": 30,
- "happy_hour_cap": 10,
+ "happy_hour_prices": {
+  "steps": [
+   10,
+   15,
+   20,
+   25
+  ],
+  "default": 10
+ },
  "deals": [],
  "happy_hours": [
   {

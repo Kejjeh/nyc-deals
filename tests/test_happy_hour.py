@@ -3,7 +3,8 @@
 Before it the site listed only Set Menus, so a $1-oyster happy hour had nowhere to go.
 These tests hold the rules it shares with Deals (Proof on the restaurant's own page,
 30 days to stale, the Recheck List, place_id joins) and the one it adds: at least
-one Offer at or under the $10 Happy Hour Cap (owner decision, 2026-12-08).
+no price cap: every Happy Hour with a published price is listed, and the page filters
+by its cheapest Offer, opening on $10 (owner decision, 2026-12-08, replacing a $10 cap).
 """
 import json
 import sys
@@ -16,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from deals import store  # noqa: E402
-from deals.happy_hour import HAPPY_HOUR_CAP, from_json, happy_hour_verdict, load_happy_hours  # noqa: E402
+from deals.happy_hour import HAPPY_HOUR_DEFAULT_MAX, HAPPY_HOUR_PRICE_STEPS, from_json, happy_hour_verdict, load_happy_hours  # noqa: E402
 from deals.links import build_links  # noqa: E402
 from deals.recheck import Check, Fetched  # noqa: E402
 from deals.site import build_site, recheck_list_markdown  # noqa: E402
@@ -38,13 +39,12 @@ def hh(**kw):
     return from_json(row(**kw))
 
 
-def test_the_cap_is_ten_dollars_and_one_offer_under_it_is_enough():
-    assert HAPPY_HOUR_CAP == 10
+def test_there_is_no_cap_and_the_page_filter_opens_on_ten_dollars():
+    assert (HAPPY_HOUR_PRICE_STEPS, HAPPY_HOUR_DEFAULT_MAX) == ((10, 15, 20, 25), 10)
     two = [{"item": "Cocktail", "price": 14, "kind": "drink"}, {"item": "Oysters, each", "price": 1, "kind": "food"}]
     assert happy_hour_verdict(hh(offers=two)) == (True, "Happy Hour")
-    assert happy_hour_verdict(hh(offers=[{"item": "Wine", "price": 10, "kind": "drink"}]))[0] is True
-    assert happy_hour_verdict(hh(offers=[{"item": "Wine", "price": 11, "kind": "drink"}])) == \
-        (False, "nothing at or under the $10 Happy Hour Cap (cheapest $11)")
+    assert happy_hour_verdict(hh(offers=[{"item": "Martini", "price": 18, "kind": "drink"}])) == (True, "Happy Hour")
+    assert hh(offers=two).cheapest == 1
 
 
 @pytest.mark.parametrize("change, message", [
@@ -96,11 +96,11 @@ def test_the_build_publishes_fresh_happy_hours_cheapest_first_and_counts_the_res
     checks = {"changed": Check("u", "changed", "x", "2026-12-07")}
     index = {"P1": [{"site": "NYC Eats", "key": "eats", "label": "NYC Eats score 4.50", "url": "u"}]}
     data, report = build_site([], checks, index, TODAY, hours)
-    assert [h["id"] for h in data["happy_hours"]] == ["oysters", "beer", "changed"]
-    assert data["happy_hour_cap"] == 10 and data["deals"] == []
+    assert [h["id"] for h in data["happy_hours"]] == ["oysters", "beer", "changed", "pricey"]
+    assert data["happy_hour_prices"] == {"steps": [10, 15, 20, 25], "default": 10} and data["deals"] == []
     assert data["happy_hours"][0]["rankings"][0]["label"] == "NYC Eats score 4.50"
     assert data["happy_hours"][1]["borough"] == "Manhattan"
-    assert report["Happy Hours left out"] == {"nothing at or under the $10 Happy Hour Cap (cheapest $14)": 1}
+    assert report["Happy Hours left out"] == {}
     assert report["not Deals"] == {}
     assert report["stale"] == [("stale", "2026-10-01", "research")]
     md = recheck_list_markdown(report, TODAY)

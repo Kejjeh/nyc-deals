@@ -134,8 +134,11 @@ test("filters: kind, meal, day, now, borough and price on happy hours", () => {
   assert.ok(!matchesHappyHour(hh, { ...any, day: "sat" }, monAt5));
   assert.ok(matchesHappyHour(hh, { ...any, day: "today" }, monAt5));
   assert.ok(!matchesHappyHour(hh, { ...any, borough: "Queens" }, monAt5));
-  assert.ok(matchesHappyHour(hh, { ...any, maxPrice: 10 }, monAt5));
-  assert.ok(!matchesHappyHour({ ...hh, cheapest: 12 }, { ...any, maxPrice: 10 }, monAt5));
+  assert.ok(matchesHappyHour(hh, { ...any, hhMax: 10 }, monAt5));
+  assert.ok(!matchesHappyHour({ ...hh, cheapest: 12 }, { ...any, hhMax: 10 }, monAt5));
+  assert.ok(matchesHappyHour({ ...hh, cheapest: 12 }, { ...any, hhMax: 15 }, monAt5));
+  assert.ok(matchesHappyHour({ ...hh, cheapest: 30 }, { ...any, hhMax: null }, monAt5));  // "Any ($25+)"
+  assert.ok(matchesHappyHour({ ...hh, cheapest: 30 }, { ...any, maxPrice: 10 }, monAt5));  // the set menu price filter doesn't apply
 });
 
 test("set menus hide under Happy hours and under Happy hour now", () => {

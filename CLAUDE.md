@@ -2,7 +2,7 @@
 
 ## What this is
 
-A public, year-round list of New York City fixed-price menus that are cheap enough to count as Deals, and a second list of Happy Hours (ADR 0004). Each Deal and Happy Hour links to the restaurant's own menu as Proof and shows Rankings from the owner's other sites. A static site (`docs/`, GitHub Pages) built from committed JSON by Python 3.13 standard library code. No database, no framework. **Current state: built; no research Deals yet; 20 Happy Hours (16 restaurants, 3 in the Bronx) seeded 2026-12-08, checked by Claude, awaiting the owner's `--accept`.** The site shows Restaurant Week Deals only while a season runs. Read `HANDOFF.md` for what's next. `GLOSSARY.md` is the domain glossary; use its terms exactly (Set Menu, Deal, Deal Cap, Deal Price, Availability, Proof, Discovery Source, Recheck, Checked On, Stale Deal, Recheck List, Ranking, Happy Hour, Offer, Happy Hour Cap).
+A public, year-round list of New York City fixed-price menus that are cheap enough to count as Deals, and a second list of Happy Hours (ADR 0004). Each Deal and Happy Hour links to the restaurant's own menu as Proof and shows Rankings from the owner's other sites. A static site (`docs/`, GitHub Pages) built from committed JSON by Python 3.13 standard library code. No database, no framework. **Current state: built; no research Deals yet; 20 Happy Hours (16 restaurants, 3 in the Bronx) seeded 2026-12-08, checked by Claude, awaiting the owner's `--accept`.** The site shows Restaurant Week Deals only while a season runs. Read `HANDOFF.md` for what's next. `GLOSSARY.md` is the domain glossary; use its terms exactly (Set Menu, Deal, Deal Cap, Deal Price, Availability, Proof, Discovery Source, Recheck, Checked On, Stale Deal, Recheck List, Ranking, Happy Hour, Offer, Cheapest Offer).
 
 ## Commands (all verified from repo root)
 
@@ -25,7 +25,7 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 |---|---|
 | `deals/model.py` | Set Menu record, validation, the Deal test. `DEAL_CAPS` lives here (owner decision) |
 | `deals/restaurant_week.py` | nyc-restaurants season export -> Set Menus (ADR 0001) |
-| `deals/happy_hour.py` | Happy Hour record, validation, the $10 Happy Hour Cap (owner decision, ADR 0004) |
+| `deals/happy_hour.py` | Happy Hour record, validation, the page's price steps (no cap; owner decision, ADR 0004) |
 | `deals/recheck.py` | Proof page fingerprint and Recheck classification |
 | `deals/freshness.py` | Checked On and the 30-day stale rule |
 | `deals/rankings.py` | Each source -> `{place_id: badge}`; attach badges to Deals (ADR 0002) |
@@ -50,7 +50,7 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
   - Proof must be the restaurant's own page;
   - Rankings shown separately, never combined;
   - savings only for Restaurant Week (verified);
-  - (2026-12-08) Happy Hours are a second category in this repo, listed when at least one Offer is $10 or less.
+  - (2026-12-08) Happy Hours are a second category in this repo, every one with a published price is listed (no cap); the page filters by Cheapest Offer at $10/$15/$20/$25/any and opens on $10.
 - **Adding a research Set Menu.** Take a candidate from the research output. The owner opens its proof_url; add the row to `data/set_menus.json`, then run `recheck.py --accept <id>` so the Proof is stored. Then run `match_places.py --write` (free), then `lookup_places.py` for what it couldn't match: dry run first, and `--spend` only with the owner's OK. A Happy Hour is added the same way, to `data/happy_hours.json`.
 - `validate()` refuses a Discovery Source (Eater, Infatuation, Yelp, Google, ...) as proof_url, an http link, unknown fields and duplicate ids. Fix the row; don't loosen the check.
 - **Join key** for Rankings is the Google place_id, never the name (ADR 0002). The build prints Deals with no place_id and Deals with no Ranking.
