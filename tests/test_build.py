@@ -74,3 +74,11 @@ def test_stale_restaurant_week_deals_are_not_sent_to_accept():
     md = recheck_list_markdown(report, TODAY)
     assert report["stale"] and report["stale"][0][2] == "restaurant_week"
     assert "Nothing to accept" in md and "--accept" not in md
+
+
+def test_the_map_gets_coordinates_and_an_unknown_one_stays_null():
+    """The map places rows by lat/lng; a missing coordinate must stay null, not become 0 (a dot off Africa)."""
+    data, _ = build_site([m("here", lat=40.7216049, lng=-73.99561), m("nowhere", lat=None, lng=None)], {}, {}, TODAY)
+    rows = {d["id"]: d for d in data["deals"]}
+    assert (rows["here"]["lat"], rows["here"]["lng"]) == (40.7216, -73.99561)
+    assert (rows["nowhere"]["lat"], rows["nowhere"]["lng"]) == (None, None)

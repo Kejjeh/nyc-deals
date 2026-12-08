@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:30:30+00:00",
+ "generated_at": "2026-12-08T23:53:29+00:00",
  "today": "2026-12-08",
  "caps": {
   "lunch": 45,
@@ -56,7 +56,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJv5QvLQddwokR8sH0Q-NHt5Q"
     }
    ],
-   "place_id": "ChIJv5QvLQddwokR8sH0Q-NHt5Q"
+   "place_id": "ChIJv5QvLQddwokR8sH0Q-NHt5Q",
+   "lat": 40.7047,
+   "lng": -73.92383
   },
   {
    "id": "winnie-said-hh",
@@ -105,7 +107,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ_9ZUyyL3wokRF5YMg_0kzg0"
     }
    ],
-   "place_id": "ChIJ_9ZUyyL3wokRF5YMg_0kzg0"
+   "place_id": "ChIJ_9ZUyyL3wokRF5YMg_0kzg0",
+   "lat": 40.82225,
+   "lng": -73.95001
   },
   {
    "id": "blue-fin-hh",
@@ -177,7 +181,9 @@
      "url": "https://kejjeh.github.io/nyc-restaurants/#place=ChIJzz-PyFVYwokRwp5z0KduYls"
     }
    ],
-   "place_id": "ChIJzz-PyFVYwokRwp5z0KduYls"
+   "place_id": "ChIJzz-PyFVYwokRwp5z0KduYls",
+   "lat": 40.75938,
+   "lng": -73.98533
   },
   {
    "id": "blue-fin-hh-late",
@@ -249,7 +255,9 @@
      "url": "https://kejjeh.github.io/nyc-restaurants/#place=ChIJzz-PyFVYwokRwp5z0KduYls"
     }
    ],
-   "place_id": "ChIJzz-PyFVYwokRwp5z0KduYls"
+   "place_id": "ChIJzz-PyFVYwokRwp5z0KduYls",
+   "lat": 40.75938,
+   "lng": -73.98533
   },
   {
    "id": "bobo-hh",
@@ -295,7 +303,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJn6dnQpRZwokRqXNiYx0ZzLw"
     }
    ],
-   "place_id": "ChIJn6dnQpRZwokRqXNiYx0ZzLw"
+   "place_id": "ChIJn6dnQpRZwokRqXNiYx0ZzLw",
+   "lat": 40.73446,
+   "lng": -74.00263
   },
   {
    "id": "cathedrale-hh",
@@ -350,7 +360,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJJZKgh3JZwokRceJLj_PM7IY"
     }
    ],
-   "place_id": "ChIJJZKgh3JZwokRceJLj_PM7IY"
+   "place_id": "ChIJJZKgh3JZwokRceJLj_PM7IY",
+   "lat": 40.73153,
+   "lng": -73.9892
   },
   {
    "id": "conwell-golden-hour",
@@ -392,7 +404,9 @@
    "checked_on": "2026-12-07",
    "notes": "Called Golden Hour.",
    "rankings": [],
-   "place_id": "ChIJgTMBOPtbwokR1Y0sSidhvqI"
+   "place_id": "ChIJgTMBOPtbwokR1Y0sSidhvqI",
+   "lat": 40.70544,
+   "lng": -74.00914
   },
   {
    "id": "home-bx-steak-hh",
@@ -480,7 +494,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ4V1lvjHzwokRind0ISFkC-w"
     }
    ],
-   "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w"
+   "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w",
+   "lat": 40.88472,
+   "lng": -73.89989
   },
   {
    "id": "home-bx-steak-hh-tue",
@@ -565,7 +581,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ4V1lvjHzwokRind0ISFkC-w"
     }
    ],
-   "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w"
+   "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w",
+   "lat": 40.88472,
+   "lng": -73.89989
   },
   {
    "id": "jack-and-charlies-118-hh",
@@ -611,7 +629,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJt4VcYsZZwokRYEw3XwUJP_I"
     }
    ],
-   "place_id": "ChIJt4VcYsZZwokRYEw3XwUJP_I"
+   "place_id": "ChIJt4VcYsZZwokRYEw3XwUJP_I",
+   "lat": 40.73851,
+   "lng": -74.00209
   },
   {
    "id": "ocean-prime-nyc-hh",
@@ -651,7 +671,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJE8UCHflYwokRYNnt69kYmrQ"
     }
    ],
-   "place_id": "ChIJE8UCHflYwokRYNnt69kYmrQ"
+   "place_id": "ChIJE8UCHflYwokRYNnt69kYmrQ",
+   "lat": 40.76173,
+   "lng": -73.98063
   },
   {
    "id": "saint-hh",
@@ -695,7 +717,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ6atD-WRZwokRULgcZ4TWin8"
     }
    ],
-   "place_id": "ChIJ6atD-WRZwokRULgcZ4TWin8"
+   "place_id": "ChIJ6atD-WRZwokRULgcZ4TWin8",
+   "lat": 40.7287,
+   "lng": -73.98725
   },
   {
    "id": "strange-delight-hh",
@@ -733,7 +757,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJSZ__agBbwokRFqNZkOBfbsk"
     }
    ],
-   "place_id": "ChIJSZ__agBbwokRFqNZkOBfbsk"
+   "place_id": "ChIJSZ__agBbwokRFqNZkOBfbsk",
+   "lat": 40.68736,
+   "lng": -73.976
   },
   {
    "id": "mino-brasserie-hh",
@@ -782,7 +808,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJh0Elkf1ZwokRrFXIVkSPvKU"
     }
    ],
-   "place_id": "ChIJh0Elkf1ZwokRrFXIVkSPvKU"
+   "place_id": "ChIJh0Elkf1ZwokRrFXIVkSPvKU",
+   "lat": 40.73779,
+   "lng": -74.00162
   },
   {
    "id": "st-tropez-west-village-hh",
@@ -841,7 +869,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJo9tLC5VZwokR9t8kMnIACK0"
     }
    ],
-   "place_id": "ChIJo9tLC5VZwokR9t8kMnIACK0"
+   "place_id": "ChIJo9tLC5VZwokR9t8kMnIACK0",
+   "lat": 40.73705,
+   "lng": -74.0039
   },
   {
    "id": "arden-hh",
@@ -917,7 +947,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJZ4ItFoVbwokRHlQHjgwVqsk"
     }
    ],
-   "place_id": "ChIJZ4ItFoVbwokRHlQHjgwVqsk"
+   "place_id": "ChIJZ4ItFoVbwokRHlQHjgwVqsk",
+   "lat": 40.67169,
+   "lng": -73.95774
   },
   {
    "id": "lelabar-hh",
@@ -978,7 +1010,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ5X5PM-1ZwokRqc7NcYmU65M"
     }
    ],
-   "place_id": "ChIJ5X5PM-1ZwokRqc7NcYmU65M"
+   "place_id": "ChIJ5X5PM-1ZwokRqc7NcYmU65M",
+   "lat": 40.73038,
+   "lng": -74.00655
   },
   {
    "id": "file-gumbo-bar-hh",
@@ -1027,7 +1061,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJTeT7fTxbwokRdPDRDrqWjyM"
     }
    ],
-   "place_id": "ChIJTeT7fTxbwokRdPDRDrqWjyM"
+   "place_id": "ChIJTeT7fTxbwokRdPDRDrqWjyM",
+   "lat": 40.71849,
+   "lng": -74.00484
   },
   {
    "id": "becketts-hh",
@@ -1103,7 +1139,9 @@
    "checked_on": "2026-12-07",
    "notes": "Draft excludes Guinness and Asahi.",
    "rankings": [],
-   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4"
+   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4",
+   "lat": 40.70413,
+   "lng": -74.01034
   },
   {
    "id": "chavelas-hh",
@@ -1162,7 +1200,9 @@
      "url": "https://kejjeh.github.io/nyc-restaurants/#place=ChIJJ5J8yJ9bwokRjpOkpYgii5k"
     }
    ],
-   "place_id": "ChIJJ5J8yJ9bwokRjpOkpYgii5k"
+   "place_id": "ChIJJ5J8yJ9bwokRjpOkpYgii5k",
+   "lat": 40.67346,
+   "lng": -73.95722
   },
   {
    "id": "flame-bronx-hh",
@@ -1216,7 +1256,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJPXS0R73zwokRWl5P4-BsJ7w"
     }
    ],
-   "place_id": "ChIJPXS0R73zwokRWl5P4-BsJ7w"
+   "place_id": "ChIJPXS0R73zwokRWl5P4-BsJ7w",
+   "lat": 40.88274,
+   "lng": -73.90156
   },
   {
    "id": "royal-fusion-hh",
@@ -1265,7 +1307,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJQyZvJMeLwokRdAS7RdX3sKQ"
     }
    ],
-   "place_id": "ChIJQyZvJMeLwokRdAS7RdX3sKQ"
+   "place_id": "ChIJQyZvJMeLwokRdAS7RdX3sKQ",
+   "lat": 40.83711,
+   "lng": -73.83447
   },
   {
    "id": "suyo-gastrofusion-hh",
@@ -1313,7 +1357,9 @@
    "checked_on": "2026-12-07",
    "notes": "$2 off all draft beers.",
    "rankings": [],
-   "place_id": "ChIJvRXKoD70wokRgXaViMBas0Q"
+   "place_id": "ChIJvRXKoD70wokRgXaViMBas0Q",
+   "lat": 40.8406,
+   "lng": -73.91825
   },
   {
    "id": "mermaid-inn-uws-hh",
@@ -1378,7 +1424,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJd7KhRQBZwokR7dweqs5pnec"
     }
    ],
-   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec"
+   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec",
+   "lat": 40.77978,
+   "lng": -73.97687
   },
   {
    "id": "mermaid-inn-uws-hh-mon",
@@ -1438,7 +1486,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJd7KhRQBZwokR7dweqs5pnec"
     }
    ],
-   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec"
+   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec",
+   "lat": 40.77978,
+   "lng": -73.97687
   },
   {
    "id": "amelias-hh",
@@ -1497,7 +1547,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJl8lNGklZwokR74ZlsWi3uoY"
     }
    ],
-   "place_id": "ChIJl8lNGklZwokR74ZlsWi3uoY"
+   "place_id": "ChIJl8lNGklZwokR74ZlsWi3uoY",
+   "lat": 40.74498,
+   "lng": -73.98318
   },
   {
    "id": "benares-tribeca-hh",
@@ -1548,7 +1600,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ6e4q1BhawokRWWDyNSiQ4yo"
     }
    ],
-   "place_id": "ChIJ6e4q1BhawokRWWDyNSiQ4yo"
+   "place_id": "ChIJ6e4q1BhawokRWWDyNSiQ4yo",
+   "lat": 40.71415,
+   "lng": -74.00921
   },
   {
    "id": "bondi-sushi-grand-central-hh",
@@ -1587,7 +1641,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJO-U0bxJZwokRDWdwHFLEsj4"
     }
    ],
-   "place_id": "ChIJO-U0bxJZwokRDWdwHFLEsj4"
+   "place_id": "ChIJO-U0bxJZwokRDWdwHFLEsj4",
+   "lat": 40.75237,
+   "lng": -73.9815
   },
   {
    "id": "bondi-sushi-nomad-hh",
@@ -1626,7 +1682,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJBxKYEqZZwokR1-EW0_lSSUs"
     }
    ],
-   "place_id": "ChIJBxKYEqZZwokR1-EW0_lSSUs"
+   "place_id": "ChIJBxKYEqZZwokR1-EW0_lSSUs",
+   "lat": 40.74477,
+   "lng": -73.9878
   },
   {
    "id": "bondi-sushi-tribeca-hh",
@@ -1665,7 +1723,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJV0nkRolbwokR1xFkYW5BCNc"
     }
    ],
-   "place_id": "ChIJV0nkRolbwokR1xFkYW5BCNc"
+   "place_id": "ChIJV0nkRolbwokR1xFkYW5BCNc",
+   "lat": 40.71517,
+   "lng": -74.01097
   },
   {
    "id": "bondi-sushi-ues-hh",
@@ -1704,7 +1764,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ02NSt55ZwokRVjivTKtQWc8"
     }
    ],
-   "place_id": "ChIJ02NSt55ZwokRVjivTKtQWc8"
+   "place_id": "ChIJ02NSt55ZwokRVjivTKtQWc8",
+   "lat": 40.76653,
+   "lng": -73.9632
   },
   {
    "id": "bondi-sushi-uws-hh",
@@ -1743,7 +1805,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJU6NNZcBZwokRwDFLapDiSDs"
     }
    ],
-   "place_id": "ChIJU6NNZcBZwokRwDFLapDiSDs"
+   "place_id": "ChIJU6NNZcBZwokRwDFLapDiSDs",
+   "lat": 40.77732,
+   "lng": -73.98181
   },
   {
    "id": "carib-soul-bk-hh",
@@ -1785,7 +1849,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJQf-K2qZbwokRDcKVp-mM5Ig"
     }
    ],
-   "place_id": "ChIJQf-K2qZbwokRDcKVp-mM5Ig"
+   "place_id": "ChIJQf-K2qZbwokRDcKVp-mM5Ig",
+   "lat": 40.67832,
+   "lng": -73.96414
   },
   {
    "id": "clover-club-hh",
@@ -1839,7 +1905,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJD1nl_lBawokRmefauQpPr7Q"
     }
    ],
-   "place_id": "ChIJD1nl_lBawokRmefauQpPr7Q"
+   "place_id": "ChIJD1nl_lBawokRmefauQpPr7Q",
+   "lat": 40.68459,
+   "lng": -73.99214
   },
   {
    "id": "drips-hh",
@@ -1900,7 +1968,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ15sUaMHzwokRjLSPxsMekxo"
     }
    ],
-   "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo"
+   "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo",
+   "lat": 40.90347,
+   "lng": -73.85096
   },
   {
    "id": "drips-hh-fri",
@@ -1960,7 +2030,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ15sUaMHzwokRjLSPxsMekxo"
     }
    ],
-   "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo"
+   "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo",
+   "lat": 40.90347,
+   "lng": -73.85096
   },
   {
    "id": "eccolo-hh",
@@ -2020,7 +2092,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJLw4CvMJZwokRvHDNjvd2gDM"
     }
    ],
-   "place_id": "ChIJLw4CvMJZwokRvHDNjvd2gDM"
+   "place_id": "ChIJLw4CvMJZwokRvHDNjvd2gDM",
+   "lat": 40.76153,
+   "lng": -73.9877
   },
   {
    "id": "emmy-squared-ues-hh",
@@ -2075,7 +2149,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJo3ImdCVZwokReFP7Bc1M4ag"
     }
    ],
-   "place_id": "ChIJo3ImdCVZwokReFP7Bc1M4ag"
+   "place_id": "ChIJo3ImdCVZwokReFP7Bc1M4ag",
+   "lat": 40.77559,
+   "lng": -73.95661
   },
   {
    "id": "foursome-hh",
@@ -2119,7 +2195,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJpwziPABZwokRSbS8krTax2s"
     }
    ],
-   "place_id": "ChIJpwziPABZwokRSbS8krTax2s"
+   "place_id": "ChIJpwziPABZwokRSbS8krTax2s",
+   "lat": 40.73233,
+   "lng": -74.00222
   },
   {
    "id": "greyz-bistro-hh",
@@ -2166,7 +2244,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJfbMdAOhbwokRAFMM9nVXAW8"
     }
    ],
-   "place_id": "ChIJfbMdAOhbwokRAFMM9nVXAW8"
+   "place_id": "ChIJfbMdAOhbwokRAFMM9nVXAW8",
+   "lat": 40.67124,
+   "lng": -73.93954
   },
   {
    "id": "hard-rock-cafe-times-square-hh",
@@ -2220,7 +2300,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJh3tl5lRYwokRtY1QuaZADu0"
     }
    ],
-   "place_id": "ChIJh3tl5lRYwokRtY1QuaZADu0"
+   "place_id": "ChIJh3tl5lRYwokRtY1QuaZADu0",
+   "lat": 40.75709,
+   "lng": -73.98659
   },
   {
    "id": "hey-thai-hh",
@@ -2269,7 +2351,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJJU3qKzRbwokRbfw1WrUWIJ4"
     }
    ],
-   "place_id": "ChIJJU3qKzRbwokRbfw1WrUWIJ4"
+   "place_id": "ChIJJU3qKzRbwokRbfw1WrUWIJ4",
+   "lat": 40.70736,
+   "lng": -74.00521
   },
   {
    "id": "hey-thai-hh-weekend",
@@ -2315,7 +2399,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJJU3qKzRbwokRbfw1WrUWIJ4"
     }
    ],
-   "place_id": "ChIJJU3qKzRbwokRbfw1WrUWIJ4"
+   "place_id": "ChIJJU3qKzRbwokRbfw1WrUWIJ4",
+   "lat": 40.70736,
+   "lng": -74.00521
   },
   {
    "id": "ilios-taverna-hh",
@@ -2364,7 +2450,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJXZTlKgCLwokRBdRdeKb1dSw"
     }
    ],
-   "place_id": "ChIJXZTlKgCLwokRBdRdeKb1dSw"
+   "place_id": "ChIJXZTlKgCLwokRBdRdeKb1dSw",
+   "lat": 40.8441,
+   "lng": -73.83018
   },
   {
    "id": "la-parisienne-hh",
@@ -2408,7 +2496,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJt1KQKxhawokRujL-AUeoW-Y"
     }
    ],
-   "place_id": "ChIJt1KQKxhawokRujL-AUeoW-Y"
+   "place_id": "ChIJt1KQKxhawokRujL-AUeoW-Y",
+   "lat": 40.70959,
+   "lng": -74.00936
   },
   {
    "id": "marsanne-hh-bar",
@@ -2463,7 +2553,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJvUrPybtZwokRLpRG-xjwExQ"
     }
    ],
-   "place_id": "ChIJvUrPybtZwokRLpRG-xjwExQ"
+   "place_id": "ChIJvUrPybtZwokRLpRG-xjwExQ",
+   "lat": 40.74462,
+   "lng": -73.99923
   },
   {
    "id": "marsanne-hh-dining-room",
@@ -2518,7 +2610,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJvUrPybtZwokRLpRG-xjwExQ"
     }
    ],
-   "place_id": "ChIJvUrPybtZwokRLpRG-xjwExQ"
+   "place_id": "ChIJvUrPybtZwokRLpRG-xjwExQ",
+   "lat": 40.74462,
+   "lng": -73.99923
   },
   {
    "id": "pepe-rosso-hh",
@@ -2559,7 +2653,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ1YPD7o1ZwokRovclLvtvx8M"
     }
    ],
-   "place_id": "ChIJ1YPD7o1ZwokRovclLvtvx8M"
+   "place_id": "ChIJ1YPD7o1ZwokRovclLvtvx8M",
+   "lat": 40.7279,
+   "lng": -74.00132
   },
   {
    "id": "playa-bettys-hh",
@@ -2615,7 +2711,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJK5VpoYlYwokRzzsrtQ0hmOM"
     }
    ],
-   "place_id": "ChIJK5VpoYlYwokRzzsrtQ0hmOM"
+   "place_id": "ChIJK5VpoYlYwokRzzsrtQ0hmOM",
+   "lat": 40.78085,
+   "lng": -73.98034
   },
   {
    "id": "playoffs-sport-lounge-hh",
@@ -2669,7 +2767,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJBSmBtZfzwokRBFWXpuSb0q0"
     }
    ],
-   "place_id": "ChIJBSmBtZfzwokRBFWXpuSb0q0"
+   "place_id": "ChIJBSmBtZfzwokRBFWXpuSb0q0",
+   "lat": 40.8807,
+   "lng": -73.90262
   },
   {
    "id": "radio-restaurant-hh",
@@ -2718,7 +2818,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJq6rqPh_0wokRYx9DPUPrCJs"
     }
    ],
-   "place_id": "ChIJq6rqPh_0wokRYx9DPUPrCJs"
+   "place_id": "ChIJq6rqPh_0wokRYx9DPUPrCJs",
+   "lat": 40.84753,
+   "lng": -73.93146
   },
   {
    "id": "red-hook-lobster-pound-hh",
@@ -2777,7 +2879,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJXXhKdopawokRo9I9ZkB7GP0"
     }
    ],
-   "place_id": "ChIJXXhKdopawokRo9I9ZkB7GP0"
+   "place_id": "ChIJXXhKdopawokRo9I9ZkB7GP0",
+   "lat": 40.67984,
+   "lng": -74.01037
   },
   {
    "id": "rosas-at-park-hh",
@@ -2839,7 +2943,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJgfSTonj1wokRA3vK2Lzo04Q"
     }
    ],
-   "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q"
+   "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q",
+   "lat": 40.81285,
+   "lng": -73.92831
   },
   {
    "id": "rosas-at-park-hh-all-day",
@@ -2900,7 +3006,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJgfSTonj1wokRA3vK2Lzo04Q"
     }
    ],
-   "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q"
+   "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q",
+   "lat": 40.81285,
+   "lng": -73.92831
   },
   {
    "id": "sixpoint-brookfield-hh",
@@ -2940,7 +3048,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJZ1KaswNbwokRCY_J4jUoVgo"
     }
    ],
-   "place_id": "ChIJZ1KaswNbwokRCY_J4jUoVgo"
+   "place_id": "ChIJZ1KaswNbwokRCY_J4jUoVgo",
+   "lat": 40.71121,
+   "lng": -74.01561
   },
   {
    "id": "sylvias-hh",
@@ -3000,7 +3110,9 @@
      "url": "https://kejjeh.github.io/nyc-restaurants/#place=ChIJb8Xw0wz2wokRXhp1-HSLvkI"
     }
    ],
-   "place_id": "ChIJb8Xw0wz2wokRXhp1-HSLvkI"
+   "place_id": "ChIJb8Xw0wz2wokRXhp1-HSLvkI",
+   "lat": 40.80864,
+   "lng": -73.94448
   },
   {
    "id": "the-clam-hh",
@@ -3048,7 +3160,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJlbeHNO1ZwokRMmA4nr55vBw"
     }
    ],
-   "place_id": "ChIJlbeHNO1ZwokRMmA4nr55vBw"
+   "place_id": "ChIJlbeHNO1ZwokRMmA4nr55vBw",
+   "lat": 40.73032,
+   "lng": -74.00657
   },
   {
    "id": "the-heights-hh",
@@ -3097,7 +3211,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJMS6bmjv2wokRgIfSoY9u1gw"
     }
    ],
-   "place_id": "ChIJMS6bmjv2wokRgIfSoY9u1gw"
+   "place_id": "ChIJMS6bmjv2wokRgIfSoY9u1gw",
+   "lat": 40.80517,
+   "lng": -73.96631
   },
   {
    "id": "the-heights-hh-late",
@@ -3148,7 +3264,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJMS6bmjv2wokRgIfSoY9u1gw"
     }
    ],
-   "place_id": "ChIJMS6bmjv2wokRgIfSoY9u1gw"
+   "place_id": "ChIJMS6bmjv2wokRgIfSoY9u1gw",
+   "lat": 40.80517,
+   "lng": -73.96631
   },
   {
    "id": "the-heights-hh-weekend",
@@ -3194,7 +3312,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJMS6bmjv2wokRgIfSoY9u1gw"
     }
    ],
-   "place_id": "ChIJMS6bmjv2wokRgIfSoY9u1gw"
+   "place_id": "ChIJMS6bmjv2wokRgIfSoY9u1gw",
+   "lat": 40.80517,
+   "lng": -73.96631
   },
   {
    "id": "the-wolfe-hh",
@@ -3238,7 +3358,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ7bVx_8RZwokR1CtZHxbP4vg"
     }
    ],
-   "place_id": "ChIJ7bVx_8RZwokR1CtZHxbP4vg"
+   "place_id": "ChIJ7bVx_8RZwokR1CtZHxbP4vg",
+   "lat": 40.78402,
+   "lng": -73.97749
   },
   {
    "id": "tin-marin-tapas-hh-fri",
@@ -3288,7 +3410,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJnRjrrr7zwokRc6Uo6E8DI7s"
     }
    ],
-   "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s"
+   "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s",
+   "lat": 40.88704,
+   "lng": -73.90685
   },
   {
    "id": "tin-marin-tapas-hh-mon-thu",
@@ -3341,7 +3465,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJnRjrrr7zwokRc6Uo6E8DI7s"
     }
    ],
-   "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s"
+   "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s",
+   "lat": 40.88704,
+   "lng": -73.90685
   },
   {
    "id": "tutt-heights-cafe-hh",
@@ -3395,7 +3521,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJAQAsDTdawokRbXcJnQ55gBM"
     }
    ],
-   "place_id": "ChIJAQAsDTdawokRbXcJnQ55gBM"
+   "place_id": "ChIJAQAsDTdawokRbXcJnQ55gBM",
+   "lat": 40.70021,
+   "lng": -73.99332
   },
   {
    "id": "velvet-room-hh",
@@ -3449,7 +3577,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJxeHdPCVdwokRe_xaKbxRZ7U"
     }
    ],
-   "place_id": "ChIJxeHdPCVdwokRe_xaKbxRZ7U"
+   "place_id": "ChIJxeHdPCVdwokRe_xaKbxRZ7U",
+   "lat": 40.66585,
+   "lng": -73.92016
   },
   {
    "id": "trinity-place-hh",
@@ -3513,7 +3643,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ4_AAQhdawokRzbYlVLyzKlk"
     }
    ],
-   "place_id": "ChIJ4_AAQhdawokRzbYlVLyzKlk"
+   "place_id": "ChIJ4_AAQhdawokRzbYlVLyzKlk",
+   "lat": 40.70888,
+   "lng": -74.01143
   },
   {
    "id": "arco-cafe-hh",
@@ -3562,7 +3694,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJNfE4QST2wokRtTDtM2zYwls"
     }
    ],
-   "place_id": "ChIJNfE4QST2wokRtTDtM2zYwls"
+   "place_id": "ChIJNfE4QST2wokRtTDtM2zYwls",
+   "lat": 40.79872,
+   "lng": -73.96718
   },
   {
    "id": "arte-cafe-hh",
@@ -3628,7 +3762,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJHb3iwItYwokRqWQr8-yMXzg"
     }
    ],
-   "place_id": "ChIJHb3iwItYwokRqWQr8-yMXzg"
+   "place_id": "ChIJHb3iwItYwokRqWQr8-yMXzg",
+   "lat": 40.77814,
+   "lng": -73.97882
   },
   {
    "id": "bills-bar-burger-downtown-hh",
@@ -3677,7 +3813,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJBXCQjxBawokRrxEiP2Idp8U"
     }
    ],
-   "place_id": "ChIJBXCQjxBawokRrxEiP2Idp8U"
+   "place_id": "ChIJBXCQjxBawokRrxEiP2Idp8U",
+   "lat": 40.70936,
+   "lng": -74.01418
   },
   {
    "id": "black-forest-brooklyn-hh",
@@ -3716,7 +3854,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ8WoPpbFbwokRIzqmB9MYQm4"
     }
    ],
-   "place_id": "ChIJ8WoPpbFbwokRIzqmB9MYQm4"
+   "place_id": "ChIJ8WoPpbFbwokRIzqmB9MYQm4",
+   "lat": 40.68676,
+   "lng": -73.9751
   },
   {
    "id": "black-forest-smith-st-hh",
@@ -3755,7 +3895,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJV2vKuVFawokRhpb9MS8Dljg"
     }
    ],
-   "place_id": "ChIJV2vKuVFawokRhpb9MS8Dljg"
+   "place_id": "ChIJV2vKuVFawokRhpb9MS8Dljg",
+   "lat": 40.68563,
+   "lng": -73.991
   },
   {
    "id": "cafe-maud-east-village-hh",
@@ -3806,7 +3948,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ09yg-llZwokRKAgp0jg6TCU"
     }
    ],
-   "place_id": "ChIJ09yg-llZwokRKAgp0jg6TCU"
+   "place_id": "ChIJ09yg-llZwokRKAgp0jg6TCU",
+   "lat": 40.72867,
+   "lng": -73.98739
   },
   {
    "id": "cha-cha-tang-hh",
@@ -3860,7 +4004,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJteQQa4RZwokRxrQRw-hpCqI"
     }
    ],
-   "place_id": "ChIJteQQa4RZwokRxrQRw-hpCqI"
+   "place_id": "ChIJteQQa4RZwokRxrQRw-hpCqI",
+   "lat": 40.72903,
+   "lng": -74.00281
   },
   {
    "id": "croton-reservoir-tavern-hh",
@@ -3914,7 +4060,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGT9P4qpZwokRCvqefHD-rTE"
     }
    ],
-   "place_id": "ChIJGT9P4qpZwokRCvqefHD-rTE"
+   "place_id": "ChIJGT9P4qpZwokRCvqefHD-rTE",
+   "lat": 40.7537,
+   "lng": -73.98583
   },
   {
    "id": "dos-caminos-lexington-hh",
@@ -3968,7 +4116,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJa-TVwLZZwokRmS6lmOgg0p4"
     }
    ],
-   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4"
+   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
+   "lat": 40.75423,
+   "lng": -73.97428
   },
   {
    "id": "dos-caminos-lexington-hh-late",
@@ -4022,7 +4172,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJa-TVwLZZwokRmS6lmOgg0p4"
     }
    ],
-   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4"
+   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
+   "lat": 40.75423,
+   "lng": -73.97428
   },
   {
    "id": "dos-caminos-lexington-hh-sat",
@@ -4072,7 +4224,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJa-TVwLZZwokRmS6lmOgg0p4"
     }
    ],
-   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4"
+   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
+   "lat": 40.75423,
+   "lng": -73.97428
   },
   {
    "id": "emmetts-on-grove-hh",
@@ -4127,7 +4281,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJIUmWODtZwokRc33t3aurFco"
     }
    ],
-   "place_id": "ChIJIUmWODtZwokRc33t3aurFco"
+   "place_id": "ChIJIUmWODtZwokRc33t3aurFco",
+   "lat": 40.73292,
+   "lng": -74.00451
   },
   {
    "id": "emporio-hh",
@@ -4188,7 +4344,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJh1RcUY9ZwokRBdN4jArsv20"
     }
    ],
-   "place_id": "ChIJh1RcUY9ZwokRBdN4jArsv20"
+   "place_id": "ChIJh1RcUY9ZwokRBdN4jArsv20",
+   "lat": 40.72263,
+   "lng": -73.99529
   },
   {
    "id": "fogo-de-chao-brooklyn-hh",
@@ -4236,7 +4394,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJpzhgZ_ZbwokRZfnZ0DQkpVg"
     }
    ],
-   "place_id": "ChIJpzhgZ_ZbwokRZfnZ0DQkpVg"
+   "place_id": "ChIJpzhgZ_ZbwokRZfnZ0DQkpVg",
+   "lat": 40.69134,
+   "lng": -73.98251
   },
   {
    "id": "fogo-de-chao-wtc-hh",
@@ -4284,7 +4444,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJh4dG-7JbwokRxmnHUUnscBQ"
     }
    ],
-   "place_id": "ChIJh4dG-7JbwokRxmnHUUnscBQ"
+   "place_id": "ChIJh4dG-7JbwokRxmnHUUnscBQ",
+   "lat": 40.71092,
+   "lng": -74.01169
   },
   {
    "id": "il-mulino-prime-hh",
@@ -4339,7 +4501,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJeTgmC4tZwokR1Q4cZET_PQ8"
     }
    ],
-   "place_id": "ChIJeTgmC4tZwokR1Q4cZET_PQ8"
+   "place_id": "ChIJeTgmC4tZwokR1Q4cZET_PQ8",
+   "lat": 40.7222,
+   "lng": -74.00377
   },
   {
    "id": "il-mulino-prime-hh-late",
@@ -4394,7 +4558,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJeTgmC4tZwokR1Q4cZET_PQ8"
     }
    ],
-   "place_id": "ChIJeTgmC4tZwokR1Q4cZET_PQ8"
+   "place_id": "ChIJeTgmC4tZwokR1Q4cZET_PQ8",
+   "lat": 40.7222,
+   "lng": -74.00377
   },
   {
    "id": "il-mulino-prime-hh-weekend",
@@ -4446,7 +4612,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJeTgmC4tZwokR1Q4cZET_PQ8"
     }
    ],
-   "place_id": "ChIJeTgmC4tZwokR1Q4cZET_PQ8"
+   "place_id": "ChIJeTgmC4tZwokR1Q4cZET_PQ8",
+   "lat": 40.7222,
+   "lng": -74.00377
   },
   {
    "id": "judy-zs-hh",
@@ -4488,7 +4656,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJqYfcXz5ZwokRBU0xHJdmJBk"
     }
    ],
-   "place_id": "ChIJqYfcXz5ZwokRBU0xHJdmJBk"
+   "place_id": "ChIJqYfcXz5ZwokRBU0xHJdmJBk",
+   "lat": 40.7297,
+   "lng": -74.00482
   },
   {
    "id": "judy-zs-hh-mon",
@@ -4528,7 +4698,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJqYfcXz5ZwokRBU0xHJdmJBk"
     }
    ],
-   "place_id": "ChIJqYfcXz5ZwokRBU0xHJdmJBk"
+   "place_id": "ChIJqYfcXz5ZwokRBU0xHJdmJBk",
+   "lat": 40.7297,
+   "lng": -74.00482
   },
   {
    "id": "kingsbridge-social-club-hh",
@@ -4582,7 +4754,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJL0e13bzzwokRulAKSvMY5rw"
     }
    ],
-   "place_id": "ChIJL0e13bzzwokRulAKSvMY5rw"
+   "place_id": "ChIJL0e13bzzwokRulAKSvMY5rw",
+   "lat": 40.88458,
+   "lng": -73.902
   },
   {
    "id": "leyla-hh",
@@ -4648,7 +4822,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJs50sSzRZwokRovm03SrTL2g"
     }
    ],
-   "place_id": "ChIJs50sSzRZwokRovm03SrTL2g"
+   "place_id": "ChIJs50sSzRZwokRovm03SrTL2g",
+   "lat": 40.77877,
+   "lng": -73.97839
   },
   {
    "id": "lithos-hh",
@@ -4707,7 +4883,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ4abcLXNbwokRVjkolmXB4TM"
     }
    ],
-   "place_id": "ChIJ4abcLXNbwokRVjkolmXB4TM"
+   "place_id": "ChIJ4abcLXNbwokRVjkolmXB4TM",
+   "lat": 40.70574,
+   "lng": -74.00515
   },
   {
    "id": "mad-dog-and-beans-fidi-hh",
@@ -4760,7 +4938,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJM_yFLxRawokR4OUO3XdR5Yw"
     }
    ],
-   "place_id": "ChIJM_yFLxRawokR4OUO3XdR5Yw"
+   "place_id": "ChIJM_yFLxRawokR4OUO3XdR5Yw",
+   "lat": 40.70425,
+   "lng": -74.01035
   },
   {
    "id": "mezze-on-the-river-hh",
@@ -4807,7 +4987,9 @@
    "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [],
-   "place_id": "ChIJySoGRqBbwokRjQ3Z2U3Ben4"
+   "place_id": "ChIJySoGRqBbwokRjQ3Z2U3Ben4",
+   "lat": 40.71133,
+   "lng": -74.01789
   },
   {
    "id": "ribalta-hh",
@@ -4862,7 +5044,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJybOUCJlZwokRxiXBjbhX-iA"
     }
    ],
-   "place_id": "ChIJybOUCJlZwokRxiXBjbhX-iA"
+   "place_id": "ChIJybOUCJlZwokRxiXBjbhX-iA",
+   "lat": 40.73328,
+   "lng": -73.99156
   },
   {
    "id": "table-87-atlantic-hh",
@@ -4917,7 +5101,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJN0LWs0VawokRlblPt3vRdBU"
     }
    ],
-   "place_id": "ChIJN0LWs0VawokRlblPt3vRdBU"
+   "place_id": "ChIJN0LWs0VawokRlblPt3vRdBU",
+   "lat": 40.69133,
+   "lng": -73.9973
   },
   {
    "id": "the-rutherford-hh",
@@ -4966,7 +5152,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ_SRPqI1ZwokRcBVTMGsnBLE"
     }
    ],
-   "place_id": "ChIJ_SRPqI1ZwokRcBVTMGsnBLE"
+   "place_id": "ChIJ_SRPqI1ZwokRcBVTMGsnBLE",
+   "lat": 40.75147,
+   "lng": -73.99346
   },
   {
    "id": "toast-125-hh",
@@ -5007,7 +5195,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJbVAZC2r2wokRaRaEKh56x8U"
     }
    ],
-   "place_id": "ChIJbVAZC2r2wokRaRaEKh56x8U"
+   "place_id": "ChIJbVAZC2r2wokRaRaEKh56x8U",
+   "lat": 40.81477,
+   "lng": -73.95935
   },
   {
    "id": "zen-ramen-sushi-hh",
@@ -5054,7 +5244,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJwWtKCKxZwokRVZw2bMXkmyU"
     }
    ],
-   "place_id": "ChIJwWtKCKxZwokRVZw2bMXkmyU"
+   "place_id": "ChIJwWtKCKxZwokRVZw2bMXkmyU",
+   "lat": 40.75176,
+   "lng": -73.98898
   },
   {
    "id": "amavi-hh-fri",
@@ -5094,7 +5286,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGRcU1_hZwokRmXh6_I7-4Bg"
     }
    ],
-   "place_id": "ChIJGRcU1_hZwokRmXh6_I7-4Bg"
+   "place_id": "ChIJGRcU1_hZwokRmXh6_I7-4Bg",
+   "lat": 40.74934,
+   "lng": -73.98311
   },
   {
    "id": "amavi-hh-mon-wed",
@@ -5136,7 +5330,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGRcU1_hZwokRmXh6_I7-4Bg"
     }
    ],
-   "place_id": "ChIJGRcU1_hZwokRmXh6_I7-4Bg"
+   "place_id": "ChIJGRcU1_hZwokRmXh6_I7-4Bg",
+   "lat": 40.74934,
+   "lng": -73.98311
   },
   {
    "id": "amavi-hh-thu",
@@ -5176,7 +5372,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGRcU1_hZwokRmXh6_I7-4Bg"
     }
    ],
-   "place_id": "ChIJGRcU1_hZwokRmXh6_I7-4Bg"
+   "place_id": "ChIJGRcU1_hZwokRmXh6_I7-4Bg",
+   "lat": 40.74934,
+   "lng": -73.98311
   },
   {
    "id": "avenida-hh",
@@ -5230,7 +5428,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJM8DJ2k1ZwokRcmw3Vm5HuiU"
     }
    ],
-   "place_id": "ChIJM8DJ2k1ZwokRcmw3Vm5HuiU"
+   "place_id": "ChIJM8DJ2k1ZwokRcmw3Vm5HuiU",
+   "lat": 40.75179,
+   "lng": -73.99319
   },
   {
    "id": "becketts-surfside-hh",
@@ -5264,7 +5464,9 @@
    "checked_on": "2026-12-07",
    "notes": "Surfside Happy Hour, all day.",
    "rankings": [],
-   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4"
+   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4",
+   "lat": 40.70413,
+   "lng": -74.01034
   },
   {
    "id": "bierhaus-nyc-hh",
@@ -5312,7 +5514,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJKeZ6jQJZwokRZit5kTgxqgc"
     }
    ],
-   "place_id": "ChIJKeZ6jQJZwokRZit5kTgxqgc"
+   "place_id": "ChIJKeZ6jQJZwokRZit5kTgxqgc",
+   "lat": 40.75253,
+   "lng": -73.97339
   },
   {
    "id": "bijans-hh",
@@ -5356,7 +5560,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ9dhbu01awokRdKfkixsK10w"
     }
    ],
-   "place_id": "ChIJ9dhbu01awokRdKfkixsK10w"
+   "place_id": "ChIJ9dhbu01awokRdKfkixsK10w",
+   "lat": 40.68797,
+   "lng": -73.98671
   },
   {
    "id": "el-vez-hh",
@@ -5434,7 +5640,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJUSnLnRtawokRvxs34iq8GpQ"
     }
    ],
-   "place_id": "ChIJUSnLnRtawokRvxs34iq8GpQ"
+   "place_id": "ChIJUSnLnRtawokRvxs34iq8GpQ",
+   "lat": 40.71475,
+   "lng": -74.01555
   },
   {
    "id": "el-vez-hh-fri",
@@ -5509,7 +5717,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJUSnLnRtawokRvxs34iq8GpQ"
     }
    ],
-   "place_id": "ChIJUSnLnRtawokRvxs34iq8GpQ"
+   "place_id": "ChIJUSnLnRtawokRvxs34iq8GpQ",
+   "lat": 40.71475,
+   "lng": -74.01555
   },
   {
    "id": "fraunces-tavern-hh",
@@ -5563,7 +5773,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJn-PPbBRawokR3o5lQeBaB_w"
     }
    ],
-   "place_id": "ChIJn-PPbBRawokR3o5lQeBaB_w"
+   "place_id": "ChIJn-PPbBRawokR3o5lQeBaB_w",
+   "lat": 40.70342,
+   "lng": -74.01136
   },
   {
    "id": "leles-roman-hh",
@@ -5604,7 +5816,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ__CJJwJbwokRj_bp4d16M5I"
     }
    ],
-   "place_id": "ChIJ__CJJwJbwokRj_bp4d16M5I"
+   "place_id": "ChIJ__CJJwJbwokRj_bp4d16M5I",
+   "lat": 40.68788,
+   "lng": -73.98384
   },
   {
    "id": "metate-hh",
@@ -5663,7 +5877,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJY4egG7_zwokRzfCjNkCrQAI"
     }
    ],
-   "place_id": "ChIJY4egG7_zwokRzfCjNkCrQAI"
+   "place_id": "ChIJY4egG7_zwokRzfCjNkCrQAI",
+   "lat": 40.88608,
+   "lng": -73.91002
   },
   {
    "id": "mezcali-hh",
@@ -5747,7 +5963,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJA12lvtpbwokRx1g73PPypIM"
     }
    ],
-   "place_id": "ChIJA12lvtpbwokRx1g73PPypIM"
+   "place_id": "ChIJA12lvtpbwokRx1g73PPypIM",
+   "lat": 40.70745,
+   "lng": -74.00747
   },
   {
    "id": "nonono-hh",
@@ -5801,7 +6019,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJB1doqRxZwokRsfCIrgphnFM"
     }
    ],
-   "place_id": "ChIJB1doqRxZwokRsfCIrgphnFM"
+   "place_id": "ChIJB1doqRxZwokRsfCIrgphnFM",
+   "lat": 40.74546,
+   "lng": -73.98485
   },
   {
    "id": "odd-sister-hh",
@@ -5850,7 +6070,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJfzH7GylZwokRsEDAJ1psdZ8"
     }
    ],
-   "place_id": "ChIJfzH7GylZwokRsEDAJ1psdZ8"
+   "place_id": "ChIJfzH7GylZwokRsEDAJ1psdZ8",
+   "lat": 40.72166,
+   "lng": -74.00134
   },
   {
    "id": "ponty-bistro-hh",
@@ -5906,7 +6128,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJNYJPTHf2wokRhjM4dcIZnE4"
     }
    ],
-   "place_id": "ChIJNYJPTHf2wokRhjM4dcIZnE4"
+   "place_id": "ChIJNYJPTHf2wokRhjM4dcIZnE4",
+   "lat": 40.8176,
+   "lng": -73.94158
   },
   {
    "id": "song-e-napule-west-village-hh",
@@ -5957,7 +6181,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ04qK9Y1ZwokRgw_VSJz_lAY"
     }
    ],
-   "place_id": "ChIJ04qK9Y1ZwokRgw_VSJz_lAY"
+   "place_id": "ChIJ04qK9Y1ZwokRgw_VSJz_lAY",
+   "lat": 40.72792,
+   "lng": -74.00141
   },
   {
    "id": "tao-uptown-hh",
@@ -6016,7 +6242,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJh3qVsvpYwokRVtJoHuKeQ3M"
     }
    ],
-   "place_id": "ChIJh3qVsvpYwokRVtJoHuKeQ3M"
+   "place_id": "ChIJh3qVsvpYwokRVtJoHuKeQ3M",
+   "lat": 40.76266,
+   "lng": -73.97144
   },
   {
    "id": "the-bar-downstairs-hh",
@@ -6070,7 +6298,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ8-Y8XgBZwokRoUtBlS4Vse4"
     }
    ],
-   "place_id": "ChIJ8-Y8XgBZwokRoUtBlS4Vse4"
+   "place_id": "ChIJ8-Y8XgBZwokRoUtBlS4Vse4",
+   "lat": 40.75286,
+   "lng": -73.98103
   },
   {
    "id": "xochitl-boerum-hill-hh",
@@ -6109,7 +6339,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJMaQBUh5bwokRd9F4CxLCQt0"
     }
    ],
-   "place_id": "ChIJMaQBUh5bwokRd9F4CxLCQt0"
+   "place_id": "ChIJMaQBUh5bwokRd9F4CxLCQt0",
+   "lat": 40.68574,
+   "lng": -73.99135
   },
   {
    "id": "belli-hh",
@@ -6160,7 +6392,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJnf_8xaRbwokRN3PJjLF565w"
     }
    ],
-   "place_id": "ChIJnf_8xaRbwokRN3PJjLF565w"
+   "place_id": "ChIJnf_8xaRbwokRN3PJjLF565w",
+   "lat": 40.68327,
+   "lng": -73.96654
   },
   {
    "id": "bueno-hh",
@@ -6231,7 +6465,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJpWtEEplbwokRvjBYpu4ZxVc"
     }
    ],
-   "place_id": "ChIJpWtEEplbwokRvjBYpu4ZxVc"
+   "place_id": "ChIJpWtEEplbwokRvjBYpu4ZxVc",
+   "lat": 40.70605,
+   "lng": -74.01101
   },
   {
    "id": "double-knot-hh",
@@ -6272,7 +6508,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJrcP9l6hZwokRzqFjNPPWXzw"
     }
    ],
-   "place_id": "ChIJrcP9l6hZwokRzqFjNPPWXzw"
+   "place_id": "ChIJrcP9l6hZwokRzqFjNPPWXzw",
+   "lat": 40.75994,
+   "lng": -73.98212
   },
   {
    "id": "hi-life-hh",
@@ -6326,7 +6564,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJyTJKxYVYwokR6Xgqq38yAi4"
     }
    ],
-   "place_id": "ChIJyTJKxYVYwokR6Xgqq38yAi4"
+   "place_id": "ChIJyTJKxYVYwokR6Xgqq38yAi4",
+   "lat": 40.78556,
+   "lng": -73.97631
   },
   {
    "id": "hi-life-hh-weekend",
@@ -6377,7 +6617,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJyTJKxYVYwokR6Xgqq38yAi4"
     }
    ],
-   "place_id": "ChIJyTJKxYVYwokR6Xgqq38yAi4"
+   "place_id": "ChIJyTJKxYVYwokR6Xgqq38yAi4",
+   "lat": 40.78556,
+   "lng": -73.97631
   },
   {
    "id": "left-bank-hh",
@@ -6431,7 +6673,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ2aQaQ71ZwokRGVCIEQ2345w"
     }
    ],
-   "place_id": "ChIJ2aQaQ71ZwokRGVCIEQ2345w"
+   "place_id": "ChIJ2aQaQ71ZwokRGVCIEQ2345w",
+   "lat": 40.73515,
+   "lng": -74.00678
   },
   {
    "id": "left-bank-hh-weekend",
@@ -6482,7 +6726,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ2aQaQ71ZwokRGVCIEQ2345w"
     }
    ],
-   "place_id": "ChIJ2aQaQ71ZwokRGVCIEQ2345w"
+   "place_id": "ChIJ2aQaQ71ZwokRGVCIEQ2345w",
+   "lat": 40.73515,
+   "lng": -74.00678
   },
   {
    "id": "lucky-tiger-hh",
@@ -6536,7 +6782,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJL8gCanlbwokRuOv6QWomh8A"
     }
    ],
-   "place_id": "ChIJL8gCanlbwokRuOv6QWomh8A"
+   "place_id": "ChIJL8gCanlbwokRuOv6QWomh8A",
+   "lat": 40.70351,
+   "lng": -74.01077
   },
   {
    "id": "lucky-tiger-hh-late",
@@ -6590,7 +6838,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJL8gCanlbwokRuOv6QWomh8A"
     }
    ],
-   "place_id": "ChIJL8gCanlbwokRuOv6QWomh8A"
+   "place_id": "ChIJL8gCanlbwokRuOv6QWomh8A",
+   "lat": 40.70351,
+   "lng": -74.01077
   },
   {
    "id": "lulla-hh",
@@ -6641,7 +6891,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJvTLKIr9ZwokRIBsYYKUY2DU"
     }
    ],
-   "place_id": "ChIJvTLKIr9ZwokRIBsYYKUY2DU"
+   "place_id": "ChIJvTLKIr9ZwokRIBsYYKUY2DU",
+   "lat": 40.74411,
+   "lng": -73.99299
   },
   {
    "id": "watermark-hh",
@@ -6694,7 +6946,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ7ek7qdRbwokRt3sVsitU9r4"
     }
    ],
-   "place_id": "ChIJ7ek7qdRbwokRt3sVsitU9r4"
+   "place_id": "ChIJ7ek7qdRbwokRt3sVsitU9r4",
+   "lat": 40.70452,
+   "lng": -74.00312
   },
   {
    "id": "watermark-hh-fri",
@@ -6744,7 +6998,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ7ek7qdRbwokRt3sVsitU9r4"
     }
    ],
-   "place_id": "ChIJ7ek7qdRbwokRt3sVsitU9r4"
+   "place_id": "ChIJ7ek7qdRbwokRt3sVsitU9r4",
+   "lat": 40.70452,
+   "lng": -74.00312
   },
   {
    "id": "420-bar-lounge-hh-fri",
@@ -6784,7 +7040,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJhcJN3sn1wokR0cb1UfxrGvQ"
     }
    ],
-   "place_id": "ChIJhcJN3sn1wokR0cb1UfxrGvQ"
+   "place_id": "ChIJhcJN3sn1wokR0cb1UfxrGvQ",
+   "lat": 40.86136,
+   "lng": -73.92002
   },
   {
    "id": "420-bar-lounge-hh-sat",
@@ -6824,7 +7082,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJhcJN3sn1wokR0cb1UfxrGvQ"
     }
    ],
-   "place_id": "ChIJhcJN3sn1wokR0cb1UfxrGvQ"
+   "place_id": "ChIJhcJN3sn1wokR0cb1UfxrGvQ",
+   "lat": 40.86136,
+   "lng": -73.92002
   },
   {
    "id": "420-bar-lounge-hh-thu",
@@ -6864,7 +7124,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJhcJN3sn1wokR0cb1UfxrGvQ"
     }
    ],
-   "place_id": "ChIJhcJN3sn1wokR0cb1UfxrGvQ"
+   "place_id": "ChIJhcJN3sn1wokR0cb1UfxrGvQ",
+   "lat": 40.86136,
+   "lng": -73.92002
   },
   {
    "id": "laccolade-hh",
@@ -6902,7 +7164,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ1VhVNalZwokRaEDR4BORVlE"
     }
    ],
-   "place_id": "ChIJ1VhVNalZwokRaEDR4BORVlE"
+   "place_id": "ChIJ1VhVNalZwokRaEDR4BORVlE",
+   "lat": 40.73248,
+   "lng": -74.00395
   },
   {
    "id": "boni-and-mott-hh",
@@ -6947,7 +7211,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJBaTaUQBZwokRydDB5iH3PY8"
     }
    ],
-   "place_id": "ChIJBaTaUQBZwokRydDB5iH3PY8"
+   "place_id": "ChIJBaTaUQBZwokRydDB5iH3PY8",
+   "lat": 40.72268,
+   "lng": -73.99494
   },
   {
    "id": "brine-chelsea-hh",
@@ -6988,7 +7254,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ24O_KxpZwokR16TkToGS2a0"
     }
    ],
-   "place_id": "ChIJ24O_KxpZwokR16TkToGS2a0"
+   "place_id": "ChIJ24O_KxpZwokR16TkToGS2a0",
+   "lat": 40.74056,
+   "lng": -74.00161
   },
   {
    "id": "bronx-alehouse-hh",
@@ -7037,7 +7305,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ55NROaPzwokRN3XI3TLJty4"
     }
    ],
-   "place_id": "ChIJ55NROaPzwokRN3XI3TLJty4"
+   "place_id": "ChIJ55NROaPzwokRN3XI3TLJty4",
+   "lat": 40.88463,
+   "lng": -73.8997
   },
   {
    "id": "coopers-hh",
@@ -7074,7 +7344,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGSGOWZtZwokRlIEcbFo4FjE"
     }
    ],
-   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE"
+   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
+   "lat": 40.72698,
+   "lng": -73.98906
   },
   {
    "id": "coopers-hh-thu-fri",
@@ -7110,7 +7382,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGSGOWZtZwokRlIEcbFo4FjE"
     }
    ],
-   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE"
+   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
+   "lat": 40.72698,
+   "lng": -73.98906
   },
   {
    "id": "ms-alice-hh",
@@ -7174,7 +7448,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJi0n_G39ZwokRNBBYQQzlbxI"
     }
    ],
-   "place_id": "ChIJi0n_G39ZwokRNBBYQQzlbxI"
+   "place_id": "ChIJi0n_G39ZwokRNBBYQQzlbxI",
+   "lat": 40.72032,
+   "lng": -73.98946
   },
   {
    "id": "sarabeths-uws-hh",
@@ -7215,7 +7491,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJJWjnqYhYwokRXKDyQj71TzA"
     }
    ],
-   "place_id": "ChIJJWjnqYhYwokRXKDyQj71TzA"
+   "place_id": "ChIJJWjnqYhYwokRXKDyQj71TzA",
+   "lat": 40.78388,
+   "lng": -73.97742
   },
   {
    "id": "sempre-oggi-hh",
@@ -7268,7 +7546,9 @@
      "url": "https://kejjeh.github.io/nyc-restaurants/#place=ChIJ25ryEZ5ZwokRNUaYyZc52_8"
     }
    ],
-   "place_id": "ChIJ25ryEZ5ZwokRNUaYyZc52_8"
+   "place_id": "ChIJ25ryEZ5ZwokRNUaYyZc52_8",
+   "lat": 40.78028,
+   "lng": -73.97989
   },
   {
    "id": "smithfield-hall-hh",
@@ -7306,7 +7586,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJkzk9I6VZwokRJpievwzdRu0"
     }
    ],
-   "place_id": "ChIJkzk9I6VZwokRJpievwzdRu0"
+   "place_id": "ChIJkzk9I6VZwokRJpievwzdRu0",
+   "lat": 40.74473,
+   "lng": -73.99354
   },
   {
    "id": "the-shakespeare-hh",
@@ -7360,7 +7642,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJI7jw2ABZwokR_N3wkrCRL0A"
     }
    ],
-   "place_id": "ChIJI7jw2ABZwokR_N3wkrCRL0A"
+   "place_id": "ChIJI7jw2ABZwokR_N3wkrCRL0A",
+   "lat": 40.75047,
+   "lng": -73.98026
   },
   {
    "id": "dollys-hh",
@@ -7404,7 +7688,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGxgc_lZYwokRZUwtia280Uo"
     }
    ],
-   "place_id": "ChIJGxgc_lZYwokRZUwtia280Uo"
+   "place_id": "ChIJGxgc_lZYwokRZUwtia280Uo",
+   "lat": 40.76294,
+   "lng": -73.9863
   },
   {
    "id": "la-voglia-hh",
@@ -7445,7 +7731,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ2Z_EuD9ZwokRB_t-ovxEzxI"
     }
    ],
-   "place_id": "ChIJ2Z_EuD9ZwokRB_t-ovxEzxI"
+   "place_id": "ChIJ2Z_EuD9ZwokRB_t-ovxEzxI",
+   "lat": 40.78267,
+   "lng": -73.95086
   },
   {
    "id": "leonetta-hh",
@@ -7494,7 +7782,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ9yGlMQBZwokRoPZF09LClXc"
     }
    ],
-   "place_id": "ChIJ9yGlMQBZwokRoPZF09LClXc"
+   "place_id": "ChIJ9yGlMQBZwokRoPZF09LClXc",
+   "lat": 40.74453,
+   "lng": -73.98084
   },
   {
    "id": "leonetta-hh-sun",
@@ -7539,7 +7829,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ9yGlMQBZwokRoPZF09LClXc"
     }
    ],
-   "place_id": "ChIJ9yGlMQBZwokRoPZF09LClXc"
+   "place_id": "ChIJ9yGlMQBZwokRoPZF09LClXc",
+   "lat": 40.74453,
+   "lng": -73.98084
   },
   {
    "id": "planta-nomad-hh",
@@ -7578,7 +7870,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJj_rijkZZwokRpTRkbMwBRXk"
     }
    ],
-   "place_id": "ChIJj_rijkZZwokRpTRkbMwBRXk"
+   "place_id": "ChIJj_rijkZZwokRpTRkbMwBRXk",
+   "lat": 40.74445,
+   "lng": -73.98831
   },
   {
    "id": "planta-nomad-hh-late",
@@ -7618,7 +7912,9 @@
      "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJj_rijkZZwokRpTRkbMwBRXk"
     }
    ],
-   "place_id": "ChIJj_rijkZZwokRpTRkbMwBRXk"
+   "place_id": "ChIJj_rijkZZwokRpTRkbMwBRXk",
+   "lat": 40.74445,
+   "lng": -73.98831
   }
  ]
 }

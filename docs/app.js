@@ -136,10 +136,53 @@ export function offersLine(h) {
   return h.offers.map((o) => `${o.item} ${money(o.price)}`).join(" · ");
 }
 
+// ---------------------------------------------------------------- Map
+// Leaflet and the subway layer load only when the map is first opened (docs/vendor, docs/subway.json).
+
+/** Rows the map can place: both coordinates known. A null coordinate is unknown, never 0,0. */
+export function onMap(rows) {
+  return rows.filter((r) => Number.isFinite(r.lat) && Number.isFinite(r.lng));
+}
+
+/** The lines the "Subway" choice asks for: "all", "123456" (the 1/2/3 and 4/5/6) or "off". */
+export const SUBWAY_CHOICES = { all: null, "123456": ["1", "2", "3", "4", "5", "6"], off: [] };
+
+/** The subway layer for a choice: the lines drawn and the stations shown, each station keeping only
+ * the chosen routes. Routes are display names, so the S shuttles share one label. */
+export function subwayLayer(subway, choice) {
+  const only = SUBWAY_CHOICES[choice];
+  if (!subway || (only && only.length === 0)) return { lines: [], stations: [] };
+  const keep = (r) => !only || only.includes(r);
+  const name = (r) => (subway.routes[r] ? subway.routes[r].name : r);
+  const lines = subway.lines.filter((l) => keep(l.route)).map((l) => ({ ...l, color: subway.routes[l.route]?.color || "#808183" }));
+  const stations = [];
+  for (const s of subway.stations) {
+    const routes = s.routes.filter(keep);
+    if (routes.length) stations.push({ ...s, label: [...new Set(routes.map(name))].join(" ") });
+  }
+  return { lines, stations };
+}
+
+/** A map popup's text: name, price, when, and what's on offer. */
+export function popupText(row) {
+  if (row.offers) {
+    return { title: row.restaurant, price: `Happy hour from ${money(row.cheapest)}`,
+      when: `${formatDays(row.days)}, ${windowText(row)}${row.where ? ` · ${row.where}` : ""}`, detail: offersLine(row) };
+  }
+  return { title: row.restaurant, price: `${row.meal[0].toUpperCase() + row.meal.slice(1)} set menu ${money(row.deal_price)}`,
+    when: formatDays(row.days), detail: priceLine(row) };
+}
+
 // ---------------------------------------------------------------- browser only
 if (typeof document !== "undefined") {
   const $ = (id) => document.getElementById(id);
-  const state = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, hhMax: 10, data: null, place: null, family: null };
+  const state = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, hhMax: 10, data: null, place: null, family: null,
+    view: "list", subway: "all" };
+  const VIEW_KEY = "nyc-deals.view", SUBWAY_KEY = "nyc-deals.subway";
+  try {
+    if (localStorage.getItem(VIEW_KEY) === "map") state.view = "map";
+    if (localStorage.getItem(SUBWAY_KEY) in SUBWAY_CHOICES) state.subway = localStorage.getItem(SUBWAY_KEY);
+  } catch { /* storage blocked: defaults */ }
   // A link from another of the owner's sites opens one restaurant: #place=<place_id> (family.js).
   const readPlace = () => { state.place = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null; };
   const fmtDate = (s) => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
@@ -219,6 +262,125 @@ if (typeof document !== "undefined") {
     return li;
   }
 
+  // ---------------------------------------------------------------- map (Leaflet, loaded on first open)
+  const LEAFLET = "vendor/leaflet-1.9.4/";
+  const NYC = [[40.70, -74.02], [40.88, -73.86]];
+  const map = { ready: null, L: null, m: null, tiles: null, places: null, subway: null, subwayData: null, drawnSubway: null, fitKey: null, me: null };
+
+  function loadLeaflet() {
+    if (map.ready) return map.ready;
+    const css = document.createElement("link");
+    css.rel = "stylesheet"; css.href = LEAFLET + "leaflet.css";
+    document.head.append(css);
+    const js = new Promise((ok, fail) => {
+      const tag = document.createElement("script");
+      tag.src = LEAFLET + "leaflet.js"; tag.onload = ok; tag.onerror = () => fail(new Error("leaflet"));
+      document.head.append(tag);
+    });
+    const subway = fetch("subway.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    map.ready = Promise.all([js, subway]).then(([, sub]) => { map.subwayData = sub; setUpMap(); });
+    return map.ready;
+  }
+
+  function dark() {
+    const t = document.documentElement.dataset.theme;
+    return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+
+  function setUpMap() {
+    const L = (map.L = globalThis.L);
+    const m = (map.m = L.map("map", { zoomControl: true, attributionControl: true }).fitBounds(NYC));
+    m.createPane("subway").style.zIndex = 350;   // under the restaurants (overlayPane is 400)
+    map.tiles = L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark() ? "dark_all" : "light_all"}/{z}/{x}/{y}{r}.png`, {
+      subdomains: "abc", maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a> · Subway: MTA',
+    }).addTo(m);
+    map.subway = L.layerGroup().addTo(m);
+    map.places = L.featureGroup().addTo(m);
+    m.on("zoomend", () => drawSubway());
+    m.on("locationfound", (e) => {
+      if (map.me) map.me.remove();
+      map.me = L.circleMarker(e.latlng, { radius: 7, color: "#fff", weight: 2, fillColor: "#2a7de1", fillOpacity: 1 }).addTo(m);
+      $("near-me").disabled = false;
+    });
+    m.on("locationerror", () => { $("near-me").disabled = false; $("map-note").textContent = "Your location isn't available. Check the browser's permission for this site."; });
+  }
+
+  function drawSubway() {
+    const L = map.L;
+    const zoom = map.m.getZoom();
+    const key = `${state.subway}|${zoom >= 13}`;
+    if (map.drawnSubway === key) return;
+    map.drawnSubway = key;
+    map.subway.clearLayers();
+    const { lines, stations } = subwayLayer(map.subwayData, state.subway);
+    for (const l of lines) L.polyline(l.path, { pane: "subway", color: l.color, weight: 3, opacity: 0.85, interactive: false }).addTo(map.subway);
+    if (zoom < 13) return;   // stations only when close enough to read them
+    for (const s of stations) {
+      const tip = document.createElement("span");
+      tip.textContent = `${s.name} · ${s.label}`;
+      L.circleMarker([s.lat, s.lng], { pane: "subway", radius: 3.5, color: "#1d1b17", weight: 1.5, fillColor: "#fff", fillOpacity: 1 })
+        .bindTooltip(tip, { direction: "top", offset: [0, -4] }).addTo(map.subway);
+    }
+  }
+
+  function popup(row) {
+    const t = popupText(row);
+    const box = document.createElement("div");
+    box.className = "pop";
+    box.append(text("strong", "", t.title), text("div", "pop-price", t.price), text("div", "", t.when));
+    if (t.detail) box.append(text("div", "pop-detail", t.detail));
+    const links = document.createElement("div");
+    links.className = "pop-links";
+    if (row.place_id) {
+      const a = document.createElement("a");
+      a.href = `#place=${encodeURIComponent(row.place_id)}`; a.textContent = "Details";
+      a.addEventListener("click", () => setView("list"));
+      links.append(a, " · ");
+    }
+    const proof = document.createElement("a");
+    proof.href = row.proof_url; proof.rel = "noopener"; proof.target = "_blank"; proof.textContent = "Restaurant's page";
+    links.append(proof);
+    box.append(links);
+    return box;
+  }
+
+  async function drawMap(rows) {
+    $("map-note").textContent = "";
+    try { await loadLeaflet(); } catch {
+      $("map-note").textContent = "The map could not be loaded. Try again in a minute, or use the list.";
+      return;
+    }
+    if (state.view !== "map") return;
+    const L = map.L;
+    map.m.invalidateSize();
+    drawSubway();
+    map.places.clearLayers();
+    const placed = onMap(rows);
+    for (const r of placed) {
+      const hh = Boolean(r.offers);
+      L.circleMarker([r.lat, r.lng], {
+        radius: 7, weight: 2, color: dark() ? "#141311" : "#fffdf9",
+        fillColor: hh ? getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() : "#2f6f5e", fillOpacity: 0.95,
+      }).bindPopup(popup(r), { maxWidth: 280 }).addTo(map.places);
+    }
+    const missing = rows.length - placed.length;
+    if (missing) $("map-note").textContent = `${missing} without a known location aren't on the map.`;
+    // Refit when what's asked for changes (a borough, a linked restaurant), not on every filter tweak.
+    const fitKey = `${state.borough}|${state.place}`;
+    if (fitKey !== map.fitKey && placed.length) {
+      map.fitKey = fitKey;
+      if (placed.length === 1) map.m.setView([placed[0].lat, placed[0].lng], 16);
+      else map.m.fitBounds(map.places.getBounds(), { padding: [24, 24], maxZoom: 16 });
+    }
+  }
+
+  function setView(v) {
+    state.view = v;
+    try { localStorage.setItem(VIEW_KEY, v); } catch { /* fine */ }
+    render();
+  }
+
   function render() {
     const now = nycNow();
     const deals = forPlace(state.data.deals, state.place);
@@ -231,10 +393,14 @@ if (typeof document !== "undefined") {
       all.href = "#"; all.textContent = "Show everything";
       $("count").append(" for the restaurant you followed a link to · ", all);
     }
-    $("list").replaceChildren(...shown.map(card));
-    $("hh-list").replaceChildren(...shownHH.map(hhCard));
-    $("deals-head").hidden = shown.length === 0;
-    $("hh-head").hidden = shownHH.length === 0;
+    const asMap = state.view === "map";
+    $("list").replaceChildren(...(asMap ? [] : shown.map(card)));
+    $("hh-list").replaceChildren(...(asMap ? [] : shownHH.map(hhCard)));
+    $("deals-head").hidden = asMap || shown.length === 0;
+    $("hh-head").hidden = asMap || shownHH.length === 0;
+    $("map-box").hidden = !asMap;
+    for (const b of document.querySelectorAll("[data-view]")) b.setAttribute("aria-pressed", String(b.dataset.view === state.view));
+    if (asMap) drawMap([...shown, ...shownHH]);
     const total = state.data.deals.length + state.data.happy_hours.length;
     $("none").hidden = shown.length + shownHH.length > 0 || total === 0;
     $("empty").hidden = total > 0;
@@ -266,6 +432,18 @@ if (typeof document !== "undefined") {
     $("day").addEventListener("change", (e) => { state.day = e.target.value; render(); });
     sel.addEventListener("change", (e) => { state.borough = e.target.value; render(); });
     $("max").addEventListener("change", (e) => { state.maxPrice = e.target.value === "any" ? null : Number(e.target.value); render(); });
+    for (const b of document.querySelectorAll("[data-view]")) b.addEventListener("click", () => setView(b.dataset.view));
+    $("subway").value = state.subway;
+    $("subway").addEventListener("change", (e) => {
+      state.subway = e.target.value;
+      try { localStorage.setItem(SUBWAY_KEY, state.subway); } catch { /* fine */ }
+      if (map.m) { map.drawnSubway = null; drawSubway(); }
+    });
+    $("near-me").addEventListener("click", () => {
+      if (!map.m) return;
+      $("near-me").disabled = true;
+      map.m.locate({ setView: true, maxZoom: 15, timeout: 10000 });
+    });
     readPlace();
     addEventListener("hashchange", () => { readPlace(); render(); });
     render();

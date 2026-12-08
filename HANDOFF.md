@@ -37,6 +37,10 @@ Fourth pass (2026-12-08 evening): the Brooklyn crawl was widened to 800 m of the
 
 Next: run `python scripts/recheck.py --accept <ids>` for any row whose proof isn't stored yet (on the owner's PC; the cloud can't reach restaurant sites). Run `research/Happy_Hours_Research_Prompt.md` or `find_happy_hours.py` monthly for more.
 
+## Map (2026-12-08)
+
+The page has a List / Map switch (remembered per browser). The map shows whatever the filters show, as dots (happy hours orange, set menus green) with a popup linking to the card (`#place=`) and the restaurant's page; a "Near me" button; and the subway in MTA colors, with a choice of all lines, only the 1 2 3 and 4 5 6, or none. Stations appear from zoom 13. Leaflet is vendored in `docs/vendor/`; tiles are CARTO's free basemap (the same as nyc-restaurants' Restaurant Week map); no Google. `docs/subway.json` comes from the MTA's GTFS feed via `scripts/build_subway.py` (fall 2026 pick); rerun it when service changes. `data.json` now carries `lat`/`lng` (null when unknown).
+
 ## Next, in order
 
 1. **Owner:** create the public repo `Kejjeh/nyc-deals`, push, and turn on Pages from `main` / `docs`.
