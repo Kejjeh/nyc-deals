@@ -332,7 +332,12 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-08",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
-   "notes": ""
+   "notes": "",
+   "place_id": "ChIJySoGRqBbwokRjQ3Z2U3Ben4",
+   "lat": 40.71133090000001,
+   "lng": -74.0178908,
+   "google_name": "Mezze on the River",
+   "place_match": "trusted (1.00, 2026-12-07)"
   },
   {
    "id": "fraunces-tavern-hh",
@@ -450,7 +455,8 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-08",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
-   "notes": "Draft excludes Guinness and Asahi."
+   "notes": "Draft excludes Guinness and Asahi.",
+   "place_match": "untrusted: Google says \"Beckett's Sports Bar\" (0.62, 2026-12-07)"
   },
   {
    "id": "becketts-surfside-hh",
@@ -479,7 +485,8 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-08",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
-   "notes": "Surfside Happy Hour, all day."
+   "notes": "Surfside Happy Hour, all day.",
+   "place_match": "untrusted: Google says \"Beckett's Sports Bar\" (0.62, 2026-12-07)"
   },
   {
    "id": "mezcali-hh",
@@ -593,7 +600,12 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-08",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
-   "notes": "Called Golden Hour."
+   "notes": "Called Golden Hour.",
+   "place_id": "ChIJgTMBOPtbwokR1Y0sSidhvqI",
+   "lat": 40.7054353,
+   "lng": -74.0091413,
+   "google_name": "Conwell Coffee & Cocktail Hall",
+   "place_match": "trusted (1.00, 2026-12-07)"
   },
   {
    "id": "trinity-place-hh",
@@ -1015,7 +1027,12 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-08",
    "discovered_via": "https://www.purewow.com/food/bronx-happy-hours",
-   "notes": "$2 off all draft beers."
+   "notes": "$2 off all draft beers.",
+   "place_id": "ChIJvRXKoD70wokRgXaViMBas0Q",
+   "lat": 40.840605,
+   "lng": -73.918249,
+   "google_name": "Suyo Gastrofusion",
+   "place_match": "trusted (1.00, 2026-12-07)"
   }
  ]
 }

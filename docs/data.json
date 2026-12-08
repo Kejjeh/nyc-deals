@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T03:30:55+00:00",
- "today": "2026-12-08",
+ "generated_at": "2026-12-08T03:40:28+00:00",
+ "today": "2026-12-07",
  "caps": {
   "lunch": 45,
   "dinner": 75
@@ -269,13 +269,13 @@
      "kind": "food"
     }
    ],
-   "borough": null,
-   "neighborhood": null,
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://conwellhall.com/app/uploads/2026/03/CCH_Golden-Hour_WEB.pdf",
    "checked_on": "2026-12-08",
    "notes": "Called Golden Hour.",
    "rankings": [],
-   "place_id": null
+   "place_id": "ChIJgTMBOPtbwokR1Y0sSidhvqI"
   },
   {
    "id": "mermaid-inn-uws-hh",
@@ -567,13 +567,13 @@
      "kind": "drink"
     }
    ],
-   "borough": null,
-   "neighborhood": null,
+   "borough": "Bronx",
+   "neighborhood": "Mount Eden-Claremont (West)",
    "proof_url": "https://suyonyc.com/bar-menu",
    "checked_on": "2026-12-08",
    "notes": "$2 off all draft beers.",
    "rankings": [],
-   "place_id": null
+   "place_id": "ChIJvRXKoD70wokRgXaViMBas0Q"
   },
   {
    "id": "clover-club-hh",
@@ -668,13 +668,13 @@
      "kind": "drink"
     }
    ],
-   "borough": null,
-   "neighborhood": null,
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.mezzeontheriver.com/menu/happy-hour/",
    "checked_on": "2026-12-08",
    "notes": "",
    "rankings": [],
-   "place_id": null
+   "place_id": "ChIJySoGRqBbwokRjQ3Z2U3Ben4"
   },
   {
    "id": "becketts-surfside-hh",
