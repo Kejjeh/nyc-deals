@@ -61,3 +61,20 @@ def test_deals_get_every_badge_for_their_place_id_and_misses_are_listed():
     assert [b["site"] for b in ranked["a"]] == ["Omakase", "NYC Eats"]
     assert ranked["b"] == [] and ranked["c"] == []
     assert report == {"no place_id": ["c"], "no Ranking for its place_id": ["b"]}
+
+
+def test_every_omakase_list_has_a_site_and_a_readable_name():
+    """A list built without a SITES entry makes build_links refuse the whole index;
+    'Dimsum list' was the label capitalize() gave the dim sum list."""
+    import importlib.util, pathlib
+    from deals.links import SITES
+    from deals.rankings import omakase_badges
+    spec = importlib.util.spec_from_file_location("br", pathlib.Path(__file__).parents[1] / "scripts" / "build_rankings.py")
+    br = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(br)
+    for lst in br.OMAKASE_LISTS:
+        assert lst in SITES
+    rows = [{"name": "A", "composite_rating": 4.5, "google_trusted": True}]
+    badges, _ = omakase_badges(rows, {"A": {"place_id": "ChIJa"}}, "dimsum")
+    assert badges["ChIJa"]["label"] == "Dim sum list #1 of 1"
+    assert badges["ChIJa"]["url"].endswith("/omakase/dimsum/#place=ChIJa")
