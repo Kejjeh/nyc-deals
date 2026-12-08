@@ -396,7 +396,7 @@
   },
   {
    "id": "becketts-hh",
-   "restaurant": "Beckett's",
+   "restaurant": "Beckett's Sports Bar",
    "address": "81 Pearl St, New York, NY 10004",
    "days": [
     "tue",
@@ -464,12 +464,11 @@
    "checked_on": "2026-12-07",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
    "notes": "Draft excludes Guinness and Asahi.",
-   "place_match": "untrusted: Google says \"Beckett's Sports Bar\" (0.62, 2026-12-07)",
    "proof_hash": "0c07b4605c266478"
   },
   {
    "id": "becketts-surfside-hh",
-   "restaurant": "Beckett's",
+   "restaurant": "Beckett's Sports Bar",
    "address": "81 Pearl St, New York, NY 10004",
    "days": [
     "mon",
@@ -495,7 +494,6 @@
    "checked_on": "2026-12-07",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
    "notes": "Surfside Happy Hour, all day.",
-   "place_match": "untrusted: Google says \"Beckett's Sports Bar\" (0.62, 2026-12-07)",
    "proof_hash": "0c07b4605c266478"
   },
   {
@@ -5787,7 +5785,12 @@
    "checked_on": "2026-12-08",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
-   "proof_hash": "ab562999d096c91b"
+   "proof_hash": "ab562999d096c91b",
+   "place_id": "ChIJq6rqPh_0wokRYx9DPUPrCJs",
+   "lat": 40.8475308,
+   "lng": -73.93146349999999,
+   "google_name": "Radio Restaurant",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
   },
   {
    "id": "arte-cafe-hh",

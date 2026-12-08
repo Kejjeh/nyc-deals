@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:51:31+00:00",
+ "generated_at": "2026-12-08T20:13:03+00:00",
  "today": "2026-12-08",
  "caps": {
   "lunch": 45,
@@ -1659,7 +1659,7 @@
   },
   {
    "id": "becketts-hh",
-   "restaurant": "Beckett's",
+   "restaurant": "Beckett's Sports Bar",
    "address": "81 Pearl St, New York, NY 10004",
    "days": [
     "tue",
@@ -2937,13 +2937,20 @@
      "kind": "food"
     }
    ],
-   "borough": null,
-   "neighborhood": null,
+   "borough": "Manhattan",
+   "neighborhood": "Washington Heights (North)",
    "proof_url": "https://www.theradiohotel.com/eat-drink/",
    "checked_on": "2026-12-08",
    "notes": "",
-   "rankings": [],
-   "place_id": null
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.32",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJq6rqPh_0wokRYx9DPUPrCJs"
+    }
+   ],
+   "place_id": "ChIJq6rqPh_0wokRYx9DPUPrCJs"
   },
   {
    "id": "rosas-at-park-hh",
@@ -5235,7 +5242,7 @@
   },
   {
    "id": "becketts-surfside-hh",
-   "restaurant": "Beckett's",
+   "restaurant": "Beckett's Sports Bar",
    "address": "81 Pearl St, New York, NY 10004",
    "days": [
     "mon",
