@@ -1,4 +1,4 @@
-# Recheck List (2026-12-08)
+# Recheck List (2026-12-07)
 
 Deals and Happy Hours the owner needs to look at.
 
