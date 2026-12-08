@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
-import { boroughs, forPlace, formatDays, isFresh, matches, money, nycIsoDate, nycWeekday, priceLine } from "../../docs/app.js";
+import { boroughs, forPlace, formatDays, formatTime, inWindow, isFresh, matches, matchesHappyHour, money, nycIsoDate, nycNow,
+  nycWeekday, offersLine, priceLine, windowText } from "../../docs/app.js";
 
 const Family = createRequire(import.meta.url)("../../docs/family.js");
 
@@ -13,7 +14,7 @@ test("days read like a menu", () => {
 });
 
 const deal = { meal: "lunch", days: ["mon", "tue"], borough: "Manhattan", deal_price: 39 };
-const any = { meal: "any", day: "any", borough: "any", maxPrice: null };
+const any = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null };
 
 test("filters: meal, day, today, borough and price", () => {
   assert.ok(matches(deal, any, "wed"));
@@ -86,4 +87,68 @@ test("family.js: a missing or broken index is null, never an error", async () =>
   assert.equal(await Family.loadLinks(async () => ({ ok: true, json: async () => ({ nope: 1 }) })), null);
   const ok = { sites: {}, places: {} };
   assert.deepEqual(await Family.loadLinks(async () => ({ ok: true, json: async () => ok })), ok);
+});
+
+// ---------------------------------------------------------------- Happy Hours (ADR 0004)
+
+const hh = { days: ["mon", "tue", "wed", "thu", "fri"], start: "16:00", end: "18:00", borough: "Brooklyn", cheapest: 6,
+  offers: [{ item: "Beer", price: 6, kind: "drink" }, { item: "Oysters, each", price: 1.5, kind: "food" }] };
+
+test("happy hour times read like a menu", () => {
+  assert.equal(formatTime("16:30"), "4:30pm");
+  assert.equal(formatTime("12:00"), "12pm");
+  assert.equal(formatTime("00:00"), "12am");
+  assert.equal(windowText(hh), "4–6pm");
+  assert.equal(windowText({ start: "11:00", end: "18:30" }), "11am–6:30pm");
+  assert.equal(windowText({ start: null, end: "19:00" }), "until 7pm");
+  assert.equal(windowText({ start: "22:00", end: null }), "from 10pm");
+  assert.equal(windowText({ start: null, end: null }), "all day");
+  assert.equal(offersLine(hh), "Beer $6 · Oysters, each $1.50");
+});
+
+test("happy hour now: inside the window on its days only, end not included", () => {
+  assert.ok(inWindow(hh, "mon", "16:00"));
+  assert.ok(inWindow(hh, "fri", "17:59"));
+  assert.ok(!inWindow(hh, "fri", "18:00"));
+  assert.ok(!inWindow(hh, "sat", "17:00"));
+  assert.ok(inWindow({ ...hh, start: null }, "mon", "12:00"));  // "until 6pm": on, if open
+  assert.ok(inWindow({ ...hh, start: null, end: null }, "mon", "23:00"));
+});
+
+test("a late window runs past midnight into the next day", () => {
+  const late = { days: ["fri"], start: "22:00", end: "01:00" };
+  assert.ok(inWindow(late, "fri", "23:30"));
+  assert.ok(inWindow(late, "sat", "00:30"));
+  assert.ok(!inWindow(late, "sat", "01:00"));
+  assert.ok(!inWindow(late, "fri", "00:30"));  // that is Thursday night's, and Thursday has none
+});
+
+test("filters: kind, meal, day, now, borough and price on happy hours", () => {
+  const monAt5 = { day: "mon", time: "17:00" };
+  assert.ok(matchesHappyHour(hh, any, monAt5));
+  assert.ok(!matchesHappyHour(hh, { ...any, kind: "deals" }, monAt5));
+  assert.ok(matchesHappyHour(hh, { ...any, kind: "happy_hours" }, monAt5));
+  assert.ok(!matchesHappyHour(hh, { ...any, meal: "lunch" }, monAt5));
+  assert.ok(matchesHappyHour(hh, { ...any, day: "now" }, monAt5));
+  assert.ok(!matchesHappyHour(hh, { ...any, day: "now" }, { day: "mon", time: "19:00" }));
+  assert.ok(!matchesHappyHour(hh, { ...any, day: "sat" }, monAt5));
+  assert.ok(matchesHappyHour(hh, { ...any, day: "today" }, monAt5));
+  assert.ok(!matchesHappyHour(hh, { ...any, borough: "Queens" }, monAt5));
+  assert.ok(matchesHappyHour(hh, { ...any, maxPrice: 10 }, monAt5));
+  assert.ok(!matchesHappyHour({ ...hh, cheapest: 12 }, { ...any, maxPrice: 10 }, monAt5));
+});
+
+test("set menus hide under Happy hours and under Happy hour now", () => {
+  assert.ok(!matches(deal, { ...any, kind: "happy_hours" }, "mon"));
+  assert.ok(!matches(deal, { ...any, day: "now" }, "mon"));
+  assert.ok(matches(deal, { ...any, kind: "deals" }, "mon"));
+});
+
+test("boroughs come from both lists", () => {
+  assert.deepEqual(boroughs([{ borough: "Queens" }], [{ borough: "Brooklyn" }, { borough: null }]), ["Brooklyn", "Queens"]);
+});
+
+test("now is New York's day and clock", () => {
+  // 03:30 UTC on Tuesday 2026-12-08 is 10:30pm Monday in New York.
+  assert.deepEqual(nycNow(new Date("2026-12-08T03:30:00Z")), { day: "mon", time: "22:30" });
 });

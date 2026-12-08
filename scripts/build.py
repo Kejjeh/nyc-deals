@@ -3,7 +3,7 @@
     python scripts/build.py [--today YYYY-MM-DD] [--season-index PATH_OR_URL]
 
 Also writes docs/links.json, the place_id index the other sites read (deals/links.py).
-Reads data/set_menus.json, data/checks.json and data/rankings.json, plus the
+Reads data/set_menus.json, data/happy_hours.json, data/checks.json and data/rankings.json, plus the
 running Restaurant Week season (if any) from nyc-restaurants' published export.
 Free: no billed call. Prints what was left out and why.
 """
@@ -19,7 +19,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from deals import store  # noqa: E402
-from deals.model import load_set_menus  # noqa: E402
 from deals.restaurant_week import set_menus_from_season  # noqa: E402
 from deals.links import build_links  # noqa: E402
 from deals.site import build_site, recheck_list_markdown  # noqa: E402
@@ -53,24 +52,26 @@ def main(argv=None) -> None:
     ap.add_argument("--no-restaurant-week", action="store_true")
     args = ap.parse_args(argv)
 
-    menus = load_set_menus(store.SET_MENUS)
+    menus, hours = store.load_research()
     rw, rw_skipped = ([], {"skipped (--no-restaurant-week)": 1}) if args.no_restaurant_week \
         else restaurant_week(args.season_index, args.today)
     rankings = store.read_json(store.RANKINGS)["index"] if store.RANKINGS.exists() else {}
-    data, report = build_site(menus + rw, store.load_checks(), rankings, args.today)
+    data, report = build_site(menus + rw, store.load_checks(), rankings, args.today, hours)
     store.write_json(store.SITE_DATA, data)
-    links = build_links(rankings, data["deals"])
+    links = build_links(rankings, data["deals"], data["happy_hours"])
     store.LINKS.write_text(json.dumps(links, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     store.RECHECK_LIST.write_text(recheck_list_markdown(report, args.today), encoding="utf-8")
 
     print(f"Built {store.SITE_DATA.relative_to(store.ROOT)} for {args.today}")
-    print(f"Built {store.LINKS.relative_to(store.ROOT)}: {len(links['places'])} restaurants more than one site knows")
+    print(f"Built {store.LINKS.relative_to(store.ROOT)}: {len(links['places'])} restaurants more than one site knows, or with a Deal or Happy Hour")
     for k, v in sorted(report["counts"].items()):
         print(f"  {k}: {v}")
     for k, v in sorted(dict(rw_skipped).items()):
         print(f"  Restaurant Week left out, {k}: {v}")
     for k, v in sorted(report["not Deals"].items()):
         print(f"  not a Deal, {k}: {v}")
+    for k, v in sorted(report["Happy Hours left out"].items()):
+        print(f"  Happy Hour left out, {k}: {v}")
     print(f"  stale (off the site): {len(report['stale'])}")
     print(f"  on the Recheck List: {len(report['recheck'])}")
     print(f"  no neighborhood (no coordinates or outside NYC): {len(report['no neighborhood'])}")

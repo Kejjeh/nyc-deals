@@ -25,7 +25,9 @@ PROGRAM_COURSES = "restaurant_week_program"
 
 # Roundups and review sites find candidates; they are never Proof.
 DISCOVERY_HOSTS = ("eater.com", "theinfatuation.com", "timeout.com", "grubstreet.com", "nymag.com",
-                   "secretnyc.co", "yelp.com", "tripadvisor.com", "google.com", "goo.gl")
+                   "secretnyc.co", "yelp.com", "tripadvisor.com", "google.com", "goo.gl",
+                   # happy hour roundups (ADR 0004)
+                   "downtownny.com", "opentable.com", "amny.com", "insidehook.com", "metro.us", "gayot.com")
 
 
 @dataclass(frozen=True)
@@ -95,6 +97,16 @@ def _iso(value: str, name: str, menu_id: str) -> None:
     date.fromisoformat(value)
 
 
+def check_proof_url(row_id: str, proof_url: str) -> None:
+    """Proof is the restaurant's own page over https, never a Discovery Source (owner decision)."""
+    url = urlparse(proof_url or "")
+    if url.scheme != "https" or not url.hostname:
+        raise ValueError(f"{row_id}: proof_url must be an https link to the restaurant's own page")
+    host = url.hostname.rstrip(".")  # lowercased, no port, no user, no trailing dot
+    if any(host == h or host.endswith("." + h) for h in DISCOVERY_HOSTS):
+        raise ValueError(f"{row_id}: proof_url {host} is a Discovery Source, not the restaurant's own page")
+
+
 def validate(m: SetMenu) -> SetMenu:
     """Refuse a record that is not well formed, naming the field."""
     if not m.id or not m.restaurant:
@@ -112,12 +124,7 @@ def validate(m: SetMenu) -> SetMenu:
         raise ValueError(f"{m.id}: required_supplements must be 0 or more")
     if m.courses is not None and (not isinstance(m.courses, int) or m.courses < 1):
         raise ValueError(f"{m.id}: courses must be a whole number, not {m.courses!r}")
-    url = urlparse(m.proof_url or "")
-    if url.scheme != "https" or not url.hostname:
-        raise ValueError(f"{m.id}: proof_url must be an https link to the restaurant's own page")
-    host = url.hostname.rstrip(".")  # lowercased, no port, no user, no trailing dot
-    if any(host == h or host.endswith("." + h) for h in DISCOVERY_HOSTS):
-        raise ValueError(f"{m.id}: proof_url {host} is a Discovery Source, not the restaurant's own page")
+    check_proof_url(m.id, m.proof_url)
     _iso(m.seen_on, "seen_on", m.id)
     _iso(m.checked_on, "checked_on", m.id)
     return m
