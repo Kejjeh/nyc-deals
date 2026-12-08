@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
-import { boroughs, forPlace, formatDays, formatTime, inWindow, isFresh, matches, matchesHappyHour, money, nycIsoDate, nycNow,
+import { boroughs, familyBadges, forPlace, formatDays, formatTime, inWindow, isFresh, matches, matchesHappyHour, money, nycIsoDate, nycNow,
   nycWeekday, offersLine, priceLine, windowText } from "../../docs/app.js";
 
 const Family = createRequire(import.meta.url)("../../docs/family.js");
@@ -151,4 +151,19 @@ test("boroughs come from both lists", () => {
 test("now is New York's day and clock", () => {
   // 03:30 UTC on Tuesday 2026-12-08 is 10:30pm Monday in New York.
   assert.deepEqual(nycNow(new Date("2026-12-08T03:30:00Z")), { day: "mon", time: "22:30" });
+});
+
+test("a Deal shows family badges its Rankings don't already carry, such as the health grade", () => {
+  const links = {
+    sites: {
+      eats: { name: "NYC Eats", url: "https://kejjeh.github.io/nyc-eats/#place={place_id}" },
+      deal: { name: "NYC Deals", url: "https://kejjeh.github.io/nyc-deals/#place={place_id}" },
+      grade: { name: "NYC health grades", url: "https://kejjeh.github.io/nyc-health-grades/#place={place_id}" },
+    },
+    places: { ChIJ0Zb6HANZwokRnGIntPyqjLQ: { eats: "NYC Eats score 4.50", deal: "$45 lunch", grade: "Health grade A" } },
+  };
+  const d = { place_id: "ChIJ0Zb6HANZwokRnGIntPyqjLQ", rankings: [{ key: "eats", label: "NYC Eats score 4.50" }] };
+  assert.deepEqual(familyBadges(Family, links, d).map((b) => b.label), ["Health grade A"]);
+  assert.deepEqual(familyBadges(Family, null, d), []);
+  assert.deepEqual(familyBadges(Family, links, { ...d, place_id: null }), []);
 });

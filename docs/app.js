@@ -62,6 +62,13 @@ export function forPlace(deals, placeId) {
   return placeId ? deals.filter((d) => d.place_id === placeId) : deals;
 }
 
+/** Badges family.js knows for a Deal (its health grade, say) that its own Rankings don't already show. */
+export function familyBadges(family, links, d) {
+  if (!family || !links || !d.place_id) return [];
+  const own = ["deal", "happy_hour", ...(d.rankings || []).map((r) => r.key)];
+  return family.badgesFor(links, d.place_id, own);
+}
+
 /** The price line: Deal Price, with any required supplement spelled out. Empty when it would only repeat the price. */
 export function priceLine(d) {
   if (!d.required_supplements && d.courses == null) return "";
@@ -131,7 +138,7 @@ export function offersLine(h) {
 // ---------------------------------------------------------------- browser only
 if (typeof document !== "undefined") {
   const $ = (id) => document.getElementById(id);
-  const state = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, data: null, place: null };
+  const state = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, data: null, place: null, family: null };
   // A link from another of the owner's sites opens one restaurant: #place=<place_id> (family.js).
   const readPlace = () => { state.place = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null; };
   const fmtDate = (s) => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
@@ -154,11 +161,12 @@ if (typeof document !== "undefined") {
     li.append(text("p", "meta", `${d.meal[0].toUpperCase() + d.meal.slice(1)} · ${formatDays(d.days)} · ${where}`));
     const line = priceLine(d);
     if (line) li.append(text("p", "line", line));
-    if (d.rankings.length || d.source === "restaurant_week") {
+    const more = familyBadges(globalThis.Family, state.family, d);
+    if (d.rankings.length || more.length || d.source === "restaurant_week") {
       const badges = document.createElement("div");
       badges.className = "badges";
       if (d.source === "restaurant_week") badges.append(text("span", "badge rw", "Restaurant Week"));
-      for (const r of d.rankings) {
+      for (const r of [...d.rankings, ...more]) {
         const a = document.createElement("a");
         a.className = "badge"; a.href = r.url; a.rel = "noopener"; a.textContent = r.label; a.title = r.site;
         badges.append(a);
@@ -198,7 +206,8 @@ if (typeof document !== "undefined") {
     const at = h.where ? ` · ${h.where}` : "";
     li.append(text("p", "meta", `Happy hour · ${formatDays(h.days)}, ${windowText(h)}${at} · ${where}`));
     li.append(text("p", "line offers", offersLine(h)));
-    if (h.rankings.length) li.append(badgeRow(h.rankings));
+    const badges = [...h.rankings, ...familyBadges(globalThis.Family, state.family, h)];
+    if (badges.length) li.append(badgeRow(badges));
     if (h.notes) li.append(text("p", "note", h.notes));
     const proof = document.createElement("p");
     proof.className = "proof";
@@ -256,6 +265,8 @@ if (typeof document !== "undefined") {
     readPlace();
     addEventListener("hashchange", () => { readPlace(); render(); });
     render();
+    // Other sites' badges not in the Rankings, such as the health grade (family.js). Extra, never required.
+    if (globalThis.Family) globalThis.Family.loadLinks().then((links) => { state.family = links; if (links) render(); });
   }
 
   start();
