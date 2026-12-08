@@ -19,6 +19,10 @@ SITES = {
     "roster": {"name": "NYC award roster", "url": "https://kejjeh.github.io/nyc-restaurants/#place={place_id}"},
     "omakase": {"name": "Omakase list", "url": "https://kejjeh.github.io/omakase/omakase/#place={place_id}"},
     "italian": {"name": "Italian list", "url": "https://kejjeh.github.io/omakase/italian/#place={place_id}"},
+    "pizza": {"name": "Pizza list", "url": "https://kejjeh.github.io/omakase/pizza/#place={place_id}"},
+    "ramen": {"name": "Ramen list", "url": "https://kejjeh.github.io/omakase/ramen/#place={place_id}"},
+    "bagels": {"name": "Bagels list", "url": "https://kejjeh.github.io/omakase/bagels/#place={place_id}"},
+    "dimsum": {"name": "Dim sum list", "url": "https://kejjeh.github.io/omakase/dimsum/#place={place_id}"},
     "deal": {"name": "NYC Deals", "url": "https://kejjeh.github.io/nyc-deals/#place={place_id}"},
     # Happy Hours live on the same page as Deals; a separate key so a badge says which (ADR 0004).
     "happy_hour": {"name": "NYC Deals happy hours", "url": "https://kejjeh.github.io/nyc-deals/#place={place_id}"},
