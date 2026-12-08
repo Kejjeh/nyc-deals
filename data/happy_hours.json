@@ -106,8 +106,8 @@
    "where": "",
    "offers": [
     {
-     "item": "Chef's choice oysters or littleneck clams, each (6 minimum)",
-     "price": 2,
+     "item": "6 chef's choice oysters or littleneck clams ($2 each, 6 minimum)",
+     "price": 12,
      "kind": "food"
     },
     {
@@ -165,8 +165,8 @@
    "where": "",
    "offers": [
     {
-     "item": "Chef's choice oysters or littleneck clams, each (6 minimum)",
-     "price": 2,
+     "item": "6 chef's choice oysters or littleneck clams ($2 each, 6 minimum)",
+     "price": 12,
      "kind": "food"
     },
     {
@@ -362,8 +362,8 @@
    "where": "Independence Bar and Lafayette's Hideout",
    "offers": [
     {
-     "item": "Oysters, each (6 minimum)",
-     "price": 1.5,
+     "item": "6 oysters ($1.50 each, 6 minimum)",
+     "price": 9,
      "kind": "food"
     },
     {
@@ -643,8 +643,8 @@
    "where": "",
    "offers": [
     {
-     "item": "Tandoori chicken skewer, each (4 minimum)",
-     "price": 1.29,
+     "item": "4 tandoori chicken skewers ($1.29 each, 4 minimum)",
+     "price": 5.16,
      "kind": "food"
     },
     {
@@ -842,8 +842,8 @@
    "where": "Dine-in only",
    "offers": [
     {
-     "item": "Oysters, chef's selection, each",
-     "price": 1,
+     "item": "6 oysters, chef's selection ($1 each, 6 minimum)",
+     "price": 6,
      "kind": "food"
     },
     {
@@ -871,7 +871,7 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-07",
    "discovered_via": "https://www.timeout.com/newyork/bars/the-best-happy-hours-in-nyc",
-   "notes": "Not on weekday holidays.",
+   "notes": "Not on weekday holidays. Its raw bar has a 6-oyster minimum.",
    "place_id": "ChIJXXhKdopawokRo9I9ZkB7GP0",
    "lat": 40.6798444,
    "lng": -74.0103726,
@@ -2510,8 +2510,8 @@
    "where": "",
    "offers": [
     {
-     "item": "Oysters, each (6 minimum)",
-     "price": 1.5,
+     "item": "6 oysters ($1.50 each, 6 minimum)",
+     "price": 9,
      "kind": "food"
     },
     {
@@ -2642,8 +2642,8 @@
    "where": "Bar or outside",
    "offers": [
     {
-     "item": "Oysters, each (6 minimum)",
-     "price": 1.5,
+     "item": "6 oysters ($1.50 each, 6 minimum)",
+     "price": 9,
      "kind": "food"
     },
     {
@@ -4126,8 +4126,8 @@
    "where": "Bar",
    "offers": [
     {
-     "item": "Oysters, each (6 minimum)",
-     "price": 2.5,
+     "item": "6 oysters ($2.50 each, 6 minimum)",
+     "price": 15,
      "kind": "food"
     },
     {
@@ -4175,8 +4175,8 @@
    "where": "Dining room",
    "offers": [
     {
-     "item": "Oysters, each (6 minimum)",
-     "price": 2.5,
+     "item": "6 oysters ($2.50 each, 6 minimum)",
+     "price": 15,
      "kind": "food"
     },
     {
@@ -4422,8 +4422,8 @@
    "where": "",
    "offers": [
     {
-     "item": "Oysters, each",
-     "price": 1.5,
+     "item": "6 oysters ($1.50 each, 6 minimum)",
+     "price": 9,
      "kind": "food"
     }
    ],
@@ -4431,7 +4431,7 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-08",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
-   "notes": "Also Saturday 3–6 PM. Oysters while they last.",
+   "notes": "Also Saturday 3–6 PM. Oysters by the half dozen or dozen, while they last; $3 each without a drink.",
    "place_id": "ChIJ1VhVNalZwokRaEDR4BORVlE",
    "lat": 40.7324838,
    "lng": -74.0039498,
@@ -6440,8 +6440,8 @@
    "where": "Bar and lounge",
    "offers": [
     {
-     "item": "Peking chicken wing, each (7 minimum)",
-     "price": 1,
+     "item": "7 Peking chicken wings ($1 each, 7 minimum)",
+     "price": 7,
      "kind": "food"
     },
     {

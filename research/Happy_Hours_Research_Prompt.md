@@ -15,7 +15,7 @@ Find restaurants and bars in New York City (all five boroughs) that currently ru
 - id (kebab-case, e.g. `clover-club-hh`), restaurant, street address with ZIP
 - days (`mon`..`sun`), start and end as 24-hour `HH:MM` (null for "from opening" or "until close")
 - where, if limited ("bar only", "dine-in only")
-- offers: each item, its happy hour price in dollars, and `drink` or `food`. "$2 off" and "half price" go in notes, not offers
+- offers: each item, its happy hour price in dollars, and `drink` or `food`. "$2 off" and "half price" go in notes, not offers. With a minimum order (6 oysters, 7 wings), the price is the whole minimum order, with the price each in the item: "6 oysters ($1.50 each, 6 minimum)", 9
 - proof_url: the restaurant's own https page, exactly where the happy hour is shown
 - discovered_via: the roundup that led you there, if any
 - notes: anything a reader needs (holidays excluded, minimum order, conflicting times on the page)
