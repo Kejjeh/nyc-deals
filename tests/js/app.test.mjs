@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
-import { boroughs, forPlace, formatDays, isFresh, matches, money, nycIsoDate, nycWeekday, priceLine } from "../../docs/app.js";
+import { boroughs, familyBadges, forPlace, formatDays, isFresh, matches, money, nycIsoDate, nycWeekday, priceLine } from "../../docs/app.js";
 
 const Family = createRequire(import.meta.url)("../../docs/family.js");
 
@@ -86,4 +86,19 @@ test("family.js: a missing or broken index is null, never an error", async () =>
   assert.equal(await Family.loadLinks(async () => ({ ok: true, json: async () => ({ nope: 1 }) })), null);
   const ok = { sites: {}, places: {} };
   assert.deepEqual(await Family.loadLinks(async () => ({ ok: true, json: async () => ok })), ok);
+});
+
+test("a Deal shows family badges its Rankings don't already carry, such as the health grade", () => {
+  const links = {
+    sites: {
+      eats: { name: "NYC Eats", url: "https://kejjeh.github.io/nyc-eats/#place={place_id}" },
+      deal: { name: "NYC Deals", url: "https://kejjeh.github.io/nyc-deals/#place={place_id}" },
+      grade: { name: "NYC health grades", url: "https://kejjeh.github.io/nyc-health-grades/#place={place_id}" },
+    },
+    places: { ChIJ0Zb6HANZwokRnGIntPyqjLQ: { eats: "NYC Eats score 4.50", deal: "$45 lunch", grade: "Health grade A" } },
+  };
+  const d = { place_id: "ChIJ0Zb6HANZwokRnGIntPyqjLQ", rankings: [{ key: "eats", label: "NYC Eats score 4.50" }] };
+  assert.deepEqual(familyBadges(Family, links, d).map((b) => b.label), ["Health grade A"]);
+  assert.deepEqual(familyBadges(Family, null, d), []);
+  assert.deepEqual(familyBadges(Family, links, { ...d, place_id: null }), []);
 });
