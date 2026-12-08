@@ -44,6 +44,7 @@ export function isFresh(deal, todayIso, staleAfterDays) {
 
 /** Does a Deal pass the filters? `day` may be "any", "today" or a day code. */
 export function matches(deal, f, today) {
+  if (f.kind === "happy_hours" || f.day === "now") return false;  // "now" is about Happy Hour times
   if (f.meal !== "any" && deal.meal !== f.meal) return false;
   const day = f.day === "today" ? today : f.day;
   if (day !== "any" && !deal.days.includes(day)) return false;
@@ -52,8 +53,8 @@ export function matches(deal, f, today) {
   return true;
 }
 
-export function boroughs(deals) {
-  return [...new Set(deals.map((d) => d.borough).filter(Boolean))].sort();
+export function boroughs(...lists) {
+  return [...new Set(lists.flat().map((d) => d.borough).filter(Boolean))].sort();
 }
 
 /** The Deals a `#place=<place_id>` link asks for: that restaurant's only, or all when none is asked. */
@@ -64,7 +65,7 @@ export function forPlace(deals, placeId) {
 /** Badges family.js knows for a Deal (its health grade, say) that its own Rankings don't already show. */
 export function familyBadges(family, links, d) {
   if (!family || !links || !d.place_id) return [];
-  const own = ["deal", ...(d.rankings || []).map((r) => r.key)];
+  const own = ["deal", "happy_hour", ...(d.rankings || []).map((r) => r.key)];
   return family.badgesFor(links, d.place_id, own);
 }
 
@@ -77,10 +78,67 @@ export function priceLine(d) {
   return `${money(d.deal_price)}${supp}${courses}${per}`;
 }
 
+// ---------------------------------------------------------------- Happy Hours (ADR 0004)
+
+/** "16:30" -> "4:30pm", "12:00" -> "12pm". */
+export function formatTime(hhmm) {
+  const [h, m] = hhmm.split(":").map(Number);
+  const suffix = h < 12 ? "am" : "pm";
+  const h12 = h % 12 === 0 ? 12 : h % 12;
+  return `${h12}${m ? `:${String(m).padStart(2, "0")}` : ""}${suffix}`;
+}
+
+/** "4–6pm", "4:30pm–1am", "until 7pm", "from 10pm", "all day". Null start is opening, null end is close. */
+export function windowText(h) {
+  if (h.start == null && h.end == null) return "all day";
+  if (h.start == null) return `until ${formatTime(h.end)}`;
+  if (h.end == null) return `from ${formatTime(h.start)}`;
+  const a = formatTime(h.start), b = formatTime(h.end);
+  const sameHalf = a.slice(-2) === b.slice(-2);
+  return `${sameHalf ? a.slice(0, -2) : a}–${b}`;
+}
+
+/** New York's weekday and wall-clock "HH:MM". */
+export function nycNow(now = new Date()) {
+  const hhmm = now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: "America/New_York" });
+  return { day: nycWeekday(now), time: hhmm };
+}
+
+/** Is a Happy Hour on at `day` and `time` ("HH:MM")? A window whose end is before its start runs past
+ * midnight, so 00:30 on Saturday is inside Friday's 22:00–01:00. Unknown opening or closing times
+ * count as open: the page says "if open". */
+export function inWindow(h, day, time) {
+  const prev = DAY_ORDER[(DAY_ORDER.indexOf(day) + 6) % 7];
+  const wraps = h.start != null && h.end != null && h.end < h.start;
+  if (wraps) return (h.days.includes(day) && time >= h.start) || (h.days.includes(prev) && time < h.end);
+  if (!h.days.includes(day)) return false;
+  return (h.start == null || time >= h.start) && (h.end == null || time < h.end);
+}
+
+/** Does a Happy Hour pass the filters? Day may be "any", "today", "now" or a day code. A meal filter
+ * (lunch, dinner, brunch) is about Set Menus, so it hides Happy Hours. */
+export function matchesHappyHour(h, f, now) {
+  if (f.kind === "deals") return false;
+  if (f.meal !== "any") return false;
+  if (f.day === "now") { if (!inWindow(h, now.day, now.time)) return false; }
+  else {
+    const day = f.day === "today" ? now.day : f.day;
+    if (day !== "any" && !h.days.includes(day)) return false;
+  }
+  if (f.borough !== "any" && h.borough !== f.borough) return false;
+  if (f.maxPrice != null && h.cheapest > f.maxPrice) return false;
+  return true;
+}
+
+/** "Oysters, each $1 · Margarita $10": every Offer at its happy hour price. */
+export function offersLine(h) {
+  return h.offers.map((o) => `${o.item} ${money(o.price)}`).join(" · ");
+}
+
 // ---------------------------------------------------------------- browser only
 if (typeof document !== "undefined") {
   const $ = (id) => document.getElementById(id);
-  const state = { meal: "any", day: "any", borough: "any", maxPrice: null, data: null, place: null, family: null };
+  const state = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, data: null, place: null, family: null };
   // A link from another of the owner's sites opens one restaurant: #place=<place_id> (family.js).
   const readPlace = () => { state.place = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null; };
   const fmtDate = (s) => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
@@ -126,18 +184,59 @@ if (typeof document !== "undefined") {
     return li;
   }
 
+  function badgeRow(rankings) {
+    const badges = document.createElement("div");
+    badges.className = "badges";
+    for (const r of rankings) {
+      const a = document.createElement("a");
+      a.className = "badge"; a.href = r.url; a.rel = "noopener"; a.textContent = r.label; a.title = r.site;
+      badges.append(a);
+    }
+    return badges;
+  }
+
+  function hhCard(h) {
+    const li = document.createElement("li");
+    li.className = "deal hh";
+    const head = document.createElement("div");
+    head.className = "deal-head";
+    head.append(text("h3", "", h.restaurant), text("span", "price", `from ${money(h.cheapest)}`));
+    li.append(head);
+    const where = [h.neighborhood, h.borough].filter(Boolean).join(", ") || "Neighborhood unknown";
+    const at = h.where ? ` · ${h.where}` : "";
+    li.append(text("p", "meta", `Happy hour · ${formatDays(h.days)}, ${windowText(h)}${at} · ${where}`));
+    li.append(text("p", "line offers", offersLine(h)));
+    const badges = [...h.rankings, ...familyBadges(globalThis.Family, state.family, h)];
+    if (badges.length) li.append(badgeRow(badges));
+    if (h.notes) li.append(text("p", "note", h.notes));
+    const proof = document.createElement("p");
+    proof.className = "proof";
+    const a = document.createElement("a");
+    a.href = h.proof_url; a.rel = "noopener"; a.textContent = "the restaurant's page";
+    proof.append(`Checked ${fmtDate(h.checked_on)} against `, a);
+    li.append(proof);
+    return li;
+  }
+
   function render() {
-    const today = nycWeekday();
-    const shown = forPlace(state.data.deals, state.place).filter((d) => matches(d, state, today));
-    $("count").textContent = `${shown.length} of ${state.data.deals.length} Deals`;
+    const now = nycNow();
+    const deals = forPlace(state.data.deals, state.place);
+    const hours = forPlace(state.data.happy_hours, state.place);
+    const shown = deals.filter((d) => matches(d, state, now.day));
+    const shownHH = hours.filter((h) => matchesHappyHour(h, state, now));
+    $("count").textContent = `${shown.length} of ${state.data.deals.length} Deals · ${shownHH.length} of ${state.data.happy_hours.length} Happy Hours`;
     if (state.place) {
       const all = document.createElement("a");
-      all.href = "#"; all.textContent = "Show every Deal";
+      all.href = "#"; all.textContent = "Show everything";
       $("count").append(" for the restaurant you followed a link to · ", all);
     }
     $("list").replaceChildren(...shown.map(card));
-    $("none").hidden = shown.length > 0 || state.data.deals.length === 0;
-    $("empty").hidden = state.data.deals.length > 0;
+    $("hh-list").replaceChildren(...shownHH.map(hhCard));
+    $("deals-head").hidden = shown.length === 0;
+    $("hh-head").hidden = shownHH.length === 0;
+    const total = state.data.deals.length + state.data.happy_hours.length;
+    $("none").hidden = shown.length + shownHH.length > 0 || total === 0;
+    $("empty").hidden = total > 0;
   }
 
   async function start() {
@@ -147,16 +246,18 @@ if (typeof document !== "undefined") {
       state.data = await res.json();
       const todayIso = nycIsoDate();
       state.data.deals = state.data.deals.filter((d) => isFresh(d, todayIso, state.data.stale_after_days));
+      state.data.happy_hours = (state.data.happy_hours || []).filter((h) => isFresh(h, todayIso, state.data.stale_after_days));
     } catch (e) {
       $("empty").hidden = false;
       $("empty").textContent = "The list could not be loaded. Try again in a minute.";
       return;
     }
     const caps = state.data.caps;
-    $("rule").textContent = `A Deal is a fixed-price menu of two or more courses at or under ${money(caps.lunch)} for lunch or ${money(caps.dinner)} for dinner, before tax and tip, counting any supplement you can't avoid. Every Deal links to the restaurant's own menu and drops off if nobody has confirmed it in ${state.data.stale_after_days} days.`;
+    $("rule").textContent = `A Deal is a fixed-price menu of two or more courses at or under ${money(caps.lunch)} for lunch or ${money(caps.dinner)} for dinner, before tax and tip, counting any supplement you can't avoid. Every Deal links to the restaurant's own menu and drops off if nobody has confirmed it in ${state.data.stale_after_days} days. A Happy Hour is listed when something on it costs ${money(state.data.happy_hour_cap)} or less, with the same check.`;
     $("updated").textContent = `Updated ${fmtDate(state.data.today)}`;
     const sel = $("borough");
-    for (const b of boroughs(state.data.deals)) sel.append(new Option(b, b));
+    for (const b of boroughs(state.data.deals, state.data.happy_hours)) sel.append(new Option(b, b));
+    $("kind").addEventListener("change", (e) => { state.kind = e.target.value; render(); });
     $("meal").addEventListener("change", (e) => { state.meal = e.target.value; render(); });
     $("day").addEventListener("change", (e) => { state.day = e.target.value; render(); });
     sel.addEventListener("change", (e) => { state.borough = e.target.value; render(); });

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Fixed-price restaurant menus in New York City that are cheap enough to count as Deals, each checked against the restaurant's own menu.">
+<meta name="description" content="Fixed-price restaurant menus and happy hours in New York City that are cheap enough to count, each checked against the restaurant's own page.">
 <title>NYC Deals</title>
 <!-- Home-screen app: the manifest, plus the icon iOS uses for Add to Home Screen. -->
 <link rel="manifest" href="app.webmanifest">
@@ -54,6 +54,8 @@ a.badge:hover { border-color: var(--ink-3); }
 .proof { margin: 8px 0 0; font-size: 12px; color: var(--ink-3); }
 .proof a { color: var(--ink-2); }
 .empty { background: var(--card); border: 1px dashed var(--line); border-radius: 12px; padding: 22px; color: var(--ink-2); }
+h2.section { font: 600 18px Georgia, serif; margin: 22px 0 10px; }
+.offers { font-size: 13px; color: var(--ink-2); }
 footer { margin-top: 28px; font-size: 12px; color: var(--ink-3); }
 footer a { color: var(--ink-2); }
 </style>
@@ -62,15 +64,18 @@ footer a { color: var(--ink-2); }
 <div class="wrap">
   <header>
     <h1>NYC <span>Deals</span></h1>
-    <p class="lede" id="rule">Fixed-price menus in New York City that are cheap enough to count as Deals.</p>
+    <p class="lede" id="rule">Fixed-price menus and happy hours in New York City that are cheap enough to count.</p>
   </header>
 
   <section class="filters" aria-label="Filters">
+    <label>Show
+      <select id="kind"><option value="all">Everything</option><option value="deals">Set menus</option><option value="happy_hours">Happy hours</option></select>
+    </label>
     <label>Meal
       <select id="meal"><option value="any">Any meal</option><option value="lunch">Lunch</option><option value="dinner">Dinner</option><option value="brunch">Brunch</option></select>
     </label>
     <label>Day
-      <select id="day"><option value="any">Any day</option><option value="today">Today</option>
+      <select id="day"><option value="any">Any day</option><option value="today">Today</option><option value="now">Happy hour now</option>
         <option value="mon">Monday</option><option value="tue">Tuesday</option><option value="wed">Wednesday</option>
         <option value="thu">Thursday</option><option value="fri">Friday</option><option value="sat">Saturday</option><option value="sun">Sunday</option></select>
     </label>
@@ -78,20 +83,23 @@ footer a { color: var(--ink-2); }
       <select id="borough"><option value="any">All boroughs</option></select>
     </label>
     <label>Price
-      <select id="max"><option value="any">Any Deal price</option><option value="30">Up to $30</option><option value="45">Up to $45</option><option value="60">Up to $60</option></select>
+      <select id="max"><option value="any">Any price</option><option value="10">Up to $10</option><option value="30">Up to $30</option><option value="45">Up to $45</option><option value="60">Up to $60</option></select>
     </label>
   </section>
 
   <p class="count" id="count" aria-live="polite"></p>
+  <h2 class="section" id="deals-head" hidden>Set menus</h2>
   <ul id="list"></ul>
-  <p class="empty" id="none" hidden>No Deal matches these filters.</p>
-  <p class="empty" id="empty" hidden>No confirmed Deals right now. New ones are added after each is checked against the restaurant's own menu, and Restaurant Week Deals appear while the program runs.</p>
+  <h2 class="section" id="hh-head" hidden>Happy hours</h2>
+  <ul id="hh-list"></ul>
+  <p class="empty" id="none" hidden>Nothing matches these filters.</p>
+  <p class="empty" id="empty" hidden>No confirmed Deals or Happy Hours right now. New ones are added after each is checked against the restaurant's own page, and Restaurant Week Deals appear while the program runs.</p>
 
   <footer>
-    <p>Sorted by price per course; Restaurant Week menus, whose course counts aren't published, come after by price. Badges are rankings from <a href="https://kejjeh.github.io/omakase/">The Restaurant Report</a>, <a href="https://kejjeh.github.io/nyc-eats/">NYC Eats</a> and <a href="https://kejjeh.github.io/nyc-restaurants/">the NYC award roster</a>, shown side by side and never combined. <span id="updated"></span></p>
+    <p>Set menus are sorted by price per course; Restaurant Week menus, whose course counts aren't published, come after by price. Happy hours are sorted by their cheapest item, and "Happy hour now" counts one whose opening or closing time isn't published as on, if the place is open. Badges are rankings from <a href="https://kejjeh.github.io/omakase/">The Restaurant Report</a>, <a href="https://kejjeh.github.io/nyc-eats/">NYC Eats</a> and <a href="https://kejjeh.github.io/nyc-restaurants/">the NYC award roster</a>, shown side by side and never combined. <span id="updated"></span></p>
   </footer>
 </div>
-<script src="family.js?v=2"></script>
-<script type="module" src="app.js?v=2"></script>
+<script src="family.js?v=3"></script>
+<script type="module" src="app.js?v=3"></script>
 </body>
 </html>

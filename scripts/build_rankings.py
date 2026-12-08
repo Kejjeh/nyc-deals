@@ -24,7 +24,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from deals import store  # noqa: E402
 from deals.rankings import merge, nyc_eats_badges, nyc_restaurants_badges, omakase_badges  # noqa: E402
 
-OMAKASE_LISTS = ("omakase", "italian")  # the two NYC lists; philly and kensington are not NYC
+# The NYC lists; philly and kensington are not NYC. Each needs an entry in deals.links.SITES.
+OMAKASE_LISTS = ("omakase", "italian", "pizza", "ramen", "bagels", "dimsum")
 
 
 def main(argv=None) -> None:
