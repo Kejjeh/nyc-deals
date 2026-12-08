@@ -1,4 +1,6 @@
-"""Find the Google place_id and coordinates for research Set Menus that lack them.
+"""Find the Google place_id and coordinates for research Set Menus and Happy Hours that lack them.
+
+Try the free `scripts/match_places.py` first: it finds most restaurants in NYC Eats' published data.
 
     python scripts/lookup_places.py            # dry run: lists what it would look up and the cost. Free.
     python scripts/lookup_places.py --spend    # BILLED: one Places Text Search per restaurant
@@ -31,7 +33,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from deals import store  # noqa: E402
 from deals.google_ledger import QuotaExhausted, reserve  # noqa: E402
-from deals.model import load_set_menus  # noqa: E402
 
 COST_PER_LOOKUP = 0.032
 TRUST_THRESHOLD = 0.80
@@ -99,11 +100,20 @@ def decide(menu_name: str, place: dict | None) -> dict:
             "google_name": google_name, "place_match": f"trusted ({score:.2f}, {today})"}
 
 
+def _rows_with_files():
+    menus, hours = store.load_research()
+    return [(m, store.SET_MENUS) for m in menus] + [(h, store.HAPPY_HOURS) for h in hours]
+
+
+def _all_rows():
+    return [r for r, _ in _rows_with_files()]
+
+
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--spend", action="store_true", help="make the billed calls")
     args = ap.parse_args(argv)
-    todo = needs_lookup(load_set_menus(store.SET_MENUS))
+    todo = needs_lookup(_all_rows())
     print(f"{len(todo)} restaurant(s) need a lookup: about ${len(todo) * COST_PER_LOOKUP:.2f}")
     for m in todo:
         print(f"  {m.restaurant} | {m.address}")
@@ -111,7 +121,7 @@ def main(argv=None) -> None:
         print("Dry run: nothing was called." if todo else "Nothing to do.")
         return
     key = _key()
-    menus = load_set_menus(store.SET_MENUS)
+    rows = _rows_with_files()
     for m in todo:
         try:
             place = search(m.restaurant, m.address, key)
@@ -119,9 +129,9 @@ def main(argv=None) -> None:
             # Every lookup before this one is already stored; the rest wait for next month.
             raise SystemExit(f"STOPPED at the monthly cap, nothing sent for {m.restaurant}: {e}")
         fields = decide(m.restaurant, place)
-        for other in menus:  # every Set Menu of the same restaurant gets the same result
+        for other, file in rows:  # every row of the same restaurant gets the same result
             if (other.restaurant, other.address) == (m.restaurant, m.address):
-                store.update_set_menu(store.SET_MENUS, other.id, **fields)
+                store.update_row(file, other.id, **fields)
         print(f"  {m.restaurant}: {fields['place_match']}")
 
 

@@ -1,10 +1,1013 @@
 {
- "generated_at": "2026-12-08T02:59:06+00:00",
+ "generated_at": "2026-12-08T03:01:59+00:00",
  "today": "2026-12-08",
  "caps": {
   "lunch": 45,
   "dinner": 75
  },
  "stale_after_days": 30,
- "deals": []
+ "happy_hour_cap": 10,
+ "deals": [],
+ "happy_hours": [
+  {
+   "id": "red-hook-lobster-pound-hh",
+   "restaurant": "Red Hook Lobster Pound",
+   "address": "284 Van Brunt St, Brooklyn, NY 11231",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "Dine-in only",
+   "cheapest": 1,
+   "cheapest_drink": 5,
+   "cheapest_food": 1,
+   "offers": [
+    {
+     "item": "Oysters, chef's selection, each",
+     "price": 1,
+     "kind": "food"
+    },
+    {
+     "item": "Gansett lager draft",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Rosé or Chardonnay, glass",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Fish tacos",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Margarita",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+   "proof_url": "https://redhooklobster.getbento.com/menus/",
+   "checked_on": "2026-12-08",
+   "notes": "Not on weekday holidays.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.41",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJXXhKdopawokRo9I9ZkB7GP0"
+    }
+   ],
+   "place_id": "ChIJXXhKdopawokRo9I9ZkB7GP0"
+  },
+  {
+   "id": "ten-bells-hh",
+   "restaurant": "The Ten Bells",
+   "address": "65 Irving Ave, Brooklyn, NY 11237",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": null,
+   "end": "19:00",
+   "where": "",
+   "cheapest": 1,
+   "cheapest_drink": null,
+   "cheapest_food": 1,
+   "offers": [
+    {
+     "item": "Oysters, each",
+     "price": 1,
+     "kind": "food"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Bushwick (West)",
+   "proof_url": "https://www.tenbellsbk.com/",
+   "checked_on": "2026-12-08",
+   "notes": "Wine specials and Spanish tapas too; walk-ins welcome.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.58",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJv5QvLQddwokR8sH0Q-NHt5Q"
+    }
+   ],
+   "place_id": "ChIJv5QvLQddwokR8sH0Q-NHt5Q"
+  },
+  {
+   "id": "trinity-place-hh",
+   "restaurant": "Trinity Place",
+   "address": "115 Broadway, New York, NY 10006",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "where": "",
+   "cheapest": 1.29,
+   "cheapest_drink": 9,
+   "cheapest_food": 1.29,
+   "offers": [
+    {
+     "item": "Tandoori chicken skewer, each (4 minimum)",
+     "price": 1.29,
+     "kind": "food"
+    },
+    {
+     "item": "Empanadas",
+     "price": 7.22,
+     "kind": "food"
+    },
+    {
+     "item": "Wine by the glass",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10.31,
+     "kind": "drink"
+    },
+    {
+     "item": "Burrata",
+     "price": 12.37,
+     "kind": "food"
+    },
+    {
+     "item": "Bucket of 4 bottled beers",
+     "price": 20.62,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://trinityplacenyc.com/new-york-fidi-trinity-place-bar-and-restaurant-happy-hour-menu",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.41",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ4_AAQhdawokRzbYlVLyzKlk"
+    }
+   ],
+   "place_id": "ChIJ4_AAQhdawokRzbYlVLyzKlk"
+  },
+  {
+   "id": "fraunces-tavern-hh",
+   "restaurant": "Fraunces Tavern",
+   "address": "54 Pearl St, New York, NY 10004",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "Independence Bar and Lafayette's Hideout",
+   "cheapest": 1.5,
+   "cheapest_drink": 7,
+   "cheapest_food": 1.5,
+   "offers": [
+    {
+     "item": "Oysters, each (6 minimum)",
+     "price": 1.5,
+     "kind": "food"
+    },
+    {
+     "item": "SingleCut Nice draft, 14 oz",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Escorihuela 1884 Malbec",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Irish Mule",
+     "price": 15,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://frauncestavern.com/new-york-fidi-battery-park-downtown-lower-east-side-tribeca-city-hall-south-street-seaport-fraunces-tavern-menus-happy-hour",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.50",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJn-PPbBRawokR3o5lQeBaB_w"
+    }
+   ],
+   "place_id": "ChIJn-PPbBRawokR3o5lQeBaB_w"
+  },
+  {
+   "id": "conwell-golden-hour",
+   "restaurant": "Conwell Coffee & Cocktail Hall",
+   "address": "6 Hanover St, New York, NY 10005",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:30",
+   "end": "19:00",
+   "where": "",
+   "cheapest": 2,
+   "cheapest_drink": 12,
+   "cheapest_food": 2,
+   "offers": [
+    {
+     "item": "Beau Soleil oysters, each",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Classic or espresso martini",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "FiDi Happy Meal: steak sandwich dip or Caesar, tots and a martini",
+     "price": 25,
+     "kind": "food"
+    }
+   ],
+   "borough": null,
+   "neighborhood": null,
+   "proof_url": "https://conwellhall.com/app/uploads/2026/03/CCH_Golden-Hour_WEB.pdf",
+   "checked_on": "2026-12-08",
+   "notes": "Called Golden Hour.",
+   "rankings": [],
+   "place_id": null
+  },
+  {
+   "id": "mermaid-inn-uws-hh",
+   "restaurant": "The Mermaid Inn",
+   "address": "335 Columbus Ave, New York, NY 10023",
+   "days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "16:30",
+   "end": "18:00",
+   "where": "",
+   "cheapest": 2,
+   "cheapest_drink": null,
+   "cheapest_food": 2,
+   "offers": [
+    {
+     "item": "Chef's choice oysters or littleneck clams, each (6 minimum)",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Mini clam chowder",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Mini fish taco, each",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Spinach and artichoke dip",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Grilled shrimp and avocado slider, each",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Crispy calamari",
+     "price": 12,
+     "kind": "food"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Upper West Side (Central)",
+   "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.58",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJd7KhRQBZwokR7dweqs5pnec"
+    }
+   ],
+   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec"
+  },
+  {
+   "id": "mermaid-inn-uws-hh-mon",
+   "restaurant": "The Mermaid Inn",
+   "address": "335 Columbus Ave, New York, NY 10023",
+   "days": [
+    "mon"
+   ],
+   "start": null,
+   "end": null,
+   "where": "",
+   "cheapest": 2,
+   "cheapest_drink": null,
+   "cheapest_food": 2,
+   "offers": [
+    {
+     "item": "Chef's choice oysters or littleneck clams, each (6 minimum)",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Mini clam chowder",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Mini fish taco, each",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Spinach and artichoke dip",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Grilled shrimp and avocado slider, each",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Crispy calamari",
+     "price": 12,
+     "kind": "food"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Upper West Side (Central)",
+   "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
+   "checked_on": "2026-12-08",
+   "notes": "Monday all night.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.58",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJd7KhRQBZwokR7dweqs5pnec"
+    }
+   ],
+   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec"
+  },
+  {
+   "id": "becketts-hh",
+   "restaurant": "Beckett's",
+   "address": "81 Pearl St, New York, NY 10004",
+   "days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "14:30",
+   "end": "18:30",
+   "where": "",
+   "cheapest": 4,
+   "cheapest_drink": 7,
+   "cheapest_food": 4,
+   "offers": [
+    {
+     "item": "Slider, each",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Light domestic draft",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Bottled beer and cans",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Side of fries",
+     "price": 7,
+     "kind": "food"
+    },
+    {
+     "item": "Draft beer",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Prosecco",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Nachos",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Well drinks",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "House wine",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Margarita",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "borough": null,
+   "neighborhood": null,
+   "proof_url": "https://www.beckettsny.com/menu/",
+   "checked_on": "2026-12-08",
+   "notes": "Draft excludes Guinness and Asahi.",
+   "rankings": [],
+   "place_id": null
+  },
+  {
+   "id": "clover-club-hh",
+   "restaurant": "Clover Club",
+   "address": "210 Smith St, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "",
+   "cheapest": 5,
+   "cheapest_drink": 7,
+   "cheapest_food": 5,
+   "offers": [
+    {
+     "item": "Bar snacks: olives, crisps or fries",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Brooklyn Lager",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Clover Club classic cocktails",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine by the glass",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+   "proof_url": "https://www.cloverclubny.com/happy-hour",
+   "checked_on": "2026-12-08",
+   "notes": "Half-price half dozen oysters too.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.59",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJD1nl_lBawokRmefauQpPr7Q"
+    }
+   ],
+   "place_id": "ChIJD1nl_lBawokRmefauQpPr7Q"
+  },
+  {
+   "id": "mezze-on-the-river-hh",
+   "restaurant": "Mezze on the River",
+   "address": "375 South End Ave, New York, NY 10280",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "Indoors and at the bar",
+   "cheapest": 6,
+   "cheapest_drink": 6,
+   "cheapest_food": 7,
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Dips and grilled pita",
+     "price": 7,
+     "kind": "food"
+    },
+    {
+     "item": "Wine",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "borough": null,
+   "neighborhood": null,
+   "proof_url": "https://www.mezzeontheriver.com/menu/happy-hour/",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [],
+   "place_id": null
+  },
+  {
+   "id": "becketts-surfside-hh",
+   "restaurant": "Beckett's",
+   "address": "81 Pearl St, New York, NY 10004",
+   "days": [
+    "mon",
+    "tue"
+   ],
+   "start": null,
+   "end": null,
+   "where": "",
+   "cheapest": 7,
+   "cheapest_drink": 7,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Surfside can",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Egan's can",
+     "price": 7,
+     "kind": "drink"
+    }
+   ],
+   "borough": null,
+   "neighborhood": null,
+   "proof_url": "https://www.beckettsny.com/menu/",
+   "checked_on": "2026-12-08",
+   "notes": "Surfside Happy Hour, all day.",
+   "rankings": [],
+   "place_id": null
+  },
+  {
+   "id": "el-vez-hh",
+   "restaurant": "El Vez",
+   "address": "259 Vesey St, New York, NY 10282",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "Bar area only",
+   "cheapest": 7,
+   "cheapest_drink": 7,
+   "cheapest_food": 10,
+   "offers": [
+    {
+     "item": "El Vez Solid Gold",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Tecate and a shot of tequila",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Modelo and a shot of mezcal",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Chicken tinga empanaditas, 6",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Pinot Grigio or Malbec",
+     "price": 11,
+     "kind": "drink"
+    },
+    {
+     "item": "Mushroom quesadillas",
+     "price": 12,
+     "kind": "food"
+    },
+    {
+     "item": "Spicy wings, 6",
+     "price": 12,
+     "kind": "food"
+    },
+    {
+     "item": "Birria fries",
+     "price": 14,
+     "kind": "food"
+    },
+    {
+     "item": "Flavored margarita pitcher",
+     "price": 50,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://elveznyc.com/",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.31",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJUSnLnRtawokRvxs34iq8GpQ"
+    }
+   ],
+   "place_id": "ChIJUSnLnRtawokRvxs34iq8GpQ"
+  },
+  {
+   "id": "el-vez-hh-fri",
+   "restaurant": "El Vez",
+   "address": "259 Vesey St, New York, NY 10282",
+   "days": [
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "19:00",
+   "where": "Bar area only",
+   "cheapest": 7,
+   "cheapest_drink": 7,
+   "cheapest_food": 10,
+   "offers": [
+    {
+     "item": "El Vez Solid Gold",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Tecate and a shot of tequila",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Modelo and a shot of mezcal",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Chicken tinga empanaditas, 6",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Pinot Grigio or Malbec",
+     "price": 11,
+     "kind": "drink"
+    },
+    {
+     "item": "Mushroom quesadillas",
+     "price": 12,
+     "kind": "food"
+    },
+    {
+     "item": "Spicy wings, 6",
+     "price": 12,
+     "kind": "food"
+    },
+    {
+     "item": "Birria fries",
+     "price": 14,
+     "kind": "food"
+    },
+    {
+     "item": "Flavored margarita pitcher",
+     "price": 50,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://elveznyc.com/",
+   "checked_on": "2026-12-08",
+   "notes": "The menu says 2–7pm on Friday; the hours box on the same page says 12–7pm.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.31",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJUSnLnRtawokRvxs34iq8GpQ"
+    }
+   ],
+   "place_id": "ChIJUSnLnRtawokRvxs34iq8GpQ"
+  },
+  {
+   "id": "mezcali-hh",
+   "restaurant": "Mezcali",
+   "address": "83 Maiden Ln, New York, NY 10038",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "cheapest": 7,
+   "cheapest_drink": 7,
+   "cheapest_food": 7.95,
+   "offers": [
+    {
+     "item": "Monopolio beer",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Lagunitas",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Chips and salsas",
+     "price": 7.95,
+     "kind": "food"
+    },
+    {
+     "item": "Elotes",
+     "price": 7.95,
+     "kind": "food"
+    },
+    {
+     "item": "Michelada",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Margarita",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Mezcalita",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Malbec or Sauvignon Blanc",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Ceviche del dia",
+     "price": 8.95,
+     "kind": "food"
+    },
+    {
+     "item": "Ancestral Old Fashioned",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://www.mezcalinyc.com/menu",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.79",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJA12lvtpbwokRx1g73PPypIM"
+    }
+   ],
+   "place_id": "ChIJA12lvtpbwokRx1g73PPypIM"
+  },
+  {
+   "id": "watermark-hh",
+   "restaurant": "Watermark",
+   "address": "78 South St, Pier 15, New York, NY 10038",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "cheapest": 8,
+   "cheapest_drink": 8,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Canned cocktails",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Select wine",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Jumbo margarita carafe",
+     "price": 60,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://www.watermarkny.com/menu/happy-hour/",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.31",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ7ek7qdRbwokRt3sVsitU9r4"
+    }
+   ],
+   "place_id": "ChIJ7ek7qdRbwokRt3sVsitU9r4"
+  },
+  {
+   "id": "watermark-hh-fri",
+   "restaurant": "Watermark",
+   "address": "78 South St, Pier 15, New York, NY 10038",
+   "days": [
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "where": "",
+   "cheapest": 8,
+   "cheapest_drink": 8,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Canned cocktails",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Select wine",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Jumbo margarita carafe",
+     "price": 60,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://www.watermarkny.com/menu/happy-hour/",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.31",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ7ek7qdRbwokRt3sVsitU9r4"
+    }
+   ],
+   "place_id": "ChIJ7ek7qdRbwokRt3sVsitU9r4"
+  },
+  {
+   "id": "ms-alice-hh",
+   "restaurant": "Ms. Alice",
+   "address": "79 Rivington St, New York, NY 10002",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "",
+   "cheapest": 10,
+   "cheapest_drink": 10,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Wine, daily selection",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Negroni",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Spritz",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Martini",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Espresso martini",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Gimlet",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Lower East Side",
+   "proof_url": "https://www.msalicenyc.com/menu",
+   "checked_on": "2026-12-08",
+   "notes": "Called Aperitivo Hour. $2 off all beer.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.81",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJi0n_G39ZwokRNBBYQQzlbxI"
+    }
+   ],
+   "place_id": "ChIJi0n_G39ZwokRNBBYQQzlbxI"
+  }
+ ]
 }
