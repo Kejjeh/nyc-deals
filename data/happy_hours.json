@@ -1053,6 +1053,3048 @@
    "google_name": "Suyo Gastrofusion",
    "place_match": "trusted (1.00, 2026-12-07)",
    "proof_hash": "5795c643257adb28"
+  },
+  {
+   "id": "ilios-taverna-hh",
+   "restaurant": "Ilios Taverna",
+   "address": "3005 Middletown Rd, Bronx, NY 10461",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "12:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://iliostaverna.com/happy-hour-menu/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJXZTlKgCLwokRBdRdeKb1dSw",
+   "lat": 40.8441014,
+   "lng": -73.8301761,
+   "google_name": "Ilios Taverna",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "6df83719ca1b0dee"
+  },
+  {
+   "id": "tin-marin-tapas-hh-mon-thu",
+   "restaurant": "Tin Marín Tapas",
+   "address": "3708 Riverdale Ave, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": "15:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "All beers",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Sangria",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Margaritas",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "House wines",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.tinmarintapas.com/menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Flavored margarita or sangria +$1.",
+   "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s",
+   "lat": 40.887039699999995,
+   "lng": -73.9068549,
+   "google_name": "Tin Marín Tapas",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0b550956bc895a5e"
+  },
+  {
+   "id": "tin-marin-tapas-hh-fri",
+   "restaurant": "Tin Marín Tapas",
+   "address": "3708 Riverdale Ave, Bronx, NY 10463",
+   "days": [
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "All beers",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Sangria",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Margaritas",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "House wines",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.tinmarintapas.com/menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Flavored margarita or sangria +$1.",
+   "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s",
+   "lat": 40.887039699999995,
+   "lng": -73.9068549,
+   "google_name": "Tin Marín Tapas",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0b550956bc895a5e"
+  },
+  {
+   "id": "flame-bronx-hh",
+   "restaurant": "Flame",
+   "address": "5740 Broadway Unit 5, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:30",
+   "end": "19:30",
+   "where": "",
+   "offers": [
+    {
+     "item": "All beers",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "Lychee martini",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Red or white wine",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Signature cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.flameriverdale.com/happyhours",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Signature cocktails except the Rum-Bowl and Tokyo Mule.",
+   "place_id": "ChIJPXS0R73zwokRWl5P4-BsJ7w",
+   "lat": 40.8827421,
+   "lng": -73.90155770000001,
+   "google_name": "Flame Bronx",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "1ef042619469d381"
+  },
+  {
+   "id": "home-bx-steak-hh",
+   "restaurant": "Home BX Steak",
+   "address": "224 W 238th St, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "12:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Oysters, each",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Tequila shots",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "Most beers",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine, sangria, mojitos or margaritas",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Empanadas",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Calamares",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Croquetas",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Wings",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Pork belly",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Nachos",
+     "price": 12,
+     "kind": "food"
+    },
+    {
+     "item": "Chimi sliders",
+     "price": 12,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.homebxsteak.com/happy-hour",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w",
+   "lat": 40.884724299999995,
+   "lng": -73.8998893,
+   "google_name": "Home BX Steak",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "3b10af00ef1328e8"
+  },
+  {
+   "id": "home-bx-steak-hh-tue",
+   "restaurant": "Home BX Steak",
+   "address": "224 W 238th St, Bronx, NY 10463",
+   "days": [
+    "tue"
+   ],
+   "start": null,
+   "end": null,
+   "where": "",
+   "offers": [
+    {
+     "item": "Oysters, each",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Tequila shots",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "Most beers",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine, sangria, mojitos or margaritas",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Empanadas",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Calamares",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Croquetas",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Wings",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Pork belly",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Nachos",
+     "price": 12,
+     "kind": "food"
+    },
+    {
+     "item": "Chimi sliders",
+     "price": 12,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.homebxsteak.com/happy-hour",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Tuesday: all day.",
+   "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w",
+   "lat": 40.884724299999995,
+   "lng": -73.8998893,
+   "google_name": "Home BX Steak",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "3b10af00ef1328e8"
+  },
+  {
+   "id": "rosas-at-park-hh-all-day",
+   "restaurant": "Rosa's At Park",
+   "address": "2568 Park Ave, Bronx, NY 10451",
+   "days": [
+    "mon",
+    "wed"
+   ],
+   "start": null,
+   "end": null,
+   "where": "",
+   "offers": [
+    {
+     "item": "Well shots",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Beers",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Wines",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Well drinks",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Margaritas or mojitos",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Classic cocktails",
+     "price": 9,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://rosaatpark.com/bronx-bronx-rosa-s-at-park-food-menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Monday and Wednesday: all day.",
+   "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q",
+   "lat": 40.812850499999996,
+   "lng": -73.9283126,
+   "google_name": "Rosa's At Park",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ad5204d1c9e7fbfa"
+  },
+  {
+   "id": "rosas-at-park-hh",
+   "restaurant": "Rosa's At Park",
+   "address": "2568 Park Ave, Bronx, NY 10451",
+   "days": [
+    "tue",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Well shots",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Beers",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Wines",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Well drinks",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Margaritas or mojitos",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Classic cocktails",
+     "price": 9,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://rosaatpark.com/bronx-bronx-rosa-s-at-park-food-menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q",
+   "lat": 40.812850499999996,
+   "lng": -73.9283126,
+   "google_name": "Rosa's At Park",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ad5204d1c9e7fbfa"
+  },
+  {
+   "id": "playoffs-sport-lounge-hh",
+   "restaurant": "Playoffs Sport Lounge",
+   "address": "5668 Broadway, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "20:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Tacos, 2 for",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Chicken quesadilla",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Chicharrón de pollo",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Classic burger",
+     "price": 15,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.playoffsnyc.com/our-menus",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJBSmBtZfzwokRBFWXpuSb0q0",
+   "lat": 40.8807045,
+   "lng": -73.9026152,
+   "google_name": "Playoffs Sport Lounge",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "120f378f2244f80e"
+  },
+  {
+   "id": "kingsbridge-social-club-hh",
+   "restaurant": "Kingsbridge Social Club",
+   "address": "3625 Kingsbridge Ave, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Eggplant roll-up",
+     "price": 6,
+     "kind": "food"
+    },
+    {
+     "item": "3 meatballs",
+     "price": 7,
+     "kind": "food"
+    },
+    {
+     "item": "3 wings",
+     "price": 7,
+     "kind": "food"
+    },
+    {
+     "item": "Pizza fritte",
+     "price": 7,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.kingsbridgesocialclub.com/happy-hour",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "$2 off draft beer, wine and sangria.",
+   "place_id": "ChIJL0e13bzzwokRulAKSvMY5rw",
+   "lat": 40.884581,
+   "lng": -73.901999,
+   "google_name": "Kingsbridge Social Club",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "4d5d47f6a5d3d4d7"
+  },
+  {
+   "id": "drips-hh",
+   "restaurant": "Drips Restaurant and Lounge",
+   "address": "684 E 241st St, Bronx, NY 10470",
+   "days": [
+    "wed",
+    "thu"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "Bar and lounge",
+   "offers": [
+    {
+     "item": "Heineken or Corona",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "House shots",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Fries",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Rum punch or margarita",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Tacos, wings or quesadilla",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Sip and bite",
+     "price": 9.99,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.dripsnyc.com/menus/happy-hour",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo",
+   "lat": 40.9034664,
+   "lng": -73.8509648,
+   "google_name": "Drips Restaurant and Lounge",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "45331f5704cd4be6"
+  },
+  {
+   "id": "drips-hh-fri",
+   "restaurant": "Drips Restaurant and Lounge",
+   "address": "684 E 241st St, Bronx, NY 10470",
+   "days": [
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "Bar and lounge",
+   "offers": [
+    {
+     "item": "Heineken or Corona",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "House shots",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Fries",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Rum punch or margarita",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Tacos, wings or quesadilla",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Sip and bite",
+     "price": 9.99,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.dripsnyc.com/menus/happy-hour",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo",
+   "lat": 40.9034664,
+   "lng": -73.8509648,
+   "google_name": "Drips Restaurant and Lounge",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "45331f5704cd4be6"
+  },
+  {
+   "id": "metate-hh",
+   "restaurant": "Metate",
+   "address": "3515 Johnson Ave, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "11:00",
+   "end": "19:00",
+   "where": "Bar and tables",
+   "offers": [
+    {
+     "item": "Piña colada",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Sangria",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Well drinks",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Tequila shot",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Lime margarita",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://metateriverdalerestaurant.com/happy-hour/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJY4egG7_zwokRzfCjNkCrQAI",
+   "lat": 40.886077199999995,
+   "lng": -73.9100217,
+   "google_name": "Metate",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "09b6e6556c075dde"
+  },
+  {
+   "id": "greyz-bistro-hh",
+   "restaurant": "Greyz Bistro",
+   "address": "1171 St Johns Pl, Brooklyn, NY 11213",
+   "days": [
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beers",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Margarita, rum punch or lemon drop",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Wings, spring rolls or saltfish fritters",
+     "price": 10,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.greyzbistro.com/happy-hour",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJfbMdAOhbwokRAFMM9nVXAW8",
+   "lat": 40.6712389,
+   "lng": -73.9395412,
+   "google_name": "Greyz Bistro",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "85241a3920d50c1c"
+  },
+  {
+   "id": "chavelas-hh",
+   "restaurant": "Chavela's",
+   "address": "736 Franklin Ave, Brooklyn, NY 11238",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Tacos",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Beers",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Micheladas",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Draft margaritas or sangria",
+     "price": 9,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://chavelasnyc.com/dinner/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJJ5J8yJ9bwokRjpOkpYgii5k",
+   "lat": 40.6734559,
+   "lng": -73.9572247,
+   "google_name": "Chavela's",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ed5ff17eca497d10"
+  },
+  {
+   "id": "fogo-de-chao-brooklyn-hh",
+   "restaurant": "Fogo de Chão",
+   "address": "445 Albee Square W, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": null,
+   "end": null,
+   "where": "Bar Fogo",
+   "offers": [
+    {
+     "item": "Beers",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "South American wines",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://fogodechao.com/location/brooklyn/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "All day.",
+   "place_id": "ChIJpzhgZ_ZbwokRZfnZ0DQkpVg",
+   "lat": 40.6913407,
+   "lng": -73.98250929999999,
+   "google_name": "Fogo de Chão Brazilian Steakhouse",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "05c9081abce58a3b"
+  },
+  {
+   "id": "tutt-heights-cafe-hh",
+   "restaurant": "Tutt Heights Cafe",
+   "address": "47 Hicks St, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Non-alcoholic beer",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Fries",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Wine",
+     "price": 7,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://tutt-heights-brooklyn.cloveronline.com/menu/all",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJAQAsDTdawokRbXcJnQ55gBM",
+   "lat": 40.700213,
+   "lng": -73.993316,
+   "google_name": "Tutt Heights Cafe",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "090def18a09ec9b5"
+  },
+  {
+   "id": "strange-delight-hh",
+   "restaurant": "Strange Delight",
+   "address": "63 Lafayette Ave, Brooklyn, NY 11217",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": "17:00",
+   "end": "18:30",
+   "where": "",
+   "offers": [
+    {
+     "item": "Oysters, each",
+     "price": 2,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.strangedelight.nyc/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJSZ__agBbwokRFqNZkOBfbsk",
+   "lat": 40.6873624,
+   "lng": -73.9760048,
+   "google_name": "Strange Delight",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ffc8a480b88ce4bc"
+  },
+  {
+   "id": "velvet-room-hh",
+   "restaurant": "Velvet Room",
+   "address": "63 Sutter Ave, Brooklyn, NY 11212",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Hennessy shots",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Beers and wine",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Classic margarita",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Beer bucket",
+     "price": 25,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.velvetroombk.com/about-8",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJxeHdPCVdwokRe_xaKbxRZ7U",
+   "lat": 40.6658514,
+   "lng": -73.9201605,
+   "google_name": "VELVET ROOM",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7a911d6ab82fa959"
+  },
+  {
+   "id": "bijans-hh",
+   "restaurant": "Bijan's",
+   "address": "81 Hoyt St, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "House wine",
+     "price": 11,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://bijansbrooklyn.com/food-menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "$3 off cocktails.",
+   "place_id": "ChIJ9dhbu01awokRdKfkixsK10w",
+   "lat": 40.687971399999995,
+   "lng": -73.9867095,
+   "google_name": "Bijan's",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "b0877ea8fb213829"
+  },
+  {
+   "id": "black-forest-brooklyn-hh",
+   "restaurant": "Black Forest Brooklyn",
+   "address": "733 Fulton St, Brooklyn, NY 11217",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": null,
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Half liter of HB",
+     "price": 6,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.blackforestbrooklyn.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Weekdays until 6 PM, except holidays.",
+   "place_id": "ChIJ8WoPpbFbwokRIzqmB9MYQm4",
+   "lat": 40.6867553,
+   "lng": -73.9750998,
+   "google_name": "Black Forest Brooklyn",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "683a3edcc9d34ff8"
+  },
+  {
+   "id": "leles-roman-hh",
+   "restaurant": "Lele's Roman",
+   "address": "252 Schermerhorn St, Brooklyn, NY 11217",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "Bar and high tops",
+   "offers": [
+    {
+     "item": "Roman bites",
+     "price": 7,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.lelesroman.com/our-bar/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ__CJJwJbwokRj_bp4d16M5I",
+   "lat": 40.6878762,
+   "lng": -73.9838418,
+   "google_name": "Lele's Roman",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "415b1146b39bbfef"
+  },
+  {
+   "id": "arden-hh",
+   "restaurant": "Arden",
+   "address": "788 Franklin Ave, Brooklyn, NY 11238",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Oysters, each",
+     "price": 2.75,
+     "kind": "food"
+    },
+    {
+     "item": "Coconut shrimp",
+     "price": 7,
+     "kind": "food"
+    },
+    {
+     "item": "Lager",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Slider",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Burrata",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Wings",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Wines",
+     "price": 11,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 11,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.ardenbk.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJZ4ItFoVbwokRHlQHjgwVqsk",
+   "lat": 40.6716888,
+   "lng": -73.9577448,
+   "google_name": "Arden",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "203d47790de3d2dc"
+  },
+  {
+   "id": "hey-thai-hh",
+   "restaurant": "Hey Thai",
+   "address": "127 John St, New York, NY 10038",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Sangria or mango mojito",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://hey-thai-nyc.com/drink-menu/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJJU3qKzRbwokRbfw1WrUWIJ4",
+   "lat": 40.707359499999995,
+   "lng": -74.0052138,
+   "google_name": "Hey Thai",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "889cbc181ae5f2bb"
+  },
+  {
+   "id": "hey-thai-hh-weekend",
+   "restaurant": "Hey Thai",
+   "address": "127 John St, New York, NY 10038",
+   "days": [
+    "sat",
+    "sun"
+   ],
+   "start": "15:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Sangria or mango mojito",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://hey-thai-nyc.com/drink-menu/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJJU3qKzRbwokRbfw1WrUWIJ4",
+   "lat": 40.707359499999995,
+   "lng": -74.0052138,
+   "google_name": "Hey Thai",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "889cbc181ae5f2bb"
+  },
+  {
+   "id": "song-e-napule-west-village-hh",
+   "restaurant": "Song' E Napule",
+   "address": "132 W Houston St, New York, NY 10012",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Peroni bottle",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Cabernet Sauvignon or Vermentino",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Spritz",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.songenapule.us/west-village-menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ04qK9Y1ZwokRgw_VSJz_lAY",
+   "lat": 40.727921599999995,
+   "lng": -74.0014088,
+   "google_name": "Song' E Napule",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "13134e296c64f108"
+  },
+  {
+   "id": "fogo-de-chao-wtc-hh",
+   "restaurant": "Fogo de Chão",
+   "address": "40 Cortlandt Wy Tower 3, Space 1340, New York, NY 10007",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": null,
+   "end": null,
+   "where": "Bar Fogo",
+   "offers": [
+    {
+     "item": "Beers",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "South American wines",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://fogodechao.com/location/world-trade-center/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "All day.",
+   "place_id": "ChIJh4dG-7JbwokRxmnHUUnscBQ",
+   "lat": 40.7109156,
+   "lng": -74.0116917,
+   "google_name": "Fogo de Chão Brazilian Steakhouse",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "c47d20cb8811882e"
+  },
+  {
+   "id": "mino-brasserie-hh",
+   "restaurant": "Mino Brasserie",
+   "address": "225 W 12th St, New York, NY 10011",
+   "days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sun"
+   ],
+   "start": "16:30",
+   "end": "18:00",
+   "where": "Bar",
+   "offers": [
+    {
+     "item": "PEI oysters, each",
+     "price": 2.5,
+     "kind": "food"
+    },
+    {
+     "item": "Wines by the glass",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Spritz",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://minobrasserie.com/menu/happy-hour",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJh0Elkf1ZwokRrFXIVkSPvKU",
+   "lat": 40.7377938,
+   "lng": -74.0016243,
+   "google_name": "Mino Brasserie",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "feda04105ae119f9"
+  },
+  {
+   "id": "sempre-oggi-hh",
+   "restaurant": "Sempre Oggi",
+   "address": "164 W 75th St, New York, NY 10023",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "Bar",
+   "offers": [
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.semprenyc.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ25ryEZ5ZwokRNUaYyZc52_8",
+   "lat": 40.7802763,
+   "lng": -73.97988939999999,
+   "google_name": "Sempre Oggi",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "f4bfe655c217afc6"
+  },
+  {
+   "id": "foursome-hh",
+   "restaurant": "Foursome",
+   "address": "9 Jones St, New York, NY 10014",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Small bites",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Drinks",
+     "price": 6,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://foursomenyc.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJpwziPABZwokRSbS8krTax2s",
+   "lat": 40.7323265,
+   "lng": -74.0022166,
+   "google_name": "Foursome Restaurant and Bar",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "30bc2b1d5ef77948"
+  },
+  {
+   "id": "amelias-hh",
+   "restaurant": "Amelia's",
+   "address": "450 Park Ave S, New York, NY 10016",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Oysters, each (6 minimum)",
+     "price": 1.5,
+     "kind": "food"
+    },
+    {
+     "item": "Fries",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Surfsides, spiked seltzers or Miller Lite",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Spritzes, well drinks, wines or martinis",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Chips and guacamole",
+     "price": 10,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.amelias.nyc/menus/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJl8lNGklZwokR74ZlsWi3uoY",
+   "lat": 40.744984699999996,
+   "lng": -73.983182,
+   "google_name": "Amelia's",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "30cc6719208718a4"
+  },
+  {
+   "id": "la-parisienne-hh",
+   "restaurant": "La Parisienne",
+   "address": "9 Maiden Ln, New York, NY 10038",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer or cider",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine by the glass",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.laparisiennenyc.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJt1KQKxhawokRujL-AUeoW-Y",
+   "lat": 40.70959,
+   "lng": -74.009362,
+   "google_name": "La Parisienne",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "636d39ccd4cb2253"
+  },
+  {
+   "id": "bobo-hh",
+   "restaurant": "Bobo",
+   "address": "181 W 10th St, New York, NY 10014",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "The den",
+   "offers": [
+    {
+     "item": "Oysters, each",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Wines",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.bobonyc.com/menus/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "L'Apéro.",
+   "place_id": "ChIJn6dnQpRZwokRqXNiYx0ZzLw",
+   "lat": 40.7344552,
+   "lng": -74.0026304,
+   "google_name": "Bobo",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "783c6dd049ed0d90"
+  },
+  {
+   "id": "eccolo-hh",
+   "restaurant": "Eccolo",
+   "address": "315 W 48th St, New York, NY 10036",
+   "days": [
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": null,
+   "end": null,
+   "where": "Bar or outside",
+   "offers": [
+    {
+     "item": "Oysters, each (6 minimum)",
+     "price": 1.5,
+     "kind": "food"
+    },
+    {
+     "item": "Domestic beer",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Red or white sangria",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "House wine",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Aperol spritz or mimosa",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://eccolonyc.com/food-menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "All day, while oysters last.",
+   "place_id": "ChIJLw4CvMJZwokRvHDNjvd2gDM",
+   "lat": 40.7615255,
+   "lng": -73.987697,
+   "google_name": "Eccolo Italian Restaurant",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "61fb5f4f33ddb67d"
+  },
+  {
+   "id": "bondi-sushi-grand-central-hh",
+   "restaurant": "Bondi Sushi",
+   "address": "461 5th Ave, New York, NY 10017",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Hand rolls",
+     "price": 5,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://bondisushi.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
+   "place_id": "ChIJO-U0bxJZwokRDWdwHFLEsj4",
+   "lat": 40.7523671,
+   "lng": -73.9814987,
+   "google_name": "Bondi Sushi",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
+  },
+  {
+   "id": "bondi-sushi-uws-hh",
+   "restaurant": "Bondi Sushi",
+   "address": "2052 Broadway, New York, NY 10023",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Hand rolls",
+     "price": 5,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://bondisushi.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
+   "place_id": "ChIJU6NNZcBZwokRwDFLapDiSDs",
+   "lat": 40.777321199999996,
+   "lng": -73.98180649999999,
+   "google_name": "Bondi Sushi",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
+  },
+  {
+   "id": "bondi-sushi-tribeca-hh",
+   "restaurant": "Bondi Sushi",
+   "address": "275 Greenwich St, New York, NY 10007",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Hand rolls",
+     "price": 5,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://bondisushi.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
+   "place_id": "ChIJV0nkRolbwokR1xFkYW5BCNc",
+   "lat": 40.7151719,
+   "lng": -74.0109679,
+   "google_name": "Bondi Sushi",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
+  },
+  {
+   "id": "bondi-sushi-ues-hh",
+   "restaurant": "Bondi Sushi",
+   "address": "1140 3rd Ave, New York, NY 10065",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Hand rolls",
+     "price": 5,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://bondisushi.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
+   "place_id": "ChIJ02NSt55ZwokRVjivTKtQWc8",
+   "lat": 40.766525,
+   "lng": -73.9632017,
+   "google_name": "Bondi Sushi",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
+  },
+  {
+   "id": "bondi-sushi-nomad-hh",
+   "restaurant": "Bondi Sushi",
+   "address": "246 5th Ave, New York, NY 10001",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Hand rolls",
+     "price": 5,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://bondisushi.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
+   "place_id": "ChIJBxKYEqZZwokR1-EW0_lSSUs",
+   "lat": 40.744765099999995,
+   "lng": -73.9878047,
+   "google_name": "Bondi Sushi",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
+  },
+  {
+   "id": "lithos-hh",
+   "restaurant": "Lithos",
+   "address": "151 Maiden Ln, New York, NY 10038",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "13:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Bottled beers",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Wines",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Rosé or sparkling",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Blood orange spritz",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Margaritas or mixed drinks",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://lithosnyc.com/food-menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ4abcLXNbwokRVjkolmXB4TM",
+   "lat": 40.7057375,
+   "lng": -74.0051538,
+   "google_name": "Lithos Mediterranean Cuisine",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "6c313fcaf523807c"
+  },
+  {
+   "id": "the-wolfe-hh",
+   "restaurant": "The Wolfe",
+   "address": "425 Amsterdam Ave, New York, NY 10024",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "11:30",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer bottles and cans",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Draft beers",
+     "price": 6,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.thewolfenyc.com/menus/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ7bVx_8RZwokR1CtZHxbP4vg",
+   "lat": 40.7840177,
+   "lng": -73.9774888,
+   "google_name": "The Wolfe",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "390621c19f4cb291"
+  },
+  {
+   "id": "pepe-rosso-hh",
+   "restaurant": "Pepe Rosso",
+   "address": "168 Sullivan St #1, New York, NY 10012",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beers or house wines",
+     "price": 5,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://peperossotogo.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ1YPD7o1ZwokRovclLvtvx8M",
+   "lat": 40.7279024,
+   "lng": -74.0013162,
+   "google_name": "Pepe Rosso",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e9ab1695d81b0e0"
+  },
+  {
+   "id": "the-rutherford-hh",
+   "restaurant": "The Rutherford",
+   "address": "W 33rd St, New York, NY 10119",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "11:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer of the week",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "All draft beer",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Margaritas",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.therutherfordnyc.com/menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "proof_hash": "5aa5b709a31dd57c"
+  },
+  {
+   "id": "the-clam-hh",
+   "restaurant": "The Clam",
+   "address": "420 Hudson St, New York, NY 10014",
+   "days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Narragansett lager",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Cucumber cooler",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine by the glass",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.theclamnyc.com/menus/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJlbeHNO1ZwokRMmA4nr55vBw",
+   "lat": 40.7303199,
+   "lng": -74.0065674,
+   "google_name": "The Clam",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "5ce33bdcdf97497e"
+  },
+  {
+   "id": "avenida-hh",
+   "restaurant": "Avenida",
+   "address": "1 Pennsylvania Plaza, New York, NY 10119",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "11:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Draft beer",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Margaritas",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Sangria",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.avenida-nyc.com/menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJM8DJ2k1ZwokRcmw3Vm5HuiU",
+   "lat": 40.7517901,
+   "lng": -73.9931885,
+   "google_name": "Avenida",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "02dc296bb5c24444"
+  },
+  {
+   "id": "file-gumbo-bar-hh",
+   "restaurant": "Filé Gumbo Bar",
+   "address": "275 Church St, New York, NY 10013",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "Bar",
+   "offers": [
+    {
+     "item": "Char-grilled oysters",
+     "price": 3.5,
+     "kind": "food"
+    },
+    {
+     "item": "Beef, fried chicken or catfish slider",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Grilled Cajun wings",
+     "price": 10,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.filenyc.com/menus/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJTeT7fTxbwokRdPDRDrqWjyM",
+   "lat": 40.718491,
+   "lng": -74.0048398,
+   "google_name": "Filé Gumbo Bar",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "adea1e06259a30fe"
+  },
+  {
+   "id": "cha-cha-tang-hh",
+   "restaurant": "Cha Cha Tang",
+   "address": "257 6th Ave, New York, NY 10014",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "18:30",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Vegetable spring roll",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "House cocktails and martinis",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Red or white wine",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.chachatang.com/menus",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJteQQa4RZwokRxrQRw-hpCqI",
+   "lat": 40.729025899999996,
+   "lng": -74.00280699999999,
+   "google_name": "Cha Cha Tang",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "cc246598b859985c"
+  },
+  {
+   "id": "the-bar-downstairs-hh",
+   "restaurant": "The Bar Downstairs",
+   "address": "485 5th Ave, New York, NY 10017",
+   "days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Wine",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Well drinks",
+     "price": 13,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 15,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.bardownstairs.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ8-Y8XgBZwokRoUtBlS4Vse4",
+   "lat": 40.752862799999996,
+   "lng": -73.98102759999999,
+   "google_name": "The Bar Downstairs & Kitchen",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "baf38252f11be70e"
+  },
+  {
+   "id": "the-shakespeare-hh",
+   "restaurant": "The Shakespeare",
+   "address": "24 E 39th St, New York, NY 10016",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "11:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "House ricotta",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "British grilled cheese",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Pinot Grigio, Cabernet or rosé",
+     "price": 11,
+     "kind": "drink"
+    },
+    {
+     "item": "Mini fish and chips",
+     "price": 12,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.theshakespearenyc.com/menus/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "$2 off Narragansett and Lagunitas Daytime IPA.",
+   "place_id": "ChIJI7jw2ABZwokR_N3wkrCRL0A",
+   "lat": 40.7504717,
+   "lng": -73.9802584,
+   "google_name": "The Shakespeare",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "9b9ad80a005c726c"
+  },
+  {
+   "id": "emmy-squared-ues-hh",
+   "restaurant": "Emmy Squared Pizza",
+   "address": "1426 3rd Ave, New York, NY 10028",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Select beer",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "House wine",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Well cocktails",
+     "price": 9,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.emmysquaredpizza.com/location/upper-east-side/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJo3ImdCVZwokReFP7Bc1M4ag",
+   "lat": 40.775589,
+   "lng": -73.956614,
+   "google_name": "Emmy Squared Pizza: Upper East Side",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "bcb99e72e305cc95"
+  },
+  {
+   "id": "dos-caminos-lexington-hh",
+   "restaurant": "Dos Caminos",
+   "address": "480 Lexington Ave, New York, NY 10167",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "Bar and lounge",
+   "offers": [
+    {
+     "item": "Tecate cans",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Corona or Pacifico",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Queso, guacamole or taquitos",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Glass of red or white wine",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.doscaminos.com/location/dos-caminos-lexington/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
+   "lat": 40.7542328,
+   "lng": -73.9742795,
+   "google_name": "Dos Caminos",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "56363ace1683503e"
+  },
+  {
+   "id": "dos-caminos-lexington-hh-late",
+   "restaurant": "Dos Caminos",
+   "address": "480 Lexington Ave, New York, NY 10167",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "21:00",
+   "end": null,
+   "where": "Bar and lounge",
+   "offers": [
+    {
+     "item": "Tecate cans",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Corona or Pacifico",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Queso, guacamole or taquitos",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Glass of red or white wine",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.doscaminos.com/location/dos-caminos-lexington/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
+   "lat": 40.7542328,
+   "lng": -73.9742795,
+   "google_name": "Dos Caminos",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "56363ace1683503e"
+  },
+  {
+   "id": "dos-caminos-lexington-hh-sat",
+   "restaurant": "Dos Caminos",
+   "address": "480 Lexington Ave, New York, NY 10167",
+   "days": [
+    "sat"
+   ],
+   "start": null,
+   "end": null,
+   "where": "Bar and lounge",
+   "offers": [
+    {
+     "item": "Tecate cans",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Corona or Pacifico",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Queso, guacamole or taquitos",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Glass of red or white wine",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.doscaminos.com/location/dos-caminos-lexington/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Saturday: all day.",
+   "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
+   "lat": 40.7542328,
+   "lng": -73.9742795,
+   "google_name": "Dos Caminos",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "56363ace1683503e"
+  },
+  {
+   "id": "coopers-hh",
+   "restaurant": "Cooper's Craft & Cocktails",
+   "address": "87 2nd Ave, New York, NY 10003",
+   "days": [
+    "mon",
+    "tue",
+    "wed"
+   ],
+   "start": "12:00",
+   "end": "21:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Draft cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.coopersnyc.com/menus",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
+   "lat": 40.7269839,
+   "lng": -73.9890629,
+   "google_name": "Cooper's Craft & Cocktails",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7e60a7e2f631fab9"
+  },
+  {
+   "id": "coopers-hh-thu-fri",
+   "restaurant": "Cooper's Craft & Cocktails",
+   "address": "87 2nd Ave, New York, NY 10003",
+   "days": [
+    "thu",
+    "fri"
+   ],
+   "start": "12:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Draft cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.coopersnyc.com/menus",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
+   "lat": 40.7269839,
+   "lng": -73.9890629,
+   "google_name": "Cooper's Craft & Cocktails",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7e60a7e2f631fab9"
+  },
+  {
+   "id": "ponty-bistro-hh",
+   "restaurant": "Ponty Bistro",
+   "address": "2375 Adam Clayton Powell Jr Blvd, New York, NY 10030",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beers",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Wines",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "House cocktails",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Bar bites",
+     "price": 10,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://pontybistroharlem.com/new-york-harlem-ponty-bistro-happy-hours-specials",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJNYJPTHf2wokRhjM4dcIZnE4",
+   "lat": 40.8176037,
+   "lng": -73.94158089999999,
+   "google_name": "Ponty Bistro",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "4efc40503a980ebd"
+  },
+  {
+   "id": "hard-rock-cafe-times-square-hh",
+   "restaurant": "Hard Rock Cafe",
+   "address": "1501 Broadway, New York, NY 10036",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "Bar",
+   "offers": [
+    {
+     "item": "Domestic drafts",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Import or craft drafts and wells",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails and wines",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Shareable items, from",
+     "price": 8,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://cafe.hardrock.com/new-york/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJh3tl5lRYwokRtY1QuaZADu0",
+   "lat": 40.7570897,
+   "lng": -73.9865949,
+   "google_name": "Hard Rock Cafe",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d567c8d988ec9f1c"
+  },
+  {
+   "id": "judy-zs-hh-mon",
+   "restaurant": "Judy Z's Sports Tavern & Kitchen",
+   "address": "1 7th Ave S, New York, NY 10014",
+   "days": [
+    "mon"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer and wine",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Mixed drinks",
+     "price": 9,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.judyznyc.com/location/judyz/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJqYfcXz5ZwokRBU0xHJdmJBk",
+   "lat": 40.7296988,
+   "lng": -74.0048157,
+   "google_name": "Judy Z’s Sports Tavern & Kitchen",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "2c7a5c6bd2b2c0ba"
+  },
+  {
+   "id": "judy-zs-hh",
+   "restaurant": "Judy Z's Sports Tavern & Kitchen",
+   "address": "1 7th Ave S, New York, NY 10014",
+   "days": [
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "11:30",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer and wine",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Mixed drinks",
+     "price": 9,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.judyznyc.com/location/judyz/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJqYfcXz5ZwokRBU0xHJdmJBk",
+   "lat": 40.7296988,
+   "lng": -74.0048157,
+   "google_name": "Judy Z’s Sports Tavern & Kitchen",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "2c7a5c6bd2b2c0ba"
+  },
+  {
+   "id": "emmetts-on-grove-hh",
+   "restaurant": "Emmett's on Grove",
+   "address": "39 Grove St, New York, NY 10014",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "18:30",
+   "where": "Bar",
+   "offers": [
+    {
+     "item": "Draft beers",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Martinis",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Select wines by the glass",
+     "price": 11,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.emmettsongrove.com/menus/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJIUmWODtZwokRc33t3aurFco",
+   "lat": 40.732921,
+   "lng": -74.00451420000002,
+   "google_name": "Emmett's on Grove",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d17749b6809127d3"
+  },
+  {
+   "id": "croton-reservoir-tavern-hh",
+   "restaurant": "Croton Reservoir Tavern",
+   "address": "108 W 40th St, New York, NY 10018",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "20:00",
+   "where": "The Speakeasy",
+   "offers": [
+    {
+     "item": "Beers and seltzers",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "House draughts",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Sangria and select wines",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Margaritas, spritzes and cosmos",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.crotonnyc.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJGT9P4qpZwokRCvqefHD-rTE",
+   "lat": 40.753696,
+   "lng": -73.9858327,
+   "google_name": "Croton Reservoir Tavern",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d57cc0983c74a054"
+  },
+  {
+   "id": "toast-125-hh",
+   "restaurant": "Toast",
+   "address": "3157 Broadway, New York, NY 10027",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Frozen margaritas (12 oz)",
+     "price": 6,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://toastnyc.com/drink-menu/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Dine in only. Drinks-only late happy hour Mon–Fri 10 PM–close.",
+   "place_id": "ChIJbVAZC2r2wokRaRaEKh56x8U",
+   "lat": 40.814772,
+   "lng": -73.959351,
+   "google_name": "Toast 125",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "f5eb2934bc5fd9ca"
+  },
+  {
+   "id": "playa-bettys-hh",
+   "restaurant": "Playa Betty's",
+   "address": "320 Amsterdam Ave, New York, NY 10023",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "15:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Cans",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Betty's burger",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Pacifico pints and IPAs",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Frozen palomas, sangria or margaritas",
+     "price": 9,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.playabettys.com/event/happy-hour/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJK5VpoYlYwokRzzsrtQ0hmOM",
+   "lat": 40.7808482,
+   "lng": -73.9803395,
+   "google_name": "Playa Betty’s",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "f953b6d330f462a9"
+  },
+  {
+   "id": "saint-hh",
+   "restaurant": "Saint",
+   "address": "136 2nd Ave, New York, NY 10003",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "Bar and patio",
+   "offers": [
+    {
+     "item": "Small plates, from",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://saintny.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJ6atD-WRZwokRULgcZ4TWin8",
+   "lat": 40.7286979,
+   "lng": -73.9872499,
+   "google_name": "SAINT RESTAURANT BAR & SPEAKEASY",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "32890c7e5e7c43e9"
+  },
+  {
+   "id": "smithfield-hall-hh",
+   "restaurant": "Smithfield Hall",
+   "address": "138 W 25th St, New York, NY 10001",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Spritz: Aperol, Campari, St. Germain or limoncello",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://smithfieldnyc.com/menus/lunch-specials/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJkzk9I6VZwokRJpievwzdRu0",
+   "lat": 40.7447306,
+   "lng": -73.99354439999999,
+   "google_name": "Smithfield Hall NYC",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ef067b09bf1c8fca"
+  },
+  {
+   "id": "nonono-hh",
+   "restaurant": "NONONO",
+   "address": "118 Madison Ave, New York, NY 10016",
+   "days": [
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu"
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Otokoyama junmai sake",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "The Premium Malt's",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Toki highball",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Pinot noir",
+     "price": 11,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.nonononyc.com/drinks",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJB1doqRxZwokRsfCIrgphnFM",
+   "lat": 40.7454616,
+   "lng": -73.9848504,
+   "google_name": "NONONO",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "6d587c8c5d08e652"
+  },
+  {
+   "id": "jack-and-charlies-118-hh",
+   "restaurant": "Jack & Charlie's No. 118",
+   "address": "118 Greenwich Ave, New York, NY 10011",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "Bar and patio",
+   "offers": [
+    {
+     "item": "Oysters, each",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Caesar salad",
+     "price": 12,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.jackandcharlies118.com/menus/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJt4VcYsZZwokRYEw3XwUJP_I",
+   "lat": 40.738512899999996,
+   "lng": -74.0020857,
+   "google_name": "Jack & Charlie’s No. 118",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "9bbf3bf009353b09"
+  },
+  {
+   "id": "boni-and-mott-hh",
+   "restaurant": "Boni and Mott",
+   "address": "238 Mott St, New York, NY 10012",
+   "days": [
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:30",
+   "where": "",
+   "offers": [
+    {
+     "item": "White, red, prosecco or rosé",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Etna or Hugo spritz",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://boniandmott.com/drinks/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJBaTaUQBZwokRydDB5iH3PY8",
+   "lat": 40.722679299999996,
+   "lng": -73.99493819999999,
+   "google_name": "Boni and Mott",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "f443bf5fd60cb09b"
+  },
+  {
+   "id": "ocean-prime-nyc-hh",
+   "restaurant": "Ocean Prime",
+   "address": "123 W 52nd St, New York, NY 10019",
+   "days": [
+    "fri"
+   ],
+   "start": "11:30",
+   "end": "18:00",
+   "where": "Lounge",
+   "offers": [
+    {
+     "item": "Oysters on the half shell, each",
+     "price": 2,
+     "kind": "food"
+    },
+    {
+     "item": "Prime cheeseburger",
+     "price": 15,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://ocean-prime.com/locations-menus/new-york-city/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-07",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Not on holidays.",
+   "place_id": "ChIJE8UCHflYwokRYNnt69kYmrQ",
+   "lat": 40.761729599999995,
+   "lng": -73.9806295,
+   "google_name": "Ocean Prime",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "78e458e16ef8fdb3"
   }
  ]
 }

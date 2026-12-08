@@ -1,0 +1,1028 @@
+{
+ "_doc": "Happy hour CANDIDATES from scripts/find_happy_hours.py: text from each restaurant's own pages. Not rows; read each before adding it to data/happy_hours.json.",
+ "made": "2026-12-07",
+ "borough": "Brooklyn",
+ "near_lines": "1,2,3,4,5,6",
+ "read": 246,
+ "errors": 78,
+ "candidates": [
+  {
+   "place_id": "ChIJC2cqQEhbwokRxC2JSiGx2Vw",
+   "name": "RAS Plant Based",
+   "address": "739 Franklin Ave, Brooklyn, NY 11238, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Crown Heights North",
+   "website": "https://www.rasplantbased.com/",
+   "near": "Franklin Av-Medgar Evers College (2 3 4 5), 325 m",
+   "pages": [
+    {
+     "url": "https://www.rasplantbased.com/menus/",
+     "pdf": false,
+     "snippets": [
+      "Tea Tea Please ask for available flavors Miguel’s Cold Brew Cold brew, oat milk, agave, cocoa bitters Ethiopian Coffee Happy Hour 3 - 7pm | Monday - Friday Negroni Spring 44 gin, Campari, vermouth Margarita Sauza blanco, Triple Sec, agave, lime Add a Flavor Pineapple, Hibiscus, Strawberry, Passionfruit, Watermelon Espresso Martini Titos, Mr Black, Kahlua, cold brew, Demerara Well Shots 1 oz, select from Tito’s vodka, Spring 44 gin, Evan Williams bourbon, Mi Campo tequila Beer Rotating-ask for today’s selection Wine Red or white Spirit Free Pina Faux-Lada Pineapple + coconu"
+     ]
+    },
+    {
+     "url": "https://www.rasplantbased.com/menus/",
+     "pdf": false,
+     "snippets": [
+      "Tea Tea Please ask for available flavors Miguel’s Cold Brew Cold brew, oat milk, agave, cocoa bitters Ethiopian Coffee Happy Hour 3 - 7pm | Monday - Friday Negroni Spring 44 gin, Campari, vermouth Margarita Sauza blanco, Triple Sec, agave, lime Add a Flavor Pineapple, Hibiscus, Strawberry, Passionfruit, Watermelon Espresso Martini Titos, Mr Black, Kahlua, cold brew, Demerara Well Shots 1 oz, select from Tito’s vodka, Spring 44 gin, Evan Williams bourbon, Mi Campo tequila Beer Rotating-ask for today’s selection Wine Red or white Spirit Free Pina Faux-Lada Pineapple + coconu"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ__CJJwJbwokRj_bp4d16M5I",
+   "name": "Lele's Roman",
+   "address": "252 Schermerhorn St, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO-Vinegar Hill-Downtown Brklyn-Boerum Hill",
+   "website": "https://www.lelesroman.com/",
+   "near": "Nevins St (2 3 4 5), 285 m",
+   "pages": [
+    {
+     "url": "https://www.lelesroman.com/our-bar/",
+     "pdf": false,
+     "snippets": [
+      "explore different expressions of this iconic cocktail, to be enjoyed individually or as a curated flight. View the menu Aperitivo Hour Join us daily from 5-7pm for Aperitivo Hour. Enjoy rotating chef selections of classic Roman bites for just $7, paired with your choice of spritzes, martinis, wines, or our signature Baby Negronis. *available at the bar and high top tables only View the Menu Call (718) 308-3608 Delivery Reserve Instagram LDV HOSPITALITY Gift Cards PHOTO & VIDEO RELEASE Accessibility Statement ADA Statement Reserve powered by BentoBox leave this field blank Email Signup Please, enter a valid first name Fir"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJz94m4U5bwokROdXLMvr_jLQ",
+   "name": "Nacho Macho Cantina",
+   "address": "446A Dean St, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Park Slope-Gowanus",
+   "website": "https://nachomachotaco.com/",
+   "near": "Bergen St (2 3), 159 m",
+   "pages": [
+    {
+     "url": "https://nachomachotaco.com/specials",
+     "pdf": false,
+     "snippets": [
+      "e navigation Menu Drinks Specials Events Order Reserve Parties locations Catering About Us Specials Monday December 7th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Tuesday December 8th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Wednesday December 9th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Thursday December 10th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Friday December 11th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Location Prospect 417 Prospect Pl Brooklyn, NY 11238 5th Ave 82 5th Ave Brooklyn, NY 11217 Knickerbocker 591 Knickerbocker Ave Brooklyn, NY 11221 Hours Sun - Tue 11:00 AM - 10:00 PM Wed - Sat 11:00 AM - 11:00 PM Find us on... Facebook page Instagram page Google page Contact us Call us at (718)-622-2727 Reserve , opens in a new tab"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJgRd23gFbwokRFaACKwWIF7E",
+   "name": "Charm Bar & Restaurant",
+   "address": "448 Dean St, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Park Slope-Gowanus",
+   "website": "https://charmbarrestaurant.com/?utm_source=google",
+   "near": "Bergen St (2 3), 153 m",
+   "pages": [
+    {
+     "url": "https://charmbarrestaurant.com/?utm_source=google",
+     "pdf": false,
+     "snippets": [
+      "ar & Restaurant is the spot for bold food, handcrafted signature cocktails, and a chill atmosphere. We're the go-to for happy hour specials near Barclays Center and a trusted choice for local events in Park Slope. If you're in Brooklyn and want a meal that feels like something more, come visit us at 448 Dean St, Brooklyn, NY 11217 . Inside Charm: A Look Beyond the Plate Skip Photo Gallery The Charm of Dining In Step into our space, where every corner tells a story and every shot captures the mood book a table Groups and Parties Enjoy vibrant Caribbean-inspired dishes, craft"
+     ]
+    },
+    {
+     "url": "https://charmbarrestaurant.com/",
+     "pdf": false,
+     "snippets": [
+      "ar & Restaurant is the spot for bold food, handcrafted signature cocktails, and a chill atmosphere. We're the go-to for happy hour specials near Barclays Center and a trusted choice for local events in Park Slope. If you're in Brooklyn and want a meal that feels like something more, come visit us at 448 Dean St, Brooklyn, NY 11217 . Inside Charm: A Look Beyond the Plate Skip Photo Gallery The Charm of Dining In Step into our space, where every corner tells a story and every shot captures the mood book a table Groups and Parties Enjoy vibrant Caribbean-inspired dishes, craft"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJH6P3kklbwokRis1YQwtwC20",
+   "name": "Sweet Catch BK",
+   "address": "1222 Nostrand Ave, Brooklyn, NY 11225, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Prospect Lefferts Gardens-Wingate",
+   "website": "https://www.sweetcatchbk.com/",
+   "near": "Winthrop St (2 5), 86 m",
+   "pages": [
+    {
+     "url": "https://www.sweetcatchbk.com/",
+     "pdf": false,
+     "snippets": [
+      "love; a place of remembrance for what history has erased and a celebration of our spirit. Join us for Dinner, Brunch & Happy Hour! Our Menu 2026 Hours ​ ​ ​​ Happy Hour: Tuesday - Friday & Sunday: 5pm - 7pm Dinner: ​Tuesday - Friday: 5pm - 10pm Saturday & Sunday: 6pm-10pm ​ Brunch: Saturday & Sunday: 11am - 4:00pm ​ -- Closed Monday -- ​ Reservations Events & Catering Interested in hosting a party at Sweet Catch or catering your next event? ​ Fill out our inquiry form, and a member of our team will reach out with details. ​ ​ ​ ​ Events Inquiry Catering Inquiry Book Your Reservation: Happy Hour: Tuesday - Friday & Sunday 5pm - 7pm ​ Dinner: Tuesday - Friday: 5-10pm​ Saturday & Sunday: 6pm - 10pm ​ ​ Brunch: Saturday & Sunday: 11am - 4:00pm ​ ​ -- Closed Monday -- Subscribe for updates and special events! Email Thanks for subscribing! SUBMIT 1222 Nostrand Avenue Brooklyn, NY 11225 -- 347-240-7799 info@sweetcatchbk.com © 2025 by Sweet Catch. bottom of page"
+     ]
+    },
+    {
+     "url": "https://www.sweetcatchbk.com/menu",
+     "pdf": false,
+     "snippets": [
+      "DINNER | Sweet Catch Brooklyn top of page DINNER BRUNCH COCKTAILS BEVERAGE HAPPY HOUR DINNER *GF- Gluten Free | *VG- Vegan CONSUMING RAW OR UNDERCOOKED MEATS, POULTRY, SEAFOOD, SHELLFISH OR EGGS MAY INCREASE YOUR RISK OF FOODBORNE ILLNESS. AUTOMATIC GRATUITY OF 20% WILL BE ADDED TO ALL CHECKS Appetizers 6 MARKET OYSTERS (RAW) *GF Served with mignonette, cocktail sauce, horseradish $18.50 Gluten free THOMAS DOWNING BROILED OYSTER *GF Parmesan, Whiskey butter, Parsley $18.50 Oysters Jerk Oysters $21 Coconut Curry Crab Oysters $24 M",
+      "e bun, fries $15 PASTA Butter, or parmesan $13 Dessert DESSERT OF THE DAY Ask your server $13.00 Book Your Reservation: Happy Hour: Tuesday - Friday & Sunday 5pm - 7pm ​ Dinner: Tuesday - Friday: 5-10pm​ Saturday & Sunday: 6pm - 10pm ​ ​ Brunch: Saturday & Sunday: 11am - 4:00pm ​ ​ -- Closed Monday -- Subscribe for updates and special events! Email Thanks for subscribing! SUBMIT 1222 Nostrand Avenue Brooklyn, NY 11225 -- 347-240-7799 info@sweetcatchbk.com © 2025 by Sweet Catch. bottom of page"
+     ]
+    },
+    {
+     "url": "https://www.sweetcatchbk.com/menu-1",
+     "pdf": false,
+     "snippets": [
+      "36-48 hours for a team member to reach back out to you. CLICK HERE TO SUBMIT A CATERING REQUEST Book Your Reservation: Happy Hour: Tuesday - Friday & Sunday 5pm - 7pm ​ Dinner: Tuesday - Friday: 5-10pm​ Saturday & Sunday: 6pm - 10pm ​ ​ Brunch: Saturday & Sunday: 11am - 4:00pm ​ ​ -- Closed Monday -- Subscribe for updates and special events! Email Thanks for subscribing! SUBMIT 1222 Nostrand Avenue Brooklyn, NY 11225 -- 347-240-7799 info@sweetcatchbk.com © 2025 by Sweet Catch. bottom of page"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJaxKr7ahbwokRcuzidxRVoPo",
+   "name": "GEIDŌ",
+   "address": "331 Flatbush Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Prospect Heights",
+   "website": "https://www.geido.nyc/",
+   "near": "Grand Army Plaza (2 3), 328 m",
+   "pages": [
+    {
+     "url": "https://static1.squarespace.com/static/5ea3e7ad3c6a4b05c606d295/t/66167c42b6485c55a58c7a87/1712749636703/Menu+SS24.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ2X4lr2RbwokRT2ZR3a9IGhM",
+   "name": "Sound + Fury Brewery and Kitchen",
+   "address": "141 Lawrence St, Brooklyn, NY 11201, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO-Vinegar Hill-Downtown Brklyn-Boerum Hill",
+   "website": "https://www.soundandfurybrewing.com/",
+   "near": "Hoyt St (2 3), 149 m",
+   "pages": [
+    {
+     "url": "https://www.soundandfurybrewing.com/",
+     "pdf": false,
+     "snippets": [
+      "Brooklyn. .currency-sign { display: none; } 0 Skip to Content About Us Our Values BEER MENU DINNER BRUNCH LUNCH DRINKS HAPPY HOUR ORDER PICK UP Gift Cards EVENTS Open Menu Close Menu About Us Our Values BEER MENU DINNER BRUNCH LUNCH DRINKS HAPPY HOUR ORDER PICK UP Gift Cards EVENTS Open Menu Close Menu Folder: About Us Back Our Values BEER Folder: MENU Back DINNER BRUNCH LUNCH DRINKS HAPPY HOUR Folder: ORDER Back PICK UP Gift Cards EVENTS DRAFT LIST Experience our 6000 sq. foot Restaurant Brewery featuring our on-premise seven-barrel brewhouse, scratch kitchen, and full bar with cocktails. And don't forget to check out our diverse and flavorful beer and food menus! Book your Sound + Fury Brewery and Kitchen reservation on Resy PRIVATE EVENTS We are happy to arrange your event for you. Whether it be a wedding, welcome party, birthday, corporate/team outing or happy hour. With our extensive event menu, we can help build the perfect party to fit your needs. Let the charm of our top-notch 6.000 sqft. brewery/restaurant in the heart of Downtown Brooklyn be the location you always dreamt of. From 15 to 250 people, we are ready to bring events of all sizes to life and create truly memorable experiences. Reserve now Happy Hour 〰️ Mon-Fri 〰️ 3-7 〰️ Happy Hour 〰️ Mon-Fri 〰️ 3-7 〰️ Happy Hour 〰️ Mon-Fri 〰️ 3-7 〰️ Weekly Events We show all sports live on our multiple TVs and large projectors. For the big finals we happily put on sound. We aim to have any seat a view of a game you may want to watch. For the big soccer tournaments we get as psyched as you do and love when the Euros, World Cup or Copa frenzy takes over. Feel free to reach out via email below to ask about a game or give us a call at 718-858-0055. EMAIL US Follow us on Ins",
+      "ze INSTAGRAM FIND US CALL FAQS DELIVERY UNTAPPD MON-THURS 3PM-10PM FRIDAY 12PM-11PM SATURDAY 12PM-11PM SUNDAY 12PM-10PM HAPPY HOUR 3PM - 7PM CONTACT: INFO@SOUNDANDFURYBREWING.COM NYC HEALTH DEPARTMENT (ABC EATS) Sound + Fury Brewery and Kitchen is committed to providing websites and information that are accessible to the widest possible audience, regardless of technology or ability. Sound + Fury will be implementing the relevant portions of the World Wide Web Consortium’s Web Content Accessibility Guidelines 2.0 Level AA as its web accessibility standard to the greatest ext"
+     ]
+    },
+    {
+     "url": "https://www.soundandfurybrewing.com/happy-hour",
+     "pdf": false,
+     "snippets": [
+      "HAPPY HOUR | Beer, Wine, & Margaritas | Sound + Fury | Near Barclays / Brooklyn Paramount — Sound + Fury Brewery and Kitchen. Our 6,000 sq ft brewery, restaurant, bar and event space in the heart of Downtown Brooklyn. 0 Skip to Content About Us Our Values BEER MENU DINNER BRUNCH LUNCH DRINKS HAPPY HOUR ORDER PICK UP Gift Cards EVENTS Open Menu Close Menu About Us Our Values BEER MENU DINNER BRUNCH LUNCH DRINKS HAPPY HOUR ORDER PICK UP Gift Cards EVENTS Open Menu Close Menu Folder: About Us Back Our Values BEER Folder: MENU Back DINNER BRUNCH LUNCH DRINKS HAPPY HOUR Folder: ORDER Back PICK UP Gift Cards EVENTS HAPPY HOUR MENU INSTAGRAM FIND US CALL FAQS DELIVERY UNTAPPD MON-THURS 3PM-10PM FRIDAY 12PM-11PM SATURDAY 12PM-11PM SUNDAY 12PM-10PM HAPPY HOUR 3PM - 7PM CONTACT: INFO@SOUNDANDFURYBREWING.COM NYC HEALTH DEPARTMENT (ABC EATS) Sound + Fury Brewery and Kitchen is committed to providing websites and information that are accessible to the widest possible audience, regardless of technology or ability. Sound + Fury will be implementing the relevant portions of the World Wide Web Consortium’s Web Content Accessibility Guidelines 2.0 Level AA as its web accessibility standard to the greatest ext"
+     ]
+    },
+    {
+     "url": "https://www.soundandfurybrewing.com/cockatils",
+     "pdf": false,
+     "snippets": [
+      "Brooklyn. .currency-sign { display: none; } 0 Skip to Content About Us Our Values BEER MENU DINNER BRUNCH LUNCH DRINKS HAPPY HOUR ORDER PICK UP Gift Cards EVENTS Open Menu Close Menu About Us Our Values BEER MENU DINNER BRUNCH LUNCH DRINKS HAPPY HOUR ORDER PICK UP Gift Cards EVENTS Open Menu Close Menu Folder: About Us Back Our Values BEER Folder: MENU Back DINNER BRUNCH LUNCH DRINKS HAPPY HOUR Folder: ORDER Back PICK UP Gift Cards EVENTS Summer Cocktails $ 17 APRIL IN PARIS Yuzu, Prosecco, Lemon, Contratto Bianco $ 17 $ 17 Dragon's Blood Vodka, Dragonfruit, Lemon, Soda $ 17 $ 18 COWBOY HEART Tequila, Mezcal, Apricot, Lime, Rosemary, Splash of Fury $ 18 $ 18 THE ADULTS ARE TALKING Basil Infused Neversink Gin, Tomato Vermouth, Stellare Primo $ 18 $ 18 SECRET MEETING Mezcal, Celery Shrub, Contratto Bianco, Rosemary $ 18 $ 18 STOP THE WED",
+      "45 INSTAGRAM FIND US CALL FAQS DELIVERY UNTAPPD MON-THURS 3PM-10PM FRIDAY 12PM-11PM SATURDAY 12PM-11PM SUNDAY 12PM-10PM HAPPY HOUR 3PM - 7PM CONTACT: INFO@SOUNDANDFURYBREWING.COM NYC HEALTH DEPARTMENT (ABC EATS) Sound + Fury Brewery and Kitchen is committed to providing websites and information that are accessible to the widest possible audience, regardless of technology or ability. Sound + Fury will be implementing the relevant portions of the World Wide Web Consortium’s Web Content Accessibility Guidelines 2.0 Level AA as its web accessibility standard to the greatest ext"
+     ]
+    },
+    {
+     "url": "https://www.soundandfurybrewing.com/dinner",
+     "pdf": false,
+     "snippets": [
+      "Brooklyn. .currency-sign { display: none; } 0 Skip to Content About Us Our Values BEER MENU DINNER BRUNCH LUNCH DRINKS HAPPY HOUR ORDER PICK UP Gift Cards EVENTS Open Menu Close Menu About Us Our Values BEER MENU DINNER BRUNCH LUNCH DRINKS HAPPY HOUR ORDER PICK UP Gift Cards EVENTS Open Menu Close Menu Folder: About Us Back Our Values BEER Folder: MENU Back DINNER BRUNCH LUNCH DRINKS HAPPY HOUR Folder: ORDER Back PICK UP Gift Cards EVENTS Shareables $ 11 PRETZEL bavarian pretzel, S+F IPA beer cheese, house pickled veggies $ 11 $ 13 BLISTERED SHISHITOS sea salt & citrus $ 13 $ 16 Brussel Sprouts brussel sprouts, bacon, romesco, pickled onion $ 16 $ 16 MEATBALLS paisanos beef, basil, garlic, pecorino, vodka sauce, balthazar sourdough $ 16 $ 14 Brewers Dog all beef frank, bacon, pickle de gallo, avocado crema, 'cool ranch' seasoning $ 14",
+      "** INSTAGRAM FIND US CALL FAQS DELIVERY UNTAPPD MON-THURS 3PM-10PM FRIDAY 12PM-11PM SATURDAY 12PM-11PM SUNDAY 12PM-10PM HAPPY HOUR 3PM - 7PM CONTACT: INFO@SOUNDANDFURYBREWING.COM NYC HEALTH DEPARTMENT (ABC EATS) Sound + Fury Brewery and Kitchen is committed to providing websites and information that are accessible to the widest possible audience, regardless of technology or ability. Sound + Fury will be implementing the relevant portions of the World Wide Web Consortium’s Web Content Accessibility Guidelines 2.0 Level AA as its web accessibility standard to the greatest ext"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJz18GQ5ZbwokRv-L7rbwlmf8",
+   "name": "Carnegie Diner & Cafe",
+   "address": "City Point, 445 Gold St Floor-1, Brooklyn, NY 11201, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO-Vinegar Hill-Downtown Brklyn-Boerum Hill",
+   "website": "https://www.carnegiediner.com/",
+   "near": "Hoyt St (2 3), 208 m",
+   "pages": [
+    {
+     "url": "https://www.carnegiediner.com/secaucus-nj-menu/",
+     "pdf": false,
+     "snippets": [
+      "s Glass $ 9 Bottle $ 40 Malbec Punto Final, Argentina Fruitful flavor, truffle and vanilla notes Glass $ 11 Bottle $ 44 Happy Hour From 3-7pm daily | 7 days a week Beer $ 4.95 Wine $ 5.95 Liquors $ 6.95 The Bubblies Rose Wine | Prosecco | Champagne Rose Portillo, Argentina Tasting and crisp, with citrus aroma and notes of nectar/honey Glass $ 11 Bottle $ 44 Prosecco Benvolio, Italy Glass $ 13 Bottle $ 49 Champagne Vollereaux, France Quality Champagne, slight sweetness balanced with clean acidity Glass $ 19 Bottle $ 79 Bottled Beers Amstel Light $ 6 Netherlands Blue Moon $ 6"
+     ]
+    },
+    {
+     "url": "https://www.carnegiediner.com/vienna-va-menu/",
+     "pdf": false,
+     "snippets": [
+      "ottle $ 46 Malbec Portillo, Argentina Glass $ 11 Bottle $ 42 Red Blend Klinker Brick, California Glass $ 12 Bottle $ 44 Happy Hour From 3-7pm daily | 7 days a week Beer $ 4.95 Wine $ 5.95 Liquors $ 6.95 The Bubblies Rose Wine | Prosecco | Champagne Rose Villa Viva, France Tasting and crisp, with citrus aroma and notes of nectar/honey Glass $ 12 Bottle $ 42 Prosecco Torresella, Italy Glass $ 10 Bottle $ 40 Brut Rose Alta Vista, Argentina Glass $ 13 Bottle $ 46 Champagne Nomine Renard, France Quality Champagne, slight sweetness balanced with clean acidity Glass $ 18 Bottle $"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJfbMdAOhbwokRAFMM9nVXAW8",
+   "name": "Greyz Bistro",
+   "address": "1171 St Johns Pl, Brooklyn, NY 11213, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Crown Heights North",
+   "website": "https://greyzbistro.com/",
+   "near": "Kingston Av (3), 301 m",
+   "pages": [
+    {
+     "url": "https://www.greyzbistro.com/",
+     "pdf": false,
+     "snippets": [
+      "Greyz Bistro | Jamaican Restaurant in Crown Heights, Brooklyn top of page Menus Happy Hour Sunday Brunch Private Events Hours & Location Contact Us About More Use tab to navigate through the menu items. Reservations Jamaican roots. Brooklyn energy. A chef-owned bistro in Crown Heights, where Jamaican and Caribbean flavors meet modern technique. Dinner: Wednesday to Saturday Happy Hour: Wednesday to Friday Brunch: Sunday Chef Garth Cheese Executive Chef and Owner A Brooklyn native of Jamaican heritage, Chef Garth trained at The Art Institute of New York and has cooked professionally for more than twenty years. He opened Greyz Bistro in Crown Heights in 2024 to cook from his own point of view. Jerk, curry, escovitch, coconut and Scotch bonnet run through a menu that also borrows from further afield, and the pasta, sauces and de",
+      "71 St Johns Place Brooklyn, NY 11213 (646) 397-3427 Hours Wednesday to Saturday, 2pm to 11pm Sunday brunch, 12pm to 6pm Happy hour Wednesday to Friday, 2pm to 7pm Closed Monday and Tuesday ​ © 2026 Greyz Bistro bottom of page"
+     ]
+    },
+    {
+     "url": "https://www.greyzbistro.com/happy-hour",
+     "pdf": false,
+     "snippets": [
+      "Happy Hour in Crown Heights, Brooklyn | Greyz Bistro top of page Menus Happy Hour Sunday Brunch Private Events Hours & Location Contact Us About More Use tab to navigate through the menu items. Reservations Happy Hour in Crown Heights Wednesday to Friday, 2pm to 7 pm Stop in after work on St. Johns Place for $10 small bites and cocktails and $5 beers. Wings, saltfish fritters, and a Greyz Rum Punch, at the bar or in the dining room. We are only a few blocks from the Kingston Avenue 3 train. $10 Small Bites 5 Wings 5 Spring Rolls 3 Saltfish Fritters $10 Cocktails Margarita Greyz Rum Punch Lemon Drop $5 Beers Please drink responsibly. Endless Mussels Wednesdays",
+      "sday, settle in for endless mussels. $40 per person. 90 minutes, dine in only. Reserve Now Questions Guests Ask When is happy hour at Greyz Bistro? Wednesday to Friday, 2pm to 7pm. What is on the happy hour menu? $10 wings, spring rolls and saltfish fritters. $10 margaritas, Greyz Rum Punch and lemon drops. $5 beers. Is happy hour only at the bar? No. Happy hour is served at the bar and in the dining room. How does Endless Mussels Wednesday work? Every Wednesday, endless mussels are $40 per person for 90 minutes, dine in only. Where is Greyz Bistro? 1171 St Johns Place in Crown Heights, Brooklyn, between Albany Avenue and Kingston Avenue. The Kingston Avenue 3 train and the B45 bus stop nearby. Is there parking? Yes, free street parking, often right outside. ​ Greyz Bistro 1171 St Johns Place Brooklyn, NY 11213 (646) 397-3427 Hours Wednesday to Saturday, 2pm to 11pm Sunday brunch, 12pm to 6pm Happy hour Wednesday to Friday, 2pm to 7pm Closed Monday and Tuesday ​ © 2026 Greyz Bistro bottom of page"
+     ]
+    },
+    {
+     "url": "https://www.greyzbistro.com/location",
+     "pdf": false,
+     "snippets": [
+      "Hours and Directions | Greyz Bistro, 1171 St Johns Place top of page Menus Happy Hour Sunday Brunch Private Events Hours & Location Contact Us About More Use tab to navigate through the menu items. Reservations Hours and Location Hours Wednesday to Saturday, 2pm to 11pm Sunday brunch, 12pm to 6pm Happy hour, Wednesday to Friday, 2pm to 7pm Closed Monday and Tuesday Find Us 1171 St Johns Place, Brooklyn, NY 11213 Crown Heights, between Albany Avenue and Kingston Avenue (646) 397-3427 Getting Here Subway: 3 train to Kingston Avenue Bus: B45 Parking: free street parking, often right outside Accessibility Wheelchair accessible entrance with a ramp beside the front step, plus an accessible restroom and seating In the Neighborhood Brooklyn Children's Mus",
+      "71 St Johns Place Brooklyn, NY 11213 (646) 397-3427 Hours Wednesday to Saturday, 2pm to 11pm Sunday brunch, 12pm to 6pm Happy hour Wednesday to Friday, 2pm to 7pm Closed Monday and Tuesday ​ © 2026 Greyz Bistro bottom of page"
+     ]
+    },
+    {
+     "url": "https://www.greyzbistro.com/menu",
+     "pdf": false,
+     "snippets": [
+      "Dinner Menu | Greyz Bistro, Crown Heights Brooklyn top of page Menus Happy Hour Sunday Brunch Private Events Hours & Location Contact Us About More Use tab to navigate through the menu items. Reservations Dinner Menu Sunday Brunch Menu Drinks Dinner Menu For parties of three or more, a 20% service charge is added to support attentive hospitality. To Start Vegetable Spring Rolls seasoned vegetables, sweet chili sauce $12 Jerk Chicken Bao Buns Thai jerk chicken, pickled slaw $15 Saltfish Fritters ackee Scotch bonnet aioli $15",
+      "71 St Johns Place Brooklyn, NY 11213 (646) 397-3427 Hours Wednesday to Saturday, 2pm to 11pm Sunday brunch, 12pm to 6pm Happy hour Wednesday to Friday, 2pm to 7pm Closed Monday and Tuesday ​ © 2026 Greyz Bistro bottom of page"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ76Sit8FbwokR6i3pO17pVPQ",
+   "name": "The Green Room PLG",
+   "address": "408 Rogers Ave, Brooklyn, NY 11225, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Prospect Lefferts Gardens-Wingate",
+   "website": "https://www.thegreenroomplg.com/",
+   "near": "Sterling St (2 5), 274 m",
+   "pages": [
+    {
+     "url": "https://www.thegreenroomplg.com/",
+     "pdf": false,
+     "snippets": [
+      "225 ‍ ‍(718) 218 33 31 MAKE A RESERVATION events@thegreenroomplg.com CONTACT SUN - THURS 5PM - 10PM FRI - SAT 5PM - 1AM HAPPY HOUR SUN - THURS 5PM - 7PM HOURS"
+     ]
+    },
+    {
+     "url": "https://www.thegreenroomplg.com/menus",
+     "pdf": false,
+     "snippets": [
+      "dynamic and diverse as Brooklyn itself. ORDER TAKEOUT DINNER TO SHARE SALADS MAINS DESSERTS WEEKLY SPECIALS! LATE NIGHT HAPPY HOUR TO SHARE $ 14 Lentil Soup (pb, gf) brown lentils, carrots, celery, crostinis $ 14 $ 16 Vegan Chili (pb,gf) red & black kidney beans, plant protein $ 16 $ 18 Rockefeller Oysters baked oysters in creamy spinach sauce topped with bacon bits $ 18 $ 16 Crispy Calamari harissa aioli, lemon $ 16 $ 16 Korean Chicken Wings (6) crispy chicken wings, gochujang, sesame seeds $ 16 $ 15 Brussel Sprouts (vg,gf) glazed with barbecue aioli $ 15 SALADS $ 15 Class",
+      "r Gyozas - Lentil Soup - Vegan Chili - Crispy Calamari - Korean Chicken Wings - Truffle Fries (gf) - Seafood Salad (gf) HAPPY HOUR ALL-DAY SUNDAYS, MONDAYS & THURSDAYS 5PM - 7PM TUESDAYS & WEDNESDAYS ALL-DAY $ 3 OFF ALL BEERS ~ ~ ~ ~ ~ ~ ~ ~ ~ $ 3 OFF ALL BEERS $ 4 OFF ALL WINES ~ ~ ~ ~ ~ ~ ~ ~ ~ $ 4 OFF ALL WINES $ 11 COCKTAILS ~ ~ ~ ~ ~ ~ ~ ~ ~ $ 11 COCKTAILS $ 12 BITES $ 12 BITES - Classic Caesar Salad - Vegan Chili - Rockefeller Oysters - Korean Chicken Wings - Firecracker Gyozas DRINKS COCKTAILS BEER ZERO PROOF SPARKLING & ROSE WHITE RED TEQUILA MEZCAL COGNAC RUM VODKA GIN WHISKY/SCOTCH AFTER DINNER DRINKS HAPPY HOUR $12 BEV COCKTAILS $ 16 Only In The Moment blanco, pear liqueur, italicus, vermouth, lemon, bitters $ 16 $ 15 We’ll Always Have Paris cucumber-mint gin, vermouth, white tea aperol, lemon $ 15 $ 18 In The Dark mezcal, cocchi americano, pineapple cordial, banana, bitters $ 18 $ 16 Somone Like You reposado, hibiscus apertivio, elderflower, lemon, bitters $ 16 $ 16 Last Call, Softly bourbon, apricot liqueur, demarara, bitters $ 16 $ 17 Under The Moon",
+      "Tea $ 5 $ 5 Green Tea $ 5 $ 5 Chamomile Tea $ 5 $ 15 Amaro Nonino $ 15 $ 16 Disaronno $ 16 $ 23 Yellow Chartreuse $ 23 HAPPY HOUR $12 BEV SUNDAY - THURSDAY 5PM - 7PM NAKED & FAMOUS mezcal, chartreuse, aperol, lime SIDECAR brandy, lemon, dry curacao, demerara TOMMY'S MARGARITA blanco, lime, agave LILAC WINE whisky, lemon, lavender 408 Rogers Ave. Brooklyn, NY 11225 ‍ ‍(718) 218 33 31 MAKE A RESERVATION events@thegreenroomplg.com CONTACT SUN - THURS 5PM - 10PM FRI - SAT 5PM - 1AM HAPPY HOUR SUN - THURS 5PM - 7PM HOURS"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ_W7cGPtbwokRXxTMC6MOvHA",
+   "name": "The Simpson",
+   "address": "673 Atlantic Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Fort Greene",
+   "website": "https://www.thesimpsonrestaurantbk.com/",
+   "near": "Bergen St (2 3), 295 m",
+   "pages": [
+    {
+     "url": "https://thesimpsonrestaurantbk.com/",
+     "pdf": false,
+     "snippets": [
+      "n - Website Dessert Lava Cake Cocktails The Simpson Rum Punch Entree 10oz Maine Lobster Tail Salad Cocktails Bob Marley Happy Hour Cocktails Cocktails Chocolate Martini Cocktails The Barclay Latest Blog Our Latest News & Blog Mar 01 Latest Blog The Simpson Restaurant Unveils New Digital Experience: A Taste of Brooklyn’s Caribbean Soul Online Mar 01 Blog Latest Blog Chef Wenford Patrick Simpson: A Culinary Journey from Jamaica to American Success Aug 13 Blog Latest Blog Brooklyn’s Beloved Caribbean Soul Food Destination Expands to Atlantic City’s Boardwalk add google map in"
+     ]
+    },
+    {
+     "url": "https://thesimpsonrestaurantbk.com/menu/",
+     "pdf": false,
+     "snippets": [
+      "44.00 Prosecco SPARKLING WINES $ 76.00 Dom Perignon SPARKLING WINES $ 480.00 Moet Nectar Rose SPARKLING WINES $ 220.00 Happy Hour Apps 8 Bourbon Barbecue Chicken Wings $ 10.00 8 Honey Curry Chicken Wings $ 10.00 8 Jerk Chicken Wings $ 10.00 8 Buffalo Wings $ 10.00 Jerk Chicken Taco or Jerk Shrimp Taco Serve with chunky salsa and guacamole $ 11.00 Coconut Shrimp with Roasted Pineapple Sauce $ 9.00 Vegetable Spring Rolls Serve with sweet chili Guinnes sauce $ 11.00 Burger Sliders with Caramelized Onions & Pickles $ 9.00 Jerk Chicken Cheese Fries with Pico de Gallo $ 9.00 Men"
+     ]
+    },
+    {
+     "url": "https://thesimpsonrestaurantbk.com/menu/",
+     "pdf": false,
+     "snippets": [
+      "44.00 Prosecco SPARKLING WINES $ 76.00 Dom Perignon SPARKLING WINES $ 480.00 Moet Nectar Rose SPARKLING WINES $ 220.00 Happy Hour Apps 8 Bourbon Barbecue Chicken Wings $ 10.00 8 Honey Curry Chicken Wings $ 10.00 8 Jerk Chicken Wings $ 10.00 8 Buffalo Wings $ 10.00 Jerk Chicken Taco or Jerk Shrimp Taco Serve with chunky salsa and guacamole $ 11.00 Coconut Shrimp with Roasted Pineapple Sauce $ 9.00 Vegetable Spring Rolls Serve with sweet chili Guinnes sauce $ 11.00 Burger Sliders with Caramelized Onions & Pickles $ 9.00 Jerk Chicken Cheese Fries with Pico de Gallo $ 9.00 Men"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJEZA01o1bwokRFQ1LKoKArNQ",
+   "name": "Badshah Social",
+   "address": "212 Flatbush Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": null,
+   "website": "https://www.badshahny.com/",
+   "near": "Bergen St (2 3), 60 m",
+   "pages": [
+    {
+     "url": "https://static1.squarespace.com/static/6a4bfc944a4d7f161711a263/t/6b0383d1f079511b81abd9f3/1795392465794/Badshah_Social_Happy_Hour_Menu.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://static1.squarespace.com/static/6a4bfc944a4d7f161711a263/t/6b0387a33cd55e02df271914/1795393443777/Badshah_Lunch_and_Brunch_Menu.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://www.badshahny.com/",
+     "pdf": false,
+     "snippets": [
+      "Brunch Every Day near Barclays Center — 11 AM–4 PM Skip to Content Event Inquiry Home Gallery Menu Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now Open Menu Close Menu Event Inquiry Home Gallery Menu Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now Open Menu Close Menu Event Inquiry Home Gallery Folder: Menu Back Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now A Punjabi Gathering Place, Created for Brooklyn A13 HOSPITALITY Book your Badshah Social reservation on Resy The origins of Indian street food are layered and complex; much like the dishes themselves. It’s believed that chaat - the most popular Indian street food, took birth in the royal kitchens of the Mughals before making its way to the streets for the common folks, given its convenience and affordability."
+     ]
+    },
+    {
+     "url": "https://www.badshahny.com/dinner-menu",
+     "pdf": false,
+     "snippets": [
+      "Brunch Every Day near Barclays Center — 11 AM–4 PM Skip to Content Event Inquiry Home Gallery Menu Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now Open Menu Close Menu Event Inquiry Home Gallery Menu Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now Open Menu Close Menu Event Inquiry Home Gallery Folder: Menu Back Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now STREET & BAZAAR Chaat and small plates — the sensory chaos of India’s streets, made to be eaten with your hands $ 14 Badshah Pani Puri Crisp puri, potato, tamarind and chilled mint water $ 14 $ 14 Punjabi Samosa Two crisp samosas filled with spiced potato and peas, served with tamarind and mint chutneys $ 14 $ 16 Crispy Spinach Chaat Whipped yogurt, tamarind, mint and pomegranate $ 16 $ 16 Aloo Tikki Chaat Cri"
+     ]
+    },
+    {
+     "url": "https://www.badshahny.com/dinner-menu",
+     "pdf": false,
+     "snippets": [
+      "Brunch Every Day near Barclays Center — 11 AM–4 PM Skip to Content Event Inquiry Home Gallery Menu Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now Open Menu Close Menu Event Inquiry Home Gallery Menu Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now Open Menu Close Menu Event Inquiry Home Gallery Folder: Menu Back Dinner Lunch Brunch Happy Hour Drinks Reservations Press Order Now STREET & BAZAAR Chaat and small plates — the sensory chaos of India’s streets, made to be eaten with your hands $ 14 Badshah Pani Puri Crisp puri, potato, tamarind and chilled mint water $ 14 $ 14 Punjabi Samosa Two crisp samosas filled with spiced potato and peas, served with tamarind and mint chutneys $ 14 $ 16 Crispy Spinach Chaat Whipped yogurt, tamarind, mint and pomegranate $ 16 $ 16 Aloo Tikki Chaat Cri"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJpzhgZ_ZbwokRZfnZ0DQkpVg",
+   "name": "Fogo de Chão Brazilian Steakhouse",
+   "address": "445 Albee Square W, Brooklyn, NY 11201, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO-Vinegar Hill-Downtown Brklyn-Boerum Hill",
+   "website": "https://fogodechao.com/location/brooklyn/",
+   "near": "Hoyt St (2 3), 233 m",
+   "pages": [
+    {
+     "url": "https://fogodechao.com/location/brooklyn/",
+     "pdf": false,
+     "snippets": [
+      "anchored at the front of the grill, dry aged meat lockers for in-house aging and a lively indoor bar, ideal for all-day happy hour. Parking Self-parking available or discounted garage parking with Laz Parking available . All Day Happy Hour Join us for All Day Happy Hour Mon-Thurs at Bar Fogo, featuring $6 Beers, $8 South American Wines and $10 Brazilian-Inspired Cocktails. To-Go and Catering Bring the Fogo experience to you. Order Fogo To-Go or Catering and let your guests enjoy a Churrasco experience of fire-roasted meats, Brazilian sides, seasonal salads and more. Or try our Fogo Butcher Shop selections of ready-to-grill-cuts. Hours HOLIDAY HOURS Dinner Pricing All Day Christmas Eve 11 AM - 8:30 PM Christmas",
+      "- 2:00 PM Delivery MON - THU 11:15 AM - 9:45 PM FRI 11:15 AM - 10:15 PM SAT 10:45 AM - 10:15 PM SUN 10:45 AM - 8:45 PM Happy Hour ALL DAY - MONDAY - THURSDAY Menus Lunch Dinner Brunch Barbook Cocktail Dessert To-Go Catering MAKE A RESERVATION For parties larger than 14, please see Group Dining. MAKE A RESERVATION Events CELEBRATE THE HOLIDAY WITH EXCLUSIVE PERKS Make your holiday gatherings merrier. Book your holiday celebrations for a group of 15 or more, hosted Sunday – Wednesday, and enjoy your choice of a complimentary gift: a Wagyu Tasting, Indulgent Appetizer, Sparkl",
+      "with two sparkling wines or champagne of your choice. Make your reservations now, space is limited. RESERVE NOW ALL DAY HAPPY HOUR Join us for All Day Happy Hour Mon-Thurs at Bar Fogo, featuring $6 Beers, $8 South American Wines and $10 Brazilian-Inspired Cocktails. RESERVE NOW Group Dining Learn More CONTACT US Whether celebrating a special birthday, hosting a large corporate meeting, or a complete buyout of the restaurant, Fogo is the ideal place for groups of all sizes. Our dedicated sales managers will offer a range of customizable menus, package options, private and semi-private dining spaces to sui"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJAQAsDTdawokRbXcJnQ55gBM",
+   "name": "Tutt Heights Cafe",
+   "address": "47 Hicks St, Brooklyn, NY 11201, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Brooklyn Heights-Cobble Hill",
+   "website": "https://tutt-heights-brooklyn.cloveronline.com/",
+   "near": "Clark St (2 3), 306 m",
+   "pages": [
+    {
+     "url": "https://tutt-heights-brooklyn.cloveronline.com/menu/all",
+     "pdf": false,
+     "snippets": [
+      "ies Desserts Desserts Lunch Special ( Monday - Friday ) *11am -3:00pm* Lunch Special ( Monday - Friday ) *11am -3:00pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Catering Catering Uncategorized Uncategorized ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Powered by © 2026 Clover Network, LLC • Clover Terms • Clover Privacy Policy Clover and the Clover logo are trademarks of Clover Network, LLC. Other trademarks are the property of their respective owners. This site is protected by recaptcha and the Google Privacy Policy and Terms of Service apply. Order ahead and earn rewar",
+      "$17.99 Falafel Sandwhich + Soup + Soda $19.99 4 P.C Chicken Wings + Fries + Soda $18.99 Burger + Fries + & Soda $13.99 HAPPY HOURS ( MONDAY - FRIDAY ) *3PM -600PM* Beer $5.00 Wine $7.00 French Fries $5.00 Non Alcohlic Beer $5.00 CATERING Catering Mix Appetizers $85.00 Catering Mix Grill $120.00 Greek Salad $85.00 UNCATEGORIZED Print Order Bill $0.00 Beer $7.00 Heineken $5.00 Ice Coffee $3.00 Chicken Kebab $23.00 Brooklyn Lager - Non Alcholic $5.00"
+     ]
+    },
+    {
+     "url": "https://tutt-heights-brooklyn.cloveronline.com/menu/3-salad-pita-brea-soda-EMH0BC748PG52",
+     "pdf": false,
+     "snippets": [
+      "ies Desserts Desserts Lunch Special ( Monday - Friday ) *11am -3:00pm* Lunch Special ( Monday - Friday ) *11am -3:00pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Catering Catering Uncategorized Uncategorized ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Powered by © 2026 Clover Network, LLC • Clover Terms • Clover Privacy Policy Clover and the Clover logo are trademarks of Clover Network, LLC. Other trademarks are the property of their respective owners. This site is protected by recaptcha and the Google Privacy Policy and Terms of Service apply. Order ahead and earn rewar",
+      "$17.99 Falafel Sandwhich + Soup + Soda $19.99 4 P.C Chicken Wings + Fries + Soda $18.99 Burger + Fries + & Soda $13.99 HAPPY HOURS ( MONDAY - FRIDAY ) *3PM -600PM* Beer $5.00 Wine $7.00 French Fries $5.00 Non Alcohlic Beer $5.00 CATERING Catering Mix Appetizers $85.00 Catering Mix Grill $120.00 Greek Salad $85.00 UNCATEGORIZED Print Order Bill $0.00 Beer $7.00 Heineken $5.00 Ice Coffee $3.00 Chicken Kebab $23.00 Brooklyn Lager - Non Alcholic $5.00"
+     ]
+    },
+    {
+     "url": "https://tutt-heights-brooklyn.cloveronline.com/menu/4-pc-chicken-wings-fries-soda-7VYCW99GYGD2G",
+     "pdf": false,
+     "snippets": [
+      "ies Desserts Desserts Lunch Special ( Monday - Friday ) *11am -3:00pm* Lunch Special ( Monday - Friday ) *11am -3:00pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Catering Catering Uncategorized Uncategorized ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Powered by © 2026 Clover Network, LLC • Clover Terms • Clover Privacy Policy Clover and the Clover logo are trademarks of Clover Network, LLC. Other trademarks are the property of their respective owners. This site is protected by recaptcha and the Google Privacy Policy and Terms of Service apply. Order ahead and earn rewar",
+      "$17.99 Falafel Sandwhich + Soup + Soda $19.99 4 P.C Chicken Wings + Fries + Soda $18.99 Burger + Fries + & Soda $13.99 HAPPY HOURS ( MONDAY - FRIDAY ) *3PM -600PM* Beer $5.00 Wine $7.00 French Fries $5.00 Non Alcohlic Beer $5.00 CATERING Catering Mix Appetizers $85.00 Catering Mix Grill $120.00 Greek Salad $85.00 UNCATEGORIZED Print Order Bill $0.00 Beer $7.00 Heineken $5.00 Ice Coffee $3.00 Chicken Kebab $23.00 Brooklyn Lager - Non Alcholic $5.00"
+     ]
+    },
+    {
+     "url": "https://tutt-heights-brooklyn.cloveronline.com/menu/assorted-salads-VG8SG40VK3W3C",
+     "pdf": false,
+     "snippets": [
+      "ies Desserts Desserts Lunch Special ( Monday - Friday ) *11am -3:00pm* Lunch Special ( Monday - Friday ) *11am -3:00pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Catering Catering Uncategorized Uncategorized ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Powered by © 2026 Clover Network, LLC • Clover Terms • Clover Privacy Policy Clover and the Clover logo are trademarks of Clover Network, LLC. Other trademarks are the property of their respective owners. This site is protected by recaptcha and the Google Privacy Policy and Terms of Service apply. Order ahead and earn rewar",
+      "$17.99 Falafel Sandwhich + Soup + Soda $19.99 4 P.C Chicken Wings + Fries + Soda $18.99 Burger + Fries + & Soda $13.99 HAPPY HOURS ( MONDAY - FRIDAY ) *3PM -600PM* Beer $5.00 Wine $7.00 French Fries $5.00 Non Alcohlic Beer $5.00 CATERING Catering Mix Appetizers $85.00 Catering Mix Grill $120.00 Greek Salad $85.00 UNCATEGORIZED Print Order Bill $0.00 Beer $7.00 Heineken $5.00 Ice Coffee $3.00 Chicken Kebab $23.00 Brooklyn Lager - Non Alcholic $5.00"
+     ]
+    },
+    {
+     "url": "https://tutt-heights-brooklyn.cloveronline.com/menu/avacado-smoothie-YZRPKBQ0A7B66",
+     "pdf": false,
+     "snippets": [
+      "ies Desserts Desserts Lunch Special ( Monday - Friday ) *11am -3:00pm* Lunch Special ( Monday - Friday ) *11am -3:00pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Happy Hours ( Monday - Friday ) *3pm -600pm* Catering Catering Uncategorized Uncategorized ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Powered by © 2026 Clover Network, LLC • Clover Terms • Clover Privacy Policy Clover and the Clover logo are trademarks of Clover Network, LLC. Other trademarks are the property of their respective owners. This site is protected by recaptcha and the Google Privacy Policy and Terms of Service apply. Order ahead and earn rewar",
+      "$17.99 Falafel Sandwhich + Soup + Soda $19.99 4 P.C Chicken Wings + Fries + Soda $18.99 Burger + Fries + & Soda $13.99 HAPPY HOURS ( MONDAY - FRIDAY ) *3PM -600PM* Beer $5.00 Wine $7.00 French Fries $5.00 Non Alcohlic Beer $5.00 CATERING Catering Mix Appetizers $85.00 Catering Mix Grill $120.00 Greek Salad $85.00 UNCATEGORIZED Print Order Bill $0.00 Beer $7.00 Heineken $5.00 Ice Coffee $3.00 Chicken Kebab $23.00 Brooklyn Lager - Non Alcholic $5.00"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJZ4ItFoVbwokRHlQHjgwVqsk",
+   "name": "Arden",
+   "address": "788 Franklin Ave #790, Brooklyn, NY 11238, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Crown Heights North",
+   "website": "https://ardenbk.com/",
+   "near": "Franklin Av-Medgar Evers College (2 3 4 5), 117 m",
+   "pages": [
+    {
+     "url": "https://www.ardenbk.com/",
+     "pdf": false,
+     "snippets": [
+      "Google Maps Dinner Monday: 5 pm – 9 pm Monday–Thursday: 5 pm – 10 pm Friday–Saturday: 5 pm – 11 pm Sunday: 5 pm – 9 pm Happy Hour Monday - Sunday: 5 pm - 7 pm Tuesday - Thursday 9 pm - 10 pm Friday & Saturday 10 pm - 11 pm Brunch Saturday & Sunday: 11 am - 3 pm Menus Dinner Brunch Cocktails Wines Happy Hour Select a tab to display Dinner Brunch Cocktails Wines Happy Hour Starters Chef’s Select East Coast Oyster Green Apple-Horseradish Jalapeno Mignonette Each $ 3.75 Blue Fin Tuna Crudo Apple Cider-Tumeric Ginger Oil-Cape Gooseberries-Fresno Chilies-Sunflower (gf) $ 23.00 Hidden Fjord Salmon Tartare Aqua Pazza” Vinaigrette-Giardiniera Vegetables- Potato Crisps (gf) $ 17.00 Autumn Salad Red Endive-Castelfranco Radicchio-BartletPears-Pomegranates-Walnuts-Cider Vinaigrette (gf) $ 18.00 Murray’s Burrata Red Kuri Squa",
+      "erne’, Loire, France $ 80.00 2021 Stolpman Vineyards Combe Trousseau, Ballard Canyon, Santa Barbara, California $ 80.00 Happy Hour Daily from 5:00-7:00 Bites Crown Heights Happy Meal Gin Martini & Fried Castelveltrano Olives $ 22.00 Chef’s Select East Coast Oyster Green Apple-Horseradish-Jalapeno Mignonette $ 2.75 gluten free Salmon Tartare Aqua Pazza” Vinaigrette-Giardiniera Vegetables-Potato Crisps (gf) $ 12.00 gluten free Blue Fin Tuna on Crispy Sushi Rice Chili Crisp-Soy Truffle Glaze $ 14.00 Fried Castelvetrano Olives Cayenne $ 9.00 gluten free HH Bone Marrow Red Wine"
+     ]
+    },
+    {
+     "url": "https://www.ardenbk.com/hours-and-location/",
+     "pdf": false,
+     "snippets": [
+      "Google Maps Dinner Monday: 5 pm – 9 pm Monday–Thursday: 5 pm – 10 pm Friday–Saturday: 5 pm – 11 pm Sunday: 5 pm – 9 pm Happy Hour Monday - Sunday: 5 pm - 7 pm Tuesday - Thursday 9 pm - 10 pm Friday & Saturday 10 pm - 11 pm Brunch Saturday & Sunday: 11 am - 3 pm Menus Dinner Brunch Cocktails Wines Happy Hour Select a tab to display Dinner Brunch Cocktails Wines Happy Hour Starters Chef’s Select East Coast Oyster Green Apple-Horseradish Jalapeno Mignonette Each $ 3.75 Blue Fin Tuna Crudo Apple Cider-Tumeric Ginger Oil-Cape Gooseberries-Fresno Chilies-Sunflower (gf) $ 23.00 Hidden Fjord Salmon Tartare Aqua Pazza” Vinaigrette-Giardiniera Vegetables- Potato Crisps (gf) $ 17.00 Autumn Salad Red Endive-Castelfranco Radicchio-BartletPears-Pomegranates-Walnuts-Cider Vinaigrette (gf) $ 18.00 Murray’s Burrata Red Kuri Squa",
+      "erne’, Loire, France $ 80.00 2021 Stolpman Vineyards Combe Trousseau, Ballard Canyon, Santa Barbara, California $ 80.00 Happy Hour Daily from 5:00-7:00 Bites Crown Heights Happy Meal Gin Martini & Fried Castelveltrano Olives $ 22.00 Chef’s Select East Coast Oyster Green Apple-Horseradish-Jalapeno Mignonette $ 2.75 gluten free Salmon Tartare Aqua Pazza” Vinaigrette-Giardiniera Vegetables-Potato Crisps (gf) $ 12.00 gluten free Blue Fin Tuna on Crispy Sushi Rice Chili Crisp-Soy Truffle Glaze $ 14.00 Fried Castelvetrano Olives Cayenne $ 9.00 gluten free HH Bone Marrow Red Wine"
+     ]
+    },
+    {
+     "url": "https://www.ardenbk.com/menu/",
+     "pdf": false,
+     "snippets": [
+      "Google Maps Dinner Monday: 5 pm – 9 pm Monday–Thursday: 5 pm – 10 pm Friday–Saturday: 5 pm – 11 pm Sunday: 5 pm – 9 pm Happy Hour Monday - Sunday: 5 pm - 7 pm Tuesday - Thursday 9 pm - 10 pm Friday & Saturday 10 pm - 11 pm Brunch Saturday & Sunday: 11 am - 3 pm Menus Dinner Brunch Cocktails Wines Happy Hour Select a tab to display Dinner Brunch Cocktails Wines Happy Hour Starters Chef’s Select East Coast Oyster Green Apple-Horseradish Jalapeno Mignonette Each $ 3.75 Blue Fin Tuna Crudo Apple Cider-Tumeric Ginger Oil-Cape Gooseberries-Fresno Chilies-Sunflower (gf) $ 23.00 Hidden Fjord Salmon Tartare Aqua Pazza” Vinaigrette-Giardiniera Vegetables- Potato Crisps (gf) $ 17.00 Autumn Salad Red Endive-Castelfranco Radicchio-BartletPears-Pomegranates-Walnuts-Cider Vinaigrette (gf) $ 18.00 Murray’s Burrata Red Kuri Squa",
+      "erne’, Loire, France $ 80.00 2021 Stolpman Vineyards Combe Trousseau, Ballard Canyon, Santa Barbara, California $ 80.00 Happy Hour Daily from 5:00-7:00 Bites Crown Heights Happy Meal Gin Martini & Fried Castelveltrano Olives $ 22.00 Chef’s Select East Coast Oyster Green Apple-Horseradish-Jalapeno Mignonette $ 2.75 gluten free Salmon Tartare Aqua Pazza” Vinaigrette-Giardiniera Vegetables-Potato Crisps (gf) $ 12.00 gluten free Blue Fin Tuna on Crispy Sushi Rice Chili Crisp-Soy Truffle Glaze $ 14.00 Fried Castelvetrano Olives Cayenne $ 9.00 gluten free HH Bone Marrow Red Wine"
+     ]
+    },
+    {
+     "url": "https://www.ardenbk.com/menu/",
+     "pdf": false,
+     "snippets": [
+      "Google Maps Dinner Monday: 5 pm – 9 pm Monday–Thursday: 5 pm – 10 pm Friday–Saturday: 5 pm – 11 pm Sunday: 5 pm – 9 pm Happy Hour Monday - Sunday: 5 pm - 7 pm Tuesday - Thursday 9 pm - 10 pm Friday & Saturday 10 pm - 11 pm Brunch Saturday & Sunday: 11 am - 3 pm Menus Dinner Brunch Cocktails Wines Happy Hour Select a tab to display Dinner Brunch Cocktails Wines Happy Hour Starters Chef’s Select East Coast Oyster Green Apple-Horseradish Jalapeno Mignonette Each $ 3.75 Blue Fin Tuna Crudo Apple Cider-Tumeric Ginger Oil-Cape Gooseberries-Fresno Chilies-Sunflower (gf) $ 23.00 Hidden Fjord Salmon Tartare Aqua Pazza” Vinaigrette-Giardiniera Vegetables- Potato Crisps (gf) $ 17.00 Autumn Salad Red Endive-Castelfranco Radicchio-BartletPears-Pomegranates-Walnuts-Cider Vinaigrette (gf) $ 18.00 Murray’s Burrata Red Kuri Squa",
+      "erne’, Loire, France $ 80.00 2021 Stolpman Vineyards Combe Trousseau, Ballard Canyon, Santa Barbara, California $ 80.00 Happy Hour Daily from 5:00-7:00 Bites Crown Heights Happy Meal Gin Martini & Fried Castelveltrano Olives $ 22.00 Chef’s Select East Coast Oyster Green Apple-Horseradish-Jalapeno Mignonette $ 2.75 gluten free Salmon Tartare Aqua Pazza” Vinaigrette-Giardiniera Vegetables-Potato Crisps (gf) $ 12.00 gluten free Blue Fin Tuna on Crispy Sushi Rice Chili Crisp-Soy Truffle Glaze $ 14.00 Fried Castelvetrano Olives Cayenne $ 9.00 gluten free HH Bone Marrow Red Wine"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJn0oM0HhbwokRkCAhc0U7H08",
+   "name": "Empanada Loca Beer Garden",
+   "address": "9 Dekalb Ave, Brooklyn, NY 11201, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO-Vinegar Hill-Downtown Brklyn-Boerum Hill",
+   "website": "https://empanadaloca.com/",
+   "near": "Hoyt St (2 3), 224 m",
+   "pages": [
+    {
+     "url": "https://empanadaloca.com/",
+     "pdf": false,
+     "snippets": [
+      "anada Loca | Empanadas & Latin Food in Brooklyn Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Order Online Order Catering (929) 470-7156 Get Social With Us 3 LOCATIONS ACROSS BROOKLYN NY (929) 470-7156 RESERVATIONS Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact CATERING ORDER ONLINE × Choose Your Location Kings Highway Downtown Brooklyn Order Online ORDER CATERING Latin Fusion Empanadas, Tapas & Cocktails in Brooklyn Empanada Loca is a Latin fusion restaurant located in the heart of Brooklyn with multiple locations. Designed in a fun but chic setting for a truly amazing culinary experience. We’re famous for our Emp",
+      "GET A GIFT CARD Gift Card Experience The Craze Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Menu Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. ©️ COPYRIGHT EMPANADA LOCA 2026 | PRIVACY POLICY | POWERED BY MEDIA EXPLODE"
+     ]
+    },
+    {
+     "url": "https://empanadaloca.com/menus/happy-hour-combo-menu/",
+     "pdf": false,
+     "snippets": [
+      "Happy Hour in Brooklyn | Empanada Loca Combo Menu Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Order Online Order Catering (929) 470-7156 Get Social With Us 3 LOCATIONS ACROSS BROOKLYN NY (929) 470-7156 RESERVATIONS Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact CATERING ORDER ONLINE × Choose Your Location Kings Highway Downtown Brooklyn Happy Hour Combo Menu Experience The Craze OUR LOCATIONS PARK SLOPE BROOKLYN DOWNTOWN BROOKLYN KINGS HIGHWAY BROOKLYN FOR CATERING & SPECIAL EVENTS events@empanadaloca.com (929) 470-7156 Empanada Loca is a Latin fusion restaurant located in the heart of Brooklyn with multiple locations. Boasting an array of fresh empanadas, tasty tapas, delicious dishes & signature cocktails, beer and wine. Facebook-f Instagram Tripadvisor GET A GIFT CARD Gift Card Experience The Craze Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Menu Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. ©️ COPYRIGHT EMPANADA LOCA 2026 | PRIVACY POLICY | POWERED BY MEDIA EXPLODE"
+     ]
+    },
+    {
+     "url": "https://empanadaloca.com/events-catering/",
+     "pdf": false,
+     "snippets": [
+      "ering & Party Venue in Brooklyn | Empanada Loca Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Order Online Order Catering (929) 470-7156 Get Social With Us 3 LOCATIONS ACROSS BROOKLYN NY (929) 470-7156 RESERVATIONS Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact CATERING ORDER ONLINE × Choose Your Location Kings Highway Downtown Brooklyn Events & Catering let our specialized event & catering team take care of everything Let us turn your next special event into a Latin-inspired culinary adventure with our mouth-watering empanadas, signature dishes and handcrafted cocktails. Private Events Specialists Looking for cate",
+      "GET A GIFT CARD Gift Card Experience The Craze Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Menu Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. ©️ COPYRIGHT EMPANADA LOCA 2026 | PRIVACY POLICY | POWERED BY MEDIA EXPLODE"
+     ]
+    },
+    {
+     "url": "https://empanadaloca.com/menus/",
+     "pdf": false,
+     "snippets": [
+      "Menus: Empanadas, Brunch & Happy Hour | Empanada Loca Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Order Online Order Catering (929) 470-7156 Get Social With Us 3 LOCATIONS ACROSS BROOKLYN NY (929) 470-7156 RESERVATIONS Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact CATERING ORDER ONLINE × Choose Your Location Kings Highway Downtown Brooklyn Our Menus Experience The Craze Park Slope Menu Dine-In Menu Enjoy our full menu Brunch Menu Sat - Sun 10AM to 4PM Late Night Menu Fri & Sat from 11PM to closing Bar & Drink Menu Beverages & specialty cocktails Takeout Menu Enjoy our delivery menu OUR LOCATIONS PARK SLOPE BROOKLYN DO",
+      "GET A GIFT CARD Gift Card Experience The Craze Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Menu Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. ©️ COPYRIGHT EMPANADA LOCA 2026 | PRIVACY POLICY | POWERED BY MEDIA EXPLODE"
+     ]
+    },
+    {
+     "url": "https://empanadaloca.com/menus/bar-drink-menu/",
+     "pdf": false,
+     "snippets": [
+      "ktails, Beer & Wine in Brooklyn | Empanada Loca Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Order Online Order Catering (929) 470-7156 Get Social With Us 3 LOCATIONS ACROSS BROOKLYN NY (929) 470-7156 RESERVATIONS Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact CATERING ORDER ONLINE × Choose Your Location Kings Highway Downtown Brooklyn Bar & Drink Menu Experience The Craze Happy Hour Menu All Day Mondays! Tue - Thur 10AM to 4PM + Fri 3PM to 6PM Full Bar Menu Mon - Sun OUR LOCATIONS PARK SLOPE BROOKLYN DOWNTOWN BROOKLYN KINGS HIGHWAY BROOKLYN FOR CATERING & SPECIAL EVENTS events@empanadaloca.com (929) 470-7156 Empanada Loca is a Latin fusion restaurant located in the heart of Brooklyn with multiple locations. Boasting an array of fresh empanadas, tasty tapas, delicious dishes & signature cocktails, beer and wine. Facebook-f I",
+      "GET A GIFT CARD Gift Card Experience The Craze Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact Menu Home About Menus Main Menu Brunch Menu Late Night Menu Bar & Drink Menu Happy Hour Menu Locations Park Slope Downtown Brooklyn Kings Highway Special Events Careers Contact This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. ©️ COPYRIGHT EMPANADA LOCA 2026 | PRIVACY POLICY | POWERED BY MEDIA EXPLODE"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJD87O1YJbwokR6lRmQ6nsIfU",
+   "name": "Sawa",
+   "address": "75 5th Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Park Slope-Gowanus",
+   "website": "https://www.sawa.nyc/",
+   "near": "Bergen St (2 3), 208 m",
+   "pages": [
+    {
+     "url": "https://www.sawa.nyc/brunch",
+     "pdf": false,
+     "snippets": [
+      "vodka, espresso, hyssop, creme de cacao, walnut bitters Zero proof lemonada 12 lemon, mint, orage blossom, sugar, soda golden hour 13 pathfinder, cardamom, honey, orange blossom, soda sawa temple 13 pomegranate molasses, rose water, lemon-lime soda Beer almaza 10 pilsner, lebanon sumac gose 11 back home beer, new york Arak brun 15 / 43 domaine des tourelles, bekaa valley, lebanon massaya 16 / 46 massaya, bekaa valley, lebanon arak farid 14 / 40 bekaa valley, lebanon l’arack de musar 16 / 46 chateau musar, beck valley, lebanon Coffee habibti 13 espresso, date, honey, cinnamo"
+     ]
+    },
+    {
+     "url": "https://www.sawa.nyc/dinner",
+     "pdf": false,
+     "snippets": [
+      "f g&t 15 seedlip 94, taraggon, anise, lemon, tonic partly cloudy 15 three spirit livener, ginger beer, spiced tea, lime golden hour 15 pathfinder, cardamom, honey, orange blossom, soda first pick 14 joni green verjus, blackberry, lemon Beer almaza 10 pilsner, lebanon sumac gose 11 back home beer, new york Arak brun 15 / 43 domaine des tourelles, bekaa valley, lebanon massaya 16 / 46 massaya, bekaa valley, lebanon arak farid 14 / 40 bekaa valley, lebanon l’arack de musar 16 / 46 chateau musar, bekaa valley, lebanon Nightcap moscato d’asti 2023 14 vietti, piedmont, italy mosca"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJSZ__agBbwokRFqNZkOBfbsk",
+   "name": "Strange Delight",
+   "address": "63 Lafayette Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Park Slope-Gowanus",
+   "website": "https://www.strangedelight.nyc/",
+   "near": "Atlantic Av-Barclays Ctr (2 3 4 5), 362 m",
+   "pages": [
+    {
+     "url": "https://www.strangedelight.nyc/",
+     "pdf": false,
+     "snippets": [
+      "ON 63 Lafayette Ave Brooklyn, NY 11217 HOURS dinner (mon-sun): 5pm - close brunch (sat-sun): 10:30am - 3:30pm $2 oyster happy hour (mon-thurs): 5-6:30pm CONTACT hello@oysterdisco.com"
+     ]
+    },
+    {
+     "url": "https://www.strangedelight.nyc/brunch",
+     "pdf": false,
+     "snippets": [
+      "ON 63 Lafayette Ave Brooklyn, NY 11217 HOURS dinner (mon-sun): 5pm - close brunch (sat-sun): 10:30am - 3:30pm $2 oyster happy hour (mon-thurs): 5-6:30pm CONTACT hello@oysterdisco.com"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJfzLaE5hZwokRcmS53MObs1w",
+   "name": "Nacho Macho Taco",
+   "address": "82 5th Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Park Slope-Gowanus",
+   "website": "https://www.nachomachotaco.com/",
+   "near": "Bergen St (2 3), 230 m",
+   "pages": [
+    {
+     "url": "https://nachomachotaco.com/specials",
+     "pdf": false,
+     "snippets": [
+      "e navigation Menu Drinks Specials Events Order Reserve Parties locations Catering About Us Specials Monday December 7th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Tuesday December 8th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Wednesday December 9th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Thursday December 10th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Friday December 11th Happy Hour! $10 Margaritas (Frozen or On the Rocks) $5 Beers 02:00 PM - 07:00 PM Location Prospect 417 Prospect Pl Brooklyn, NY 11238 5th Ave 82 5th Ave Brooklyn, NY 11217 Knickerbocker 591 Knickerbocker Ave Brooklyn, NY 11221 Hours Sun - Tue 11:00 AM - 10:00 PM Wed - Sat 11:00 AM - 11:00 PM Find us on... Facebook page Instagram page Google page Contact us Call us at (718)-622-2727 Reserve , opens in a new tab"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJieXewR5bwokRqDs_MCqYH9U",
+   "name": "Felice Montague",
+   "address": "84 Montague St, Brooklyn, NY 11201, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Brooklyn Heights-Cobble Hill",
+   "website": "https://www.felicerestaurants.com/felice-montague/",
+   "near": "Clark St (2 3), 363 m",
+   "pages": [
+    {
+     "url": "https://www.felicerestaurants.com/felice-montague/",
+     "pdf": false,
+     "snippets": [
+      "Saturday & Sunday: 11:00am to 4:00pm Lunch Monday - Friday: 11:30am - 4:00pm Dinner Monday – Sunday: 4:00pm to 10:00pm Happy Hour: Monday - Friday: 4:00pm - 7:00pm Saturday - Sunday: 1:00pm - 5:00pm Make a Reservation Takeout & delivery View Menu Felice Montague Menu Located at the heart of Brooklyn Heights, Felice Montague serves classic Italian dishes inspired by the traditional cuisine of the Tuscan countryside. The menu emphasizes seasonal, locally sourced produce to ensure the highest quality ingredients, and an extensive Italian-drive wine program and a thoughtfully"
+     ]
+    },
+    {
+     "url": "https://www.felicerestaurants.com/menus-locations/",
+     "pdf": false,
+     "snippets": [
+      "1 (212) 470 9160 Lunch: 11:00am – 4:00pm Brunch: 11:00am – 4:00pm Dinner: Sun – Thu: 4pm to 10pm Fri - Sat: 4pm to 11pm Happy Hour: Monday - Sunday 3:00pm - 6:00pm More info Book your Felice Flatiron reservation on Resy Felice 64 1166 1st Avenue (at 64th Street) 1166 1st Avenue (at 64th Street) New York, NY 10065 (212) 593 2223 Lunch: Mon - Fri: 12pm to 4pm Brunch: Sat - Sun: 11:30am to 4pm Dinner: Sun – Tue: 4pm to 10pm Wed & Thu: 4pm to 10:30pm Fri - Sat: 4pm to 11pm Happy Hour: Mon - Sun, Bar only: 4pm - 6pm More info Book your Felice 64 reservation on Resy Felice 83 New York 1593 1st Avenue (at 83rd Street) 1593 1st Avenue (at 83rd Street) New York, NY 10028 (212) 249 4080 Lunch Mon - Fri: 11:30am to 4pm Brunch Sat - Sun: 11am to 4pm Dinner Sun – Tue: 4pm to 10pm Wed & Thu: 4pm to 10:30pm Fri - Sat: 4pm to 11pm Happy Hour: Monday - Sunday 3:30pm - 6:30pm More info Book your Felice 83 reservation on Resy Bar Felice New York 1591 1st Avenue 1591 1st Avenue (at 83rd Street) New York, NY 10028 (212) 249-4080 Mon – Wed: 6pm to 11:30pm Thu – Fri 6pm to midnight Sat: 1pm to midnight Sun: 1pm to 11:30pm More info Felice Columbus New York 240 Columbus Avenue (at 71st Street) 240 Columbus Avenue (at 71st Street) New York, NY 10023 (212) 931 1150 Lunch: Mon – Fri: 12pm to 4pm Brunch: Sat – Sun: 11am to 4pm Dinner Sun – Tue: 4pm to 10pm Wed – Sat: 4pm to 10.30pm Happy Hour: Monday - Sunday 4:00pm - 7:00pm More info Book your Felice Columbus reservation on Resy Felice 56 New York 15 W 56th St (btw. 5th and 6th Ave.) 15 W 56th Street at Chambers Hotel New York, NY 10019 (646) 437 7272 Breakfast Mon-Fri: 7am - 10.30am Sat and Sun: 8am - 11am Mon – Sun: 11am to 10pm More info Book your Felice 56 reservation on Resy Felice On Hudson New York 615 Hudson Street 615 Hudson Street New York, NY 10014 (212) 767 9210 Mon: 5pm",
+      "Tue and Wed: 12pm - 10pm Thu and Fri: 12pm - 11pm Sat: 11am - 11pm Sun: 11am - 10pm Brunch Hours Sat & Sun: 11am – 4pm Happy Hour: Monday: 5pm - 8pm Tuesday - Sunday: 2pm - 8pm More info Book your Felice on Hudson reservation on Resy Felice 15 Gold Street New York 15 Gold Street (at Platt Street) 15 Gold Street at Gild Hall Hotel New York, NY 10038 (212) 785 5950 Breakfast Mon – Fri: 7:30am-11am Sat – Sun: 8am-11:30am Lunch Mon-Fri: 11am-4pm Brunch Sat – Sun: 11:30am-4pm Dinner Mon-Sun: 4pm-10pm Happy Hour: Monday - Friday: 4:00pm - 6:00pm Saturday-Sunday 12:00pm - 6:00pm More info Book your Felice 15 Gold reservation on Resy Brooklyn Felice Montague Brooklyn 84 Montague Street at Hicks Street 84 Montague Street (at Hicks Street) Brooklyn, NY 11201 (718) 475 9877 Brunch Sat – Sun: 11am to 4pm Lunch: Mon – Fri: 11.30am to 4pm Dinner: Mon – Sun: 4pm to 10pm Happy Hour: Monday - Friday 4:00pm-7:00pm Saturday-Sunday 1:00pm - 5:00pm More info Book your Felice Montague reservation on Resy Felice Pasta Bar Dumbo New York 55 Water Street, Dumbo at Time Out Market 55 Water Street, Dumbo at the Time Out New York Market Brooklyn, NY 11201 Lunch & Dinner Mon – Thurs: 11am to 10pm Fri – Sat: 11am to 11pm Sun: 11am to 10pm Happy Hour: Daily, Bar only, 3pm to 6pm Monday all day Tue - Thu 2pm to 7pm More info Felice Pasta Bar DeKalb New York 445 Albee Square West, DeKalb Market Hall 445 Albee Square West at the DeKalb Market Hall Brooklyn, NY 11201 Lunch & Dinner Monday – Sunday 11:00AM – 10:00PM More info Long Island Felice Roslyn Roslyn 1382 Old Northern Blvd 1382 Old Northern blvd Roslyn, NY 11576 (516) 933 5432 Brunch: Sat – Sun: 11.30am to 4pm Dinner: Mon - Sun: 4pm to 10",
+      "786-5500 Lunch Mon - Fri: 12pm – 4pm Dinner Sun - Thu: 4pm - 10pm Fri - Sat: 4pm - 11pm Brunch Sat - Sun: 11:30am – 4pm Happy Hour: Monday – Sunday: 2:00pm – 7:00pm More info Book your Felice Port Chester reservation on Resy Connecticut Felice Westport Westport 38 Main St 38 Main St Westport, CT 06880 Brunch Sat - Sun: 11am to 4pm Dinner Sun - Thu: 4pm to 10:30pm Fri - Sat: 4pm to 11pm Lunch Mon - Fri: 11:30am - 4pm Happy Hour: Available at the bar only Mon - Fri, 3pm to 6pm More info Make a reservation Florida Felice West Palm Beach West Palm Beach 366 South Rosemary Avenue 366 S. Rosemary Avenue West Palm Beach, FL 33401 Sunday - Wednesday 11:30am to 10.00pm Thursday - Saturday 11:30am to 11.00pm Happy Hour: Monday - Sunday 4:00pm - 7:00pm More info Book your Felice West Palm Beach reservation on Resy Felice Brickell Miami 1450 Brickell Ave Suite 110 1450 Brickell Ave Suite 110 Miami, FL 33131 Valet parking available Monday - Thursday 11:30am to 10:30pm Friday 11:30am to 11pm Saturday 12pm to 11pm Sunday 12pm to 10:00pm Happy Hour: Monday - Friday 4:00pm to 7:00pm More info Book your Felice Brickell reservation on Resy Join our Newsletter Be the first to hear about events, new openings and seasonal menus. Join our mailing list ↗ Felice adj. [Fell-eet-cHe]: happy, glad or joyful who we are About Us Contact Us Journal Careers EXPERIENCE Make a Reservation Locations & Menus Event Spaces & Private Dining Delivery & Takeout Shop Returns & Refunds Shipping information STAY IN T"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJxeHdPCVdwokRe_xaKbxRZ7U",
+   "name": "VELVET ROOM",
+   "address": "63 Sutter Ave, Brooklyn, NY 11212, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Brownsville",
+   "website": "https://www.velvetroombk.com/",
+   "near": "Sutter Av-Rutland Rd (3), 242 m",
+   "pages": [
+    {
+     "url": "https://www.velvetroombk.com/",
+     "pdf": false,
+     "snippets": [
+      "HOME | VR top of page HOME HAPPY HOUR | SPECIALS APPETIZERS | SIDES COCKTAILS|DRINKS ENTREE BRUNCH SAT-SUN DESSERT OUR POLICIES More Use tab to navigate through the menu items. THANK YOU 100K \"HOME OF THE BLUE VELVET WAFFLE\" Celebrate the VR way ! Join Us on your Special Day ! Did you say Happy Hour ? Host your special events at VR and make them truly memorable. Whether it's a birthday bash, reunion, or any other celebration, our vibrant restaurant and friendly staff ensure an unforgettable experience. Let's create lasting memories together. Email velvetroom63@gmail.com for 10+ parties. Unwind and socialize during our happy hours. Enjoy exclusive offers on drinks and immerse yourself in the lively ambience. Visit the weekly specials tab to see details. ABOUT US Welcome to Velvet Room “Home Of The Blue Velvet Waffle”, where Caribbean and Southern American comfort food come together in the heart of Brooklyn. Inspired by the soft, inviting touch of velvet, we created a warm, upscale space to bring people together like family over great food, drinks, and vibes. Proudly Blac"
+     ]
+    },
+    {
+     "url": "https://www.velvetroombk.com/about-8",
+     "pdf": false,
+     "snippets": [
+      "HAPPY HOUR | SPECIALS | VR top of page HOME HAPPY HOUR | SPECIALS APPETIZERS | SIDES COCKTAILS|DRINKS ENTREE BRUNCH SAT-SUN DESSERT OUR POLICIES More Use tab to navigate through the menu items. Cheers ! TO HAPPY HOUR * HAPPY HOUR * MONDAY - FRIDAY 5 - 7 PM ​ DRINKS $10 MEALS $25 BEER BUCKET (5) FRIED CATFISH BITES & FRIES $10 LONG ISLAND 4PC FRIED SHRIMP & FRIES $10 POUND TOWN (RUM PUNCH) 4PC BONELESS CHICKEN & FRIES $10 CLASSIC MARGARITA (FLAVORS $2 EXTRA) $10 FROZE $10 FROZEN MARGARITA $6 BEERS & WINE $5 HENNESSY SHOTS ~ WEEKLY SPECIALS ​ ~ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​​ ​​​​ ​​​​​​​​ ​ MONDAY (CLOSED) NIGHT FOOTBALL & HAPPY HOUR ALL NIGHT ​ TUESDAY R&B | ESSENTIAL WORKERS NIGHT (all essential workers get 10% off must show a PHYSICAL COPY of work & state ID) *NO PHOTOS ACCEPTED 50% off of appetizers (7 - 11 PM) $40 classic margarita pitcher (7 - 11 PM) ​ WEDNESDAY (FLIGHT DEAL IS 7 -11 PM) ALL FLIGHTS ARE $13 WING FLIGHT SHRIMP FLIGHT MAC & CHEESE (CLASSIC, OXTAIL & SHRIMP) MARGARITA FLIGHT ON THE ROCKS (CLASSIC, MANGO, PEACH, RASPBERRY, WATERMELON) ​ THURSDAY (8-12 AM)"
+     ]
+    },
+    {
+     "url": "https://www.velvetroombk.com/drinks",
+     "pdf": false,
+     "snippets": [
+      "COCKTAILS|DRINKS | VR top of page HOME HAPPY HOUR | SPECIALS APPETIZERS | SIDES COCKTAILS|DRINKS ENTREE BRUNCH SAT-SUN DESSERT OUR POLICIES More Use tab to navigate through the menu items. COCKTAILS POUND TOWN $18 Mango, guava, pineapple, orange, coconut rum, Wray & Nephew and blue curaçao HONEY BEE $26 Sir Davis, lemonade, grand mariner, amaretto sour LYCHEE MARTINI $17 Vodka, Lemon juice, Lychee puree, Lychee fruit THE WOODINVILLE $19 Woodinville, Pomegranate, cranberry juice, lime BEYONCE CA"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJLfDxQU1awokRwo7zD3fSqYE",
+   "name": "Bedouin Tent",
+   "address": "405 Atlantic Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO-Vinegar Hill-Downtown Brklyn-Boerum Hill",
+   "website": "https://bedouintentny.com/",
+   "near": "Nevins St (2 3 4 5), 365 m",
+   "pages": [
+    {
+     "url": "https://bedouintentny.com/wp-content/uploads/2026/03/Bedouin-tent-new-menu-2026.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJJ5J8yJ9bwokRjpOkpYgii5k",
+   "name": "Chavela's",
+   "address": "736 Franklin Ave, Brooklyn, NY 11238, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Crown Heights North",
+   "website": "https://chavelasnyc.com/",
+   "near": "Franklin Av-Medgar Evers College (2 3 4 5), 318 m",
+   "pages": [
+    {
+     "url": "https://chavelasnyc.com/dinner/",
+     "pdf": false,
+     "snippets": [
+      "ne Order Info Ambience Reservations Gift Cards All Day Brunch Drinks Agave Mezcal Tequila Sotol Racilla Flights All Day Happy Hour Monday - Thursday 4pm - 7pm $9 Draft Margaritas, Sangria, and Campechana / $5 Beers, $7 Micheladas / $4 Tacos (not shrimp or salmon) Entradas Guacamole Classic $13 pico de gallo, lime, cilantro Smoked Trout Guacamole $16 trout, chili de arbol, pico de gallo Trio of Salsas $4 pico de gallo, salsa verde, salsa roja Tamal con Rajas $6 rajas con queso, tomato, onion Esquites $8 corn, epazote, jalapeños, onions, chipotle mayo, cotija cheese Empanadas"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJhfqNs31bwokRsl-Z8DbOA2M",
+   "name": "Mito",
+   "address": "280 Ashland Pl, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Fort Greene",
+   "website": "https://themito.com/",
+   "near": "Nevins St (2 3 4 5), 215 m",
+   "pages": [
+    {
+     "url": "https://themito.com/mito-brooklyn-dinner-menu-2026.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://themito.com/mito-brooklyn-lunch-menu-2026.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://themito.com/mito-forest-hills-dinner-menu-2026.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJn3Sg2QlbwokR7c0TqJW-qRE",
+   "name": "Cheryl's Global Soul",
+   "address": "236 Underhill Ave, Brooklyn, NY 11238, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Prospect Heights",
+   "website": "https://www.cherylsglobalsoul.com/",
+   "near": "Eastern Pkwy-Brooklyn Museum (2 3), 316 m",
+   "pages": [
+    {
+     "url": "https://cherylsglobalsoul.com/specials",
+     "pdf": false,
+     "snippets": [
+      "ab Toggle navigation Menu Drinks Specials Events Order Reserve Parties Catering Jobs About Specials Monday December 7th Happy Hour 04:00 PM - 07:00 PM Tuesday December 8th Happy Hour 04:00 PM - 07:00 PM Wednesday December 9th Happy Hour 04:00 PM - 07:00 PM Thursday December 10th Happy Hour 04:00 PM - 07:00 PM Friday December 11th Happy Hour 04:00 PM - 07:00 PM Reserve , opens in a new tab"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJh53Mw6hbwokRdc1tPyMUHew",
+   "name": "Burrito Bar & Kitchen",
+   "address": "307 Flatbush Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Prospect Heights",
+   "website": "https://www.burritobarbrooklyn.com/",
+   "near": "Bergen St (2 3), 320 m",
+   "pages": [
+    {
+     "url": "https://burritobarbrooklyn.com/",
+     "pdf": false,
+     "snippets": [
+      "nts carousel Ladies Night Thursday December 10th Every Thursday Join us for Ladies Night every Thursday! Enjoy extended happy hour specials. Valid at the bar and dining room! Christmas Friday December 25th Happy Holidays to all of our fans! Join us with family and friends! New Year's Eve Thursday December 31st Celebrate the New Year with us and join us on New Year's Eve! Martin Luther King Day Monday January 18th We just wanted to wish everyone happy MLK day! Valentine's Day Sunday February 14th Join us on Valentine's Day for the perfect romantic evening! National Margarita"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJSafV259bwokR3BOQiHYU24s",
+   "name": "MISC Thai",
+   "address": "758 Franklin Ave, Brooklyn, NY 11238, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Crown Heights North",
+   "website": "https://www.miscbklyn.com/",
+   "near": "Franklin Av-Medgar Evers College (2 3 4 5), 231 m",
+   "pages": [
+    {
+     "url": "https://miscbklyn.com/",
+     "pdf": false,
+     "snippets": [
+      "y - Google five star review by Stanley Y: Very pretty place! Found it after going to the botanical gardens and they had happy hour on a Saturday! Food was really good and the Gin Daisy was tasty. Service was great Review by - Google five star review by Adam G: Lived our dinner here last night, the duck roti wraps are outrageously delicious! Cute date spot, we will be back Soon slideshow start stop playing Slide 1 content Slide 2 content Slide 3 content previous slide next slide Good food. Great company! parties A Global Kitchen in One Room! food Cocktails, beer, and good co"
+     ]
+    },
+    {
+     "url": "https://miscbklyn.com/brooklyn-crown-heights-misc-happy-hours-specials",
+     "pdf": false,
+     "snippets": [
+      "in a new tab Toggle navigation Menu Drinks Specials Events Order Reserve Parties Catering Specials Monday December 7th Happy Hour: Cocktail, Beer, and Wine 12:00 PM - 08:30 PM Tuesday December 8th Happy Hour: Cocktail, Beer, and Wine 12:00 PM - 08:30 PM Wednesday December 9th Happy Hour: Cocktail, Beer, and Wine 12:00 PM - 08:30 PM Thursday December 10th Happy Hour: Cocktail, Beer, and Wine 12:00 PM - 08:30 PM Friday December 11th Happy Hour: Cocktail, Beer, and Wine 12:00 PM - 08:30 PM Saturday December 12th Happy Hour: Cocktail, Beer, and Wine 12:00 PM - 08:30 PM Sunday December 13th Happy Hour: Cocktail, Beer, and Wine 12:00 PM - 08:30 PM Reserve , opens in a new tab"
+     ]
+    },
+    {
+     "url": "https://miscbklyn.com/brooklyn-crown-heights-misc-drink-menu",
+     "pdf": false,
+     "snippets": [
+      "n a new tab Toggle navigation Menu Drinks Specials Events Order Reserve Parties Catering Our Drinks Mocktails Beverages Happy Hour Drinks Misc Mocktail Ginger Tamarind $9.00 Purple Lemonade $9.00 Mojito Fizzy $9.00 Beverages Coke $3.95 Diet Coke $3.95 Sprite $3.95 Ginger Ale $3.95 Bottled Water $3.95 Sparkling Water $7.95 Ginger Beer $6.95 Fresh Lemonade $6.95 Strawberry Lemonade $7.95 Thai Iced Tea $6.95 Lemon Thai Tea $6.95 Lychee Thai Tea $7.95 Thai Iced Coffee $6.95 Orange Juice $6.95 Cranberry Juice $6.95 Pineapple Juice $6.95 From 12:00 - 8:30 PM Cocktails Collins $10",
+      "ngostura. Gin Tonic $10.00 Gin, tonic soda. Bay Breeze $10.00 Vodka, cranberry juice, pineapple juice. Beer $9.00 After Happy Hour* Brooklyn Lager $7.00 Brooklyn IPA $7.00 Leo Thai Lager $7.00 Singha Thai Lager $7.00 Sapporo Lager $7.00 Pitchers $51.00 After Happy Hour* Margarita $49.00 Spicy Magarita $49.00 Lychee Mojito $49.00 Mojito $49.00 Moscoe Mule $49.00 Wine +$3.00 After Happy Hour* Red Wine $10.00 Cabinet Sauvignon | Malbec | Merlot White Wine $10.00 Sauvignon Blanc | Pinot Grigio Sake Hot $10.00 | Cold $9.00 • Sho Chiku Bai Rose Wine $10.00 Prosecco Reserve , opens in a new tab"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJGd5jxZ9bwokRgrn2Ft_o3pQ",
+   "name": "Cent'Anni",
+   "address": "742 Franklin Ave, Brooklyn, NY 11238, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Crown Heights North",
+   "website": "https://www.centannibrooklyn.com/",
+   "near": "Franklin Av-Medgar Evers College (2 3 4 5), 278 m",
+   "pages": [
+    {
+     "url": "https://cdn.qr-code-generator.com/account9736233/59484438_1.pdf?Expires=1796789169&Signature=jIOpAYwe~t5cc~oWQg7g7C35ow1GpVRpZLQkleDGHMlmRKEDH1SYkSqBDR2ZEmtWLy1RUkm~yHgSbbfIAL~d0Q4syjXifKog8z-OyCm--2V8lJfmoylKRP40OxCiSQaCF2qppM-0AOxf2lE8aaLCknv5nibYbJtsSpvEQ3Nn3QJAFQwwSnoJ7xfeUrogbBp6ToVdn-rmuEGI~Fd9k1rgxoo1FQ3htWmNI1YoJy-bWzb9-n5P~WjrTYlo7JPgZg5q286qtx18uNCDHO6GmzM7X~zN-x2rySXIvbIkfZ-J8~mPjL-g~HSUy~NKKRhepJodmJSn59IF3xEJ1Zq5DuggwA__&Key-Pair-Id=KPNI74OVB7CJI",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://static1.squarespace.com/static/520513d0e4b019bfc9d2f9d3/t/6a921f884590e8700c1ea342/1787961224899/Brunch+food+menu+only.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://www.centannibrooklyn.com/",
+     "pdf": false,
+     "snippets": [
+      "Cent'Anni Brooklyn Cent'Anni Brooklyn Home Menus Hours Reservations Order Online Parties Gallery Back Dinner Brunch Happy Hour Back Patio In House Events Catering Home Menus Dinner Brunch Happy Hour Hours Reservations Order Online Parties Patio In House Events Catering Gallery Cent'Anni Brooklyn Cent'Anni Brooklyn - Hand Made and Slow Cooked Italian Cuisine Cent’Anni Ristorante was opened in 2012 by a native Brooklynite. Our menu offers fresh handmade pasta, an Italian wine list, and all the other classic comforts of Italian cuisine. We pride ourselves on being welcoming, intimate, and having one of the best garden patios on the block. Whet"
+     ]
+    },
+    {
+     "url": "https://www.centannibrooklyn.com/hours",
+     "pdf": false,
+     "snippets": [
+      "— Cent'Anni Brooklyn Cent'Anni Brooklyn Home Menus Hours Reservations Order Online Parties Gallery Back Dinner Brunch Happy Hour Back Patio In House Events Catering Home Menus Dinner Brunch Happy Hour Hours Reservations Order Online Parties Patio In House Events Catering Gallery Cent'Anni Brooklyn Cent'Anni Brooklyn - Hand Made and Slow Cooked Italian Cuisine Dinner Sunday- Thursday 4pm- 10pm (kitchen closes at 9:30pm) Friday & Saturday 4pm- 11pm (kitchen closes at 10:30pm) Brunch Saturday & Sunday 11am- 3:45pm Cent'Anni 742 Franklin Avenue, Brooklyn, NY 11238, USA (718) 942-5201 info@centannibrooklyn.com 742 Franklin Ave Brooklyn, NY 11238 7"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJs1xOZnVbwokRHQlfx_0RDhg",
+   "name": "95 South Soul Food Restaurant",
+   "address": "778 Franklin Ave, Brooklyn, NY 11238, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Crown Heights North",
+   "website": "https://95southsoulfood.net/",
+   "near": "Franklin Av-Medgar Evers College (2 3 4 5), 143 m",
+   "pages": [
+    {
+     "url": "https://95southsoulfood.net/",
+     "pdf": false,
+     "snippets": [
+      "irthday parties on Tuesdays. TUESDAY · DEC 8 Taste The Vibe Tuesdays DJ: DJ Money Making Mitch Time: Doors open 5:30 PM Happy hour: All day happy hour Cover: No cover Entry: 25+ • Valid ID required • Grown crowd RSVP: Text 347-699-6596 or 718-564-4738 Birthdays: Birthday celebrations welcome View Event / Reserve Table WEDNESDAY · DEC 9 Old School Wednesdays NO MORE RSVPs Table reservations are closed for Old School Wednesdays, Wednesday, December 9. Existing reservations remain on the guest list. DJ: DJ Mase & DJ Big Lou Time: 5:30 PM – 1 AM Happy hour: 6 – 8 PM Cover: No cover RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties welcome Old School Wednesdays details → THURSDAY · DEC 10 Karaoke Soul Thursdays DJ: Hosted by Frank Smooth Time: Doors 5:30 PM • Karaoke 8 PM Cover: No cover Birthdays: Birthday parties welcome View Event / Reserve Table FRIDAY · DEC 11 Old School After Work Fridays DJ: DJ Bookeem Time: 5 PM – 10 PM Happy hour: 8 – 10 PM Cover: No cover RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties welcome View Event / Reserve Table FRIDAY · DEC 11 Luxe Fridays DJ: DJ Notorious Set times: 10 PM – 2 AM Time: 5:30 PM – 2 AM Happy hour: 6 – 8 PM Cover: No cover until 11 PM RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties are welcome Tables: Tables start at $100 View Event / Reserve Table SATURDAY · DEC 12 Dinner & Beats DJ: DJ Mitch 7 – 10 PM Time: 5:30 – 10 PM Happy hour: 8 – 10 PM Cover: No cover Entry: For the grown crowd RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties welcome View Event / Reserve Table SATURDAY · DEC 12 Saturday Night Live DJ: DJ Korrek Time: 10 PM – 2 AM Happy hour: 8 – 10 PM Cover: No cover until 11 PM Entry: Ages 25+ RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties are welcome View Event / Reserve Table SUNDAY · DEC 13 Soulful Sundays DJ: Live DJ Time: 2 – 9 PM Cover: No cover Birthdays: Birthday parties welcome Text: 363-208-9670 View Event / Reserve Table WEDNESDAY · DEC 30 Old School Wednesdays – Big Lou Birthday Celebration DJ: DJ Danny Dee & DJ Big Lou Time: 5 PM – 1 AM Cover: No cover",
+      "candied yams and collard greens, plus cocktails, beer and wine at the bar. The calendar fills the week: Sunday brunch, happy hour, karaoke Thursdays, live DJs and late-night parties, with birthday dinners and group celebrations welcome. Looking for soul food near you in Brooklyn? We are at 778 Franklin Ave in Crown Heights (11238), open Tuesday through Sunday. See hours and directions . Soul Food Menu Fried chicken, ribs, sides & cocktails Sunday Brunch Soulful Sundays, 2 PM – 9 PM Weekly Events Karaoke, happy hour, live DJs Birthdays & Groups Packages from $250 Location & Hours 778 Franklin Ave, Brooklyn Reserve a Table Request a table online Reservations Reserve a Table Dinner, groups and nights out. Tell us the date, party size and time. Reserve Online Text for Tables 95 South Soul Food Restaurant Address 778 Franklin Ave Brooklyn, NY 11238 Restaurant Birthdays / Tables Reserve Online Text for Tables Directions Call Birthday Booking Location & Hours Ins"
+     ]
+    },
+    {
+     "url": "https://95southsoulfood.net/events/",
+     "pdf": false,
+     "snippets": [
+      "ant in Crown Heights: Sunday brunch, Taste The Vibe Tuesdays, Old School Wednesdays, Karaoke Soul Thursdays, after-work happy hour on Fridays, Luxe Fridays, Dinner & Beats and Saturday Night Live. Closed Mondays. Reserve a Table Get Directions Schedule This week at a glance Day Event Time Cover Tuesday Taste The Vibe Tuesdays Doors open 5:30 PM No cover Wednesday Old School Wednesdays 5:30 PM – 1 AM No cover Thursday Karaoke Soul Thursdays Doors 5:30 PM • Karaoke 8 PM No cover Friday Old School After Work Fridays 5 PM – 10 PM No cover Friday Luxe Fridays 5:30 PM – 2 AM No c",
+      "cover Event details & flyers TUESDAY · DEC 8 Taste The Vibe Tuesdays DJ: DJ Money Making Mitch Time: Doors open 5:30 PM Happy hour: All day happy hour Cover: No cover Entry: 25+ • Valid ID required • Grown crowd RSVP: Text 347-699-6596 or 718-564-4738 Birthdays: Birthday celebrations welcome View Event / Reserve Table WEDNESDAY · DEC 9 Old School Wednesdays NO MORE RSVPs Table reservations are closed for Old School Wednesdays, Wednesday, December 9. Existing reservations remain on the guest list. DJ: DJ Mase & DJ Big Lou Time: 5:30 PM – 1 AM Happy hour: 6 – 8 PM Cover: No cover RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties welcome Old School Wednesdays details → THURSDAY · DEC 10 Karaoke Soul Thursdays DJ: Hosted by Frank Smooth Time: Doors 5:30 PM • Karaoke 8 PM Cover: No cover Birthdays: Birthday parties welcome View Event / Reserve Table FRIDAY · DEC 11 Old School After Work Fridays DJ: DJ Bookeem Time: 5 PM – 10 PM Happy hour: 8 – 10 PM Cover: No cover RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties welcome View Event / Reserve Table FRIDAY · DEC 11 Luxe Fridays DJ: DJ Notorious Set times: 10 PM – 2 AM Time: 5:30 PM – 2 AM Happy hour: 6 – 8 PM Cover: No cover until 11 PM RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties are welcome Tables: Tables start at $100 View Event / Reserve Table SATURDAY · DEC 12 Dinner & Beats DJ: DJ Mitch 7 – 10 PM Time: 5:30 – 10 PM Happy hour: 8 – 10 PM Cover: No cover Entry: For the grown crowd RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties welcome View Event / Reserve Table SATURDAY · DEC 12 Saturday Night Live DJ: DJ Korrek Time: 10 PM – 2 AM Happy hour: 8 – 10 PM Cover: No cover until 11 PM Entry: Ages 25+ RSVP: 347-699-6596 / 718-564-4738 Birthdays: Birthday parties are welcome View Event / Reserve Table SUNDAY · DEC 13 Soulful Sundays DJ: Live DJ Time: 2 – 9 PM Cover: No cover Birthdays: Birthday parties welcome Text: 363-208-9670 View Event / Reserve Table WEDNESDAY · DEC 30 Old School Wednesdays – Big Lou Birthday Celebration DJ: DJ Danny Dee & DJ Big Lou Time: 5 PM – 1 AM Cover: No cover",
+      "parties welcome Tables: 10 PM session: paid package required for tables ($250, $500 or $700) View Event / Reserve Table Happy hour, karaoke and DJs in Crown Heights Looking for happy hour in Brooklyn? Taste The Vibe Tuesdays has all-day happy hour, Old School Wednesdays and Old School After Work Fridays run happy hour from 6 PM to 8 PM, and Dinner & Beats on Saturdays has happy hour from 8 PM to 10 PM. Want karaoke? Karaoke Soul Thursdays starts at 8 PM. Prefer a late night with a DJ? Old School Wednesdays runs from 5:30 PM to 1 AM with no cover, and Luxe Fridays and Saturday Night Live run from 10 PM to 2 AM, with tables available through paid reservations and packages. See the soul food menu , plan a birthday or find the location and hours . Soul Food Menu Sunday Brunch Birthdays & Group Celebrations Weekly Events Locatio"
+     ]
+    },
+    {
+     "url": "https://95southsoulfood.net/location/",
+     "pdf": false,
+     "snippets": [
+      "h is a soul food restaurant on Franklin Avenue in Crown Heights, Brooklyn (ZIP 11238). Come for dinner, Sunday brunch , happy hour or a night out with a live DJ, and bring a group to celebrate a birthday. Browse the soul food menu , see the weekly events or plan a birthday celebration . Enjoyed your visit? Tell Brooklyn about it with a Google review . Plan your visit What is on at 95 South, night by night The kitchen and bar are open Tuesday through Sunday, and every night has its own feel. Tuesday is relaxed and R&B-driven, with all-day happy hour. Wednesday is old school music until 1 AM. Thursday is karaoke. Friday splits into an early after-work session and the later Luxe Fridays party. Saturday starts with dinner and a DJ and turns into a late-night party, and Sunday is brunch. Taste The Vibe Tuesdays : Tuesday, Doors open 5:30 PM Old School Wednesdays : Wednesday, 5:30 PM – 1 AM Karaoke Soul Thursdays : Thursday, Doors 5:30 PM • Karaoke 8 PM Old School After Work Fridays : Friday, 5"
+     ]
+    },
+    {
+     "url": "https://95southsoulfood.net/menu/",
+     "pdf": false,
+     "snippets": [
+      "-699-6596. See birthday packages . Plan your night at 95 South Sunday Brunch Soulful Sundays, 2 PM – 9 PM Weekly Events Happy hour, karaoke, live DJs Birthdays & Groups Packages from $250 Location & Hours 778 Franklin Ave, Brooklyn Soul Food Menu Sunday Brunch Birthdays & Group Celebrations Weekly Events Location & Hours Reserve a Table Privacy Policy Terms © 95 South Soul Food Restaurant · 778 Franklin Ave, Brooklyn, NY 11238 · 347-750-6180 🍽 RESERVE 🎂 BIRTHDAY ★ EVENTS ☎ CALL"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJwZz-LWlbwokR_hshOuzdrkw",
+   "name": "Gage & Tollner",
+   "address": "372 Fulton St, Brooklyn, NY 11201, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO-Vinegar Hill-Downtown Brklyn-Boerum Hill",
+   "website": "https://www.gageandtollner.com/",
+   "near": "Borough Hall (4 5), 229 m",
+   "pages": [
+    {
+     "url": "https://www.gageandtollner.com/gage-and-tollner-menus/",
+     "pdf": false,
+     "snippets": [
+      "er.com to book a large party reservation. No outside food permitted. New Year's Eve 2026 Dinner Brunch Dessert Beverage Happy Hour Celebration Cakes Join us for an exclusive prix fixe multi course celebration featuring beloved G&T classics and elevated seasonal dishes. Menu subject to slight updates. 5:00-8:15pm EARLY SEATING MENU 8:30-10:30pm LATE SEATING MENU Dinner Menu View PDF Here Saturday & Sunday Brunch 11:00am-2:45pm We offer an interim menu between 3:00pm and 5:00pm Saturday through Sunday. We accept reservations and walk-ins alike. Hope to see you soon! Saturday",
+      "y: We charge $45 per bottle, for up to 3 standard size (750ml) bottles. We do not open any outside spirits. Join us for Happy Hour every day of the week! Monday through Friday 5:00pm - 6:00pm Saturday and Sunday 3:00 pm - 5:00pm Weekday Happy Hour Menu Weekend Happy Hour Menu Gage & Tollner Celebration Cakes Specialty cakes are available for your next celebratory evening with at least 72 hours notice . Cakes must be enjoyed onsite. All cakes are three layers, with no sprinkles or food coloring. Special requests and complex customizations for celebration cakes may incur an additional fee and require more notice for Chef. 6” (serves up to 8) - $95 8” (serves 12-16) - $145 10” (serves up to 20) - $190 Place Cake Or"
+     ]
+    },
+    {
+     "url": "https://www.gageandtollner.com/gage-and-tollner-menus/",
+     "pdf": false,
+     "snippets": [
+      "er.com to book a large party reservation. No outside food permitted. New Year's Eve 2026 Dinner Brunch Dessert Beverage Happy Hour Celebration Cakes Join us for an exclusive prix fixe multi course celebration featuring beloved G&T classics and elevated seasonal dishes. Menu subject to slight updates. 5:00-8:15pm EARLY SEATING MENU 8:30-10:30pm LATE SEATING MENU Dinner Menu View PDF Here Saturday & Sunday Brunch 11:00am-2:45pm We offer an interim menu between 3:00pm and 5:00pm Saturday through Sunday. We accept reservations and walk-ins alike. Hope to see you soon! Saturday",
+      "y: We charge $45 per bottle, for up to 3 standard size (750ml) bottles. We do not open any outside spirits. Join us for Happy Hour every day of the week! Monday through Friday 5:00pm - 6:00pm Saturday and Sunday 3:00 pm - 5:00pm Weekday Happy Hour Menu Weekend Happy Hour Menu Gage & Tollner Celebration Cakes Specialty cakes are available for your next celebratory evening with at least 72 hours notice . Cakes must be enjoyed onsite. All cakes are three layers, with no sprinkles or food coloring. Special requests and complex customizations for celebration cakes may incur an additional fee and require more notice for Chef. 6” (serves up to 8) - $95 8” (serves 12-16) - $145 10” (serves up to 20) - $190 Place Cake Or"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ9dhbu01awokRdKfkixsK10w",
+   "name": "Bijan's",
+   "address": "81 Hoyt St, Brooklyn, NY 11201, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "DUMBO-Vinegar Hill-Downtown Brklyn-Boerum Hill",
+   "website": "https://www.bijansbrooklyn.com/",
+   "near": "Hoyt St (2 3), 318 m",
+   "pages": [
+    {
+     "url": "https://bijansbrooklyn.com/food-menu",
+     "pdf": false,
+     "snippets": [
+      "ation Menu Drinks Specials Events Reserve Parties Catering Jobs About Press Our Menu Brunch Menu Lunch Menu Dinner Menu Happy Hour V - Vegetarian | VG - Vegan Appetizers Yogurt and Cucumber (VG) $10.00 With time rest, served with pita. Olive Mix (V) $10.00 With rosemary, thyme, garlic, and lime zest, with pita. Kashkhobadenjan (VG) $17.00 Eggplant with sauteed veg, mim, yogurt, and walnuts. Calamari $17.00 Fried in semolina flour with tomato coriander sauce. Persian Spiced Chicken Wings $17.00 Fried wings with a sweet chili sauce. Salads Grilled Salmon Salad $26.00 Baby gre",
+      "ecials! $27.00 Sides Herb Fries $10.00 Truffle Fries $10.00 Sweet Potato Fries $10.00 Monday - Friday 4:00 pm - 7:00 pm Happy Hour Select House Cocktails $3 OFF All Draft & Bottled Beer $7.00 House Wine $11.00 Bijan Rum Punch Classic Margarita Lolita Frisky Whiskey Persian Kiss Book a Party , opens in a new tab"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ8cB2yp1bwokRnE_9H_lE4CI",
+   "name": "Margot",
+   "address": "69 Lafayette Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Fort Greene",
+   "website": "https://margotbrooklyn.com/",
+   "near": "Atlantic Av-Barclays Ctr (2 3 4 5), 367 m",
+   "pages": [
+    {
+     "url": "https://www.margotbrooklyn.com/",
+     "pdf": false,
+     "snippets": [
+      "VENTS GIFT CARD Folder: ABOUT Back MERCH OUR STORY CONTACT MARGOT, 69 LAFAYETTE AVE. BROOKLYN, NEW YORK, 11217 DINNER & APERO HOURS DINNER MONDAY - SATURDAY 5 - 10PM SUNDAY 5 - 9 PM APERO HOUR MONDAY - FRIDAY 5 - 7 PM 69 LAFAYETTE AVE, BROOKLYN, NEW YORK, 11217"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJxQU7m3ZbwokR6u3qlHaH9kM",
+   "name": "Patrick Steakhouse",
+   "address": "227 Rogers Ave, Brooklyn, NY 11225, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Crown Heights South",
+   "website": "https://patricksteakhouse.com/",
+   "near": "President St-Medgar Evers College (2 5), 235 m",
+   "pages": [
+    {
+     "url": "https://patricksteakhouse.com/food-menu",
+     "pdf": false,
+     "snippets": [
+      "e navigation Menu Drinks Events Parties Catering Jobs Our Menu Brunch Menu Main Menu Dinner Menu Kids Menu Dessert Menu Happy Hour Vegetarian Menu Prix - Fixe Menu Brunch Prix Fixe Menu Catering Menu • Friday 2:00 PM - 5:00 PM • Saturday 12:00 PM - 4:00 PM • Sunday 12:00 PM - 10:00 PM Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness Appetizers Chicken Wings $16.00 BBQ pineapple glazed Coconut Shrimp $18.00/6 Pieces Crispy Calamari $16.00 Jumbo Lump Crab Cakes $20.00 Chicken & Waffles Bites $12.00 Deviled Eg"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJrXXjo7FbwokRxf1xzQxvH-Q",
+   "name": "baba cool",
+   "address": "33 Lafayette Ave, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Fort Greene",
+   "website": "https://www.babacoolbk.com/",
+   "near": "Nevins St (2 3 4 5), 270 m",
+   "pages": [
+    {
+     "url": "https://www.babacoolbk.com/",
+     "pdf": false,
+     "snippets": [
+      "ayette Avenue, Brooklyn, NY 11217 Opening Hours Sunday - Thursday : 8a - 10p Friday - Saturday : 8a - 11p Opening Hours Happy Hour Sunday-Thursday: 4:30pm - 6:30pm Opening Hours © 2025 by Le Baba Cool, Inc. Day Dinner Drinks More Private Events Locations Order Now Gift Cards Fort Greene, Brooklyn bottom of page"
+     ]
+    },
+    {
+     "url": "https://www.babacoolbk.com/fort-greene-restaurant-brunch-menu",
+     "pdf": false,
+     "snippets": [
+      "ayette Avenue, Brooklyn, NY 11217 Opening Hours Sunday - Thursday : 8a - 10p Friday - Saturday : 8a - 11p Opening Hours Happy Hour Sunday-Thursday: 4:30pm - 6:30pm Opening Hours © 2025 by Le Baba Cool, Inc. Day Dinner Drinks More Private Events Locations Order Now Gift Cards Fort Greene, Brooklyn bottom of page"
+     ]
+    },
+    {
+     "url": "https://www.babacoolbk.com/fort-greene-restaurant-cocktail-bar-menu",
+     "pdf": false,
+     "snippets": [
+      "ts Locations Order Now Gift Cards Private Events Locations Order Now Gift Cards Reserve Drink Menu all day, everyday ;) HAPPY HOUR 4:30P-6:30P Glasses $10 Carafes (50 cl) $30 Whipped Ricotta $11 Brussels Sprouts $11 COCKTAILS baba martini olive oil fat washed gin, basil infusion, atxa dry vermouth $17 foggy night vodka, earl grey, espresso, lavendar, italicus liqueur $17 daylight savings gin, chai, grapefruit, lime, demerarra, angostura $17 what's beef tallow washed bourbon, maple, angostura & orange bitters $18 big yellow taxi tequila, alma tepec chile liqeur, pineapple, g",
+      "ayette Avenue, Brooklyn, NY 11217 Opening Hours Sunday - Thursday : 8a - 10p Friday - Saturday : 8a - 11p Opening Hours Happy Hour Sunday-Thursday: 4:30pm - 6:30pm Opening Hours © 2025 by Le Baba Cool, Inc. Day Dinner Drinks More Private Events Locations Order Now Gift Cards Fort Greene, Brooklyn bottom of page"
+     ]
+    },
+    {
+     "url": "https://www.babacoolbk.com/fort-greene-restaurant-dinner-menu",
+     "pdf": false,
+     "snippets": [
+      "ayette Avenue, Brooklyn, NY 11217 Opening Hours Sunday - Thursday : 8a - 10p Friday - Saturday : 8a - 11p Opening Hours Happy Hour Sunday-Thursday: 4:30pm - 6:30pm Opening Hours © 2025 by Le Baba Cool, Inc. Day Dinner Drinks More Private Events Locations Order Now Gift Cards Fort Greene, Brooklyn bottom of page"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ8WoPpbFbwokRIzqmB9MYQm4",
+   "name": "Black Forest Brooklyn",
+   "address": "733 Fulton St, Brooklyn, NY 11217, USA",
+   "borough": "Brooklyn",
+   "neighborhood": "Fort Greene",
+   "website": "https://www.blackforestbrooklyn.com/",
+   "near": "Atlantic Av-Barclays Ctr (2 3 4 5), 343 m",
+   "pages": [
+    {
+     "url": "https://www.blackforestbrooklyn.com/",
+     "pdf": false,
+     "snippets": [
+      "r IPA $ 9 Non-Alcoholic German IPA $ 63 BFB Bierkranz $ 63 Beer flight with 13 different 0.2L servings $ 6 Black Forest Happy Hour $ 6 Half liter of HB Original or HB Dunkel, weekdays until 6pm, except holidays Wine Down Wednesday. Half off all wine bottles! Wine $ 15 / $ 77 Grüner Veltliner $ 15 / $ 77 Weinviertel, Austria, organic, 1L bottle $ 16 / $ 64 Riesling $ 16 / $ 64 Rheingau, Germany $ 14 / $ 56 Rosé $ 14 / $ 56 Kamptal, Austria $ 16 / $ 64 Pinot Noir $ 16 / $ 64 Baden, Germany $ 18 / $ 72 Blaufränkisch $ 18 / $ 72 Burgenland, Austria $ 18 / $ 72 Côtes du Rhône $"
+     ]
+    }
+   ],
+   "error": null
+  }
+ ]
+}

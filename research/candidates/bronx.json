@@ -1,0 +1,1020 @@
+{
+ "_doc": "Happy hour CANDIDATES from scripts/find_happy_hours.py: text from each restaurant's own pages. Not rows; read each before adding it to data/happy_hours.json.",
+ "made": "2026-12-07",
+ "borough": "Bronx",
+ "near_lines": "",
+ "read": 583,
+ "errors": 244,
+ "candidates": [
+  {
+   "place_id": "ChIJW7aDKX2MwokR12TIBtjJsos",
+   "name": "Vistamar Restaurant & Lounge",
+   "address": "565 City Island Ave, Bronx, NY 10464, USA",
+   "borough": "Bronx",
+   "neighborhood": "Pelham Bay-Country Club-City Island",
+   "website": "https://www.vistamarcityisland.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://vistamarcityisland.com/",
+     "pdf": false,
+     "snippets": [
+      "Waterfront Dining Saltar al contenido Toggle Navigation Reservations Home About US Menu Dinner Menu Drinks Menu Prefix HAPPY HOUR Brunch Lunch Dinner Menu Drinks Menu Prefix Happy Hour Brunch Easter Day Menu Private Event Upcoming Events Restaurant Home Javier 2026-11-13T16:05:47+01:00 Toggle Navigation Reservations Home About US Menu Dinner Menu Drinks Menu Prefix HAPPY HOUR Brunch Lunch Dinner Menu Drinks Menu Prefix Happy Hour Brunch Easter Day Menu Private Event Upcoming Events Toggle Navigation Reservations Home About US Menu Dinner Menu Drinks Menu Prefix HAPPY HOUR Brunch Lunch Dinner Menu Drinks Menu Prefix Happy Hour Brunch Easter Day Menu Private Event Upcoming Events WELCOME TO VISTAMAR EXPERIENCE Make a Reservation Make a Reservation WELCOME TO VISTAMAR EXPERIENCE Make a Reservation Make a Reservation THE BEST VENUE IN CITY ISLAND Dive into an unparalleled gastronomic experience at VISTAMAR. We are proud to present to you a unique fusion of flavors, where the freshness of the sea meets Latin American culinary passion. About US . . The best venue in city I",
+      "s reserved. Powered by BlackMediaMarkting Page load link Reservations Home About Us Menu Dinner Menu Drinks Menu Prefix Happy Hour Brunch Lunch Private Event Upcoming Events Ir a Arriba"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ5znu7hSLwokRLpLh1Z8dXa0",
+   "name": "Fiorentina Steakhouse",
+   "address": "3617 E Tremont Ave, Bronx, NY 10465, USA",
+   "borough": "Bronx",
+   "neighborhood": "Schuylerville-Throgs Neck-Edgewater Park",
+   "website": "https://www.fiorentina-steakhouse.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.fiorentina-steakhouse.com/assets/dinner.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://www.fiorentina-steakhouse.com/assets/prix-fixe-lunch-menu.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://www.fiorentina-steakhouse.com/",
+     "pdf": false,
+     "snippets": [
+      ". LUNCH Monday - Sunday 12pm - 3:30pm DINNER Mon - Thu 4pm - 9:30pm Fri & Sat 4pm - 10pm; Sun 4pm - 9pm LIQUOR Full Bar HAPPY HOUR Every Day 12 PM - 3:30 PM | MENU PRIVATE PARTY ROOM Available 20-30 Guests SEATING CAPACITY 90 Guests MENUS PRIX FIXE LUNCH DINNER DRINKS DESSERTS HAPPY HOUR EVERY DAY 12PM - 3:30PM WINE LIST CHRISTMAS PRIX FIXE MENU 2026 RESERVATIONS To book your table online at Fiorentina Steakhouse in the Bronx, please fill out all text fields. We have a 10 minute grace period. For more than 7 Guests please use party inquiry form . Sign up for our Rewards Program Sign up for Email Updates from Us! Check your Rewards Balance PRIVATE DINING The private event rooms at Fiorentina Steakhouses Bronx the perfect Italian",
+      "UNCH HAND-CRAFTED COCKTAILS $24.95 pp | Daily 12pm - 3:30pm | MENU Full Bar Available | DRINK MENU U.S.D.A PRIME STEAKS HAPPY HOUR Dry Aged Steaks 28 Days | MENU Every Day from 12 PM to 3:30 PM - MENU Fiorentina Best Steakhouses in the Bronx e-Gift Card is the perfect gift for family members, friends, or important clients on your list. GIFT CARDS CHOOSE AMOUNT PURCHASE GIFT CARD CHECK BALANCE GIFT CARD If you do not receive an e-Gift Certificate from the best Steakhouses in the Bronx Fiorentina Steakhouse within 24 hours, please check your spam folder or email us at giftcar"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJXZTlKgCLwokRBdRdeKb1dSw",
+   "name": "Ilios Taverna",
+   "address": "3005 Middletown Rd, Bronx, NY 10461, USA",
+   "borough": "Bronx",
+   "neighborhood": "Pelham Bay-Country Club-City Island",
+   "website": "https://www.iliostaverna.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://iliostaverna.com/",
+     "pdf": false,
+     "snippets": [
+      "Greek Restaurant in the Bronx, NY | Ilios Taverna Skip to content Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Visit Hours & location Reservations FAQ Contact (347) 621-0171 Reserve Instagram Facebook-f Tiktok Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Gift cards Greek & Mediterranean · The Bronx Greek & Mediterranean restaurant in the Bronx Grilled whole fish, Greek classics and cocktails, served in a warm, romantic room made for long meals together. Reserve a table View menus 3005 Middletown Rd, Bronx · (347) 621-0171 Open daily 12–10 PM ▶ ❚❚ Greek & Mediterranean · The Br",
+      "gyro wraps, mains and desserts. $40 · three courses Prix fixe lunch A starter, a main and a dessert. Mon–Fri · 12–6 PM Happy hour Signature cocktails $10, beer $5, wine $8. Cocktails & mocktails Drinks Mastiha, Aegean Breeze, Love Potion and more. 03 Lunch, every day The prix fixe lunch $ 40 Three courses Choose a starter, a main and a dessert from our prix fixe lunch menu, served daily from 12 to 4 PM. See the prix fixe menu Happy hour · Monday to Friday, 12–6 PM Signature cocktails $10 · Beer $5 · Wine $8 04 From the kitchen Authentic Greek favorites, whole fish and seafood From the sea Branzino, whole or filet Grilled, with sautéed spinach. Plus dorado, red snapper and wild-caught salmon. Pair it with a signature cocktail like the Aegean Breeze or Love Potion. Explore our seafood → Home-cooked Moussaka, pastichio and roasted lamb Baked layers, slow roasts and comfort. Start",
+      "0461 (347) 621-0171 info@iliostaverna.com Open daily 12–10 PM · last seating 9 PM Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private events Guests Reservations Gift cards FAQ Contact Careers Follow Instagram Facebook-f Tiktok © 2026 Ilios Taverna Privacy Terms Accessibility Powered by Golden Web Media Reserve Menu Call"
+     ]
+    },
+    {
+     "url": "https://iliostaverna.com/happy-hour-menu/",
+     "pdf": false,
+     "snippets": [
+      "Happy Hour in the Bronx | Cocktails at Ilios Taverna Skip to content Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Visit Hours & location Reservations FAQ Contact (347) 621-0171 Reserve Instagram Facebook-f Tiktok Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Gift cards Menus Happy hour at Ilios Taverna in the Bronx Monday to Friday from 12 to 6 PM: signature cocktails $10, beers $5 and wines $8. Reserve a table Call (347) 621-0171 Main menu Lunch Prix fixe lunch Happy hour Drinks A little Mediterranean escape Take a break from the day with happy hour at Ilios Taverna. Whether you're meeting friends, easing into the evening or pairing a drink with Greek-inspired bites, our bar is a relaxed place for conversation. Signature Cocktails Beer & Wine Signature Cocktails Every signature cocktail is $10 during happy hour. Third One's a Charm $10 Woodford Reserve, fig syrup, angostura bitters, maraschino Mykonos Mule $10 Tito's vodka, brandy, lime juice, ginger beer Aegean Breeze $10 Bombay Sapphire, apple liqueur, lime juice, crushed cucumber, ginger beer The Mastiha $10 Mastiha Chiou, triple sec, mango, passionfruit, lime juice Love Potion $10 Tito's vodka, strawberry rose-infused syrup, lychee, lime juice Smoke & Fire $10 MMMM mezcal, jalapeños, crushed cucumb",
+      "uches. Guest favorites include Third One's a Charm, the Aegean Breeze and Love Potion, alongside beer and wine. Weekday happy hour specials Happy hour runs Monday to Friday from 12 to 6 PM, with $10 signature cocktails, $5 beer and $8 wine. See our drinks menu for more cocktails and mocktails. Good to know. Happy hour runs Monday to Friday from 12 to 6 PM. Please drink responsibly. Prices are subject to change without notice. Join us Your table is waiting Book on Resy, or call us for larger parties. Reserve a table Plan an event 3005 Middletown Rd, Bronx, NY 10461 (347) 621-0171 info@iliostaverna.com Open daily 12–10 PM · last seating 9 PM Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private events Guests Reservations Gift cards FAQ Contact Careers Follow Instagram Facebook-f Tiktok © 2026 Ilios Taverna Privacy Terms Accessibility Powered by Golden Web Media Reserve Menu Call"
+     ]
+    },
+    {
+     "url": "https://iliostaverna.com/drink-menu/",
+     "pdf": false,
+     "snippets": [
+      "Cocktail & Drink Menu in the Bronx | Ilios Taverna Skip to content Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Visit Hours & location Reservations FAQ Contact (347) 621-0171 Reserve Instagram Facebook-f Tiktok Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Gift cards Menus Signature cocktails & drinks in the Bronx Handcrafted cocktails with a Greek touch, and mocktails made with the same care. Reserve a table Call (347) 621-0171 Main menu Lunch Prix fixe lunch Happy hour Drinks A Mediterranean-inspired cocktail experience Our bar brings personality and creativity to every pour. From light, citrus-forward refreshers to rich, spirit-led cocktails, the drinks menu at Ilios Taverna is made to go with lunch, dinner and evenings with friends. Cocktails Mocktails Cocktails Signature cocktails from the Ilios bar. Third One's a Charm $18 Woodford Reserve, fig-infused syrup, angostura bitters, maraschino cherry Aegean Bre",
+      "edients and prices, and ask our team about any ingredients of concern. Good to know. Signature cocktails are $10 during happy hour, Monday to Friday from 12 to 6 PM. Please drink responsibly. Prices are subject to change without notice. Join us Your table is waiting Book on Resy, or call us for larger parties. Reserve a table Plan an event 3005 Middletown Rd, Bronx, NY 10461 (347) 621-0171 info@iliostaverna.com Open daily 12–10 PM · last seating 9 PM Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private events Guests Reservations Gift cards FAQ Contact Careers Follow Instagram Facebook-f Tiktok © 2026 Ilios Taverna Privacy Terms Accessibility Powered by Golden Web Media Reserve Menu Call"
+     ]
+    },
+    {
+     "url": "https://iliostaverna.com/greek-specialties/",
+     "pdf": false,
+     "snippets": [
+      "Traditional Greek Food in the Bronx | Ilios Taverna Skip to content Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Visit Hours & location Reservations FAQ Contact (347) 621-0171 Reserve Instagram Facebook-f Tiktok Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Gift cards Greek specialties Traditional Greek specialties in the Bronx Discover the flavors that make Greek cooking so memorable: rich traditions, familiar ingredients and dishes made for gathering around the table with family and friends. View the menu Reserve a table 01 Mezze to share Start with mezze Begin with spanakopita",
+      "0461 (347) 621-0171 info@iliostaverna.com Open daily 12–10 PM · last seating 9 PM Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private events Guests Reservations Gift cards FAQ Contact Careers Follow Instagram Facebook-f Tiktok © 2026 Ilios Taverna Privacy Terms Accessibility Powered by Golden Web Media Reserve Menu Call"
+     ]
+    },
+    {
+     "url": "https://iliostaverna.com/hours-location/",
+     "pdf": false,
+     "snippets": [
+      "Ilios Taverna Hours & Location | Bronx, NY Skip to content Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Visit Hours & location Reservations FAQ Contact (347) 621-0171 Reserve Instagram Facebook-f Tiktok Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private Events Visit Hours & location Reservations FAQ Contact Gift cards Visit Visit Ilios Taverna in the Bronx Find us at 3005 Middletown Road, Bronx, NY 10461, for Greek and Mediterranean cuisine, grilled seafood, lunch and cocktails. Open daily from 12 to 10 PM. Reserve a table Get directions 01 Visit Restaurant hours and contact Hours Daily 12:00–10:00 PM Last seating 9:00 PM Kitchen",
+      "e call the restaurant. Menus Mezze, grilled meats, whole fish and Greek classics, plus lunch, a $40 prix fixe lunch and happy hour. See the menus → Reservations Book on Resy in a few taps, or call us with any questions before your visit. Reserve a table → Private events Birthday dinners, anniversaries, family celebrations and business meals. Plan an event → Questions? Get in touch (347) 621-0171 → Info@iliostaverna.com → Send us a message → Join us Your table is waiting Book on Resy, or call us for larger parties. Reserve a table Plan an event 3005 Middletown Rd, Bronx, NY",
+      "0461 (347) 621-0171 info@iliostaverna.com Open daily 12–10 PM · last seating 9 PM Menus Main menu Lunch Prix fixe lunch Happy hour Drinks Experience About Greek specialties Seafood Gallery Private events Guests Reservations Gift cards FAQ Contact Careers Follow Instagram Facebook-f Tiktok © 2026 Ilios Taverna Privacy Terms Accessibility Powered by Golden Web Media Reserve Menu Call"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJL0e13bzzwokRulAKSvMY5rw",
+   "name": "Kingsbridge Social Club",
+   "address": "3625 Kingsbridge Ave, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Spuyten Duyvil-Kingsbridge",
+   "website": "https://www.kingsbridgesocialclub.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.kingsbridgesocialclub.com/",
+     "pdf": false,
+     "snippets": [
+      "Kingsbridge Social Club 0 Skip to Content Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Folder: Menus Back Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Folder: Let Us Host Your Party Back Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online View Menu Order Online No Membership Required Located steps from NYC’s 238th Street subway station, on the 1 line, Kingsbridge Social Club is becoming a coveted neighborhood restaurant hideaway - no membership required. Sit back and enjoy our home grown, old school Bronx in"
+     ]
+    },
+    {
+     "url": "https://www.kingsbridgesocialclub.com/happy-hour",
+     "pdf": false,
+     "snippets": [
+      "Happy Hour — Kingsbridge Social Club 0 Skip to Content Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Folder: Menus Back Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Folder: Let Us Host Your Party Back Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Happy hour Monday Through Friday 3 PM - 7 PM | $2 Off All Draft Beer, Wine & Sangria! 3 Meatballs $7 with sauce and garlic bread 3 calabrian honey wings $7 served with italian style ranch Fried Eggplant Roll Up $6 with ricotta, mozzarella, sauce, and basil pizza fritte $7 stuffed with ricotta and mozzarella, served with sauce (add pepperoni, sausage or mushroom +$2) 3625 Kingsbridge Ave, Bronx, NY 10463 | (347) 346-5180 Privacy Policy | Accessibility State"
+     ]
+    },
+    {
+     "url": "https://www.kingsbridgesocialclub.com/main-menu",
+     "pdf": false,
+     "snippets": [
+      "Main Menu — Kingsbridge Social Club 0 Skip to Content Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Folder: Menus Back Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Folder: Let Us Host Your Party Back Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Main Menu Appetizers Brussels Sprouts $14 fried brussels sprouts, garlic aioli, paprika eggplant Stack $14 fried eggplant, ricotta, mozzarella, sauce, fresh basil served with house marinara Mozzarella Sticks $13 Meatballs $14 beef & pork meatballs, parmesan, sauce, bread CA"
+     ]
+    },
+    {
+     "url": "https://www.kingsbridgesocialclub.com/main-menu",
+     "pdf": false,
+     "snippets": [
+      "Main Menu — Kingsbridge Social Club 0 Skip to Content Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Folder: Menus Back Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Folder: Let Us Host Your Party Back Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Main Menu Appetizers Brussels Sprouts $14 fried brussels sprouts, garlic aioli, paprika eggplant Stack $14 fried eggplant, ricotta, mozzarella, sauce, fresh basil served with house marinara Mozzarella Sticks $13 Meatballs $14 beef & pork meatballs, parmesan, sauce, bread CA"
+     ]
+    },
+    {
+     "url": "https://www.kingsbridgesocialclub.com/wine-cocktails",
+     "pdf": false,
+     "snippets": [
+      "Wine & Cocktails — Kingsbridge Social Club 0 Skip to Content Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Menus Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Let Us Host Your Party Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Open Menu Close Menu Home About Folder: Menus Back Main Menu Beverages Happy Hour Wine & Cocktails Draft & Canned Beer Brunch Folder: Let Us Host Your Party Back Catering KSC Pizza On Wheels Reservations Gift Cards Gallery Contact Press Events Order Online Wine & Cocktails White wines spasso, Pinot Grigio $9 gl | $32 btl Abruzzo, Italy, 2024 J. Hofstatter, Pinot Bianco $10 gl | $38 btl Alto Aldige, Italy, 2023 red wines ILAURI, montepulciano $9 gl | $35 btl Abruzzo, Italy, 2022 LAVIS, PINOT NERO $11 gl | $42 btl Trentino, Ita"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJI8z61xb1wokRdCyYtXD1Ghk",
+   "name": "Hacienda Agave",
+   "address": "496 E 138th St, Bronx, NY 10454, USA",
+   "borough": "Bronx",
+   "neighborhood": "Mott Haven-Port Morris",
+   "website": "https://haciendaagaverestaurant.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.haciendaagaverestaurant.com/menu-1",
+     "pdf": false,
+     "snippets": [
+      "MENU | Hacienda Agave top of page RESERVATIONS ABOUT CONTACT MENU Menu Close Hacienda Agave DRINKS MENU DINNER HAPPY HOUR BRUNCH RESERVATIONS ABOUT CONTACT MENU Menu Close OPENING HOURS Sunday - Thursday 1pm - 11pm Friday & Saturday 1pm - 1am WHERE WE ARE 496 E 138th Street Bronx, NY 10454 347-270-2144 Terms & Conditions Refund Policy Privacy Policy Accessibility Statement © 2025 by Hacienda Agave. Made with Wix Studio ™ RESERVATIONS ABOUT CONTACT MENU Log In bottom of page"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo",
+   "name": "Drips Restaurant and Lounge",
+   "address": "684 E 241st St, Bronx, NY 10470, USA",
+   "borough": "Bronx",
+   "neighborhood": "Woodlawn-Wakefield",
+   "website": "https://www.dripsnyc.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.dripsnyc.com/",
+     "pdf": false,
+     "snippets": [
+      "estaurant & Lounge Search this site Embedded Files Skip to main content Skip to navigation TAG US ON IG FOR A FREE SHOT HAPPY HOUR Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact More Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Caribbean Restaurant & Cocktail Lounge in the Bronx Drips Restaurant & Lounge — Uptown Bronx Welcome to Drips Restaurant & Lounge, a Caribbean restaurant and cocktail lounge in the Bronx, serving bold islan"
+     ]
+    },
+    {
+     "url": "https://www.dripsnyc.com/menus/happy-hour",
+     "pdf": false,
+     "snippets": [
+      "Drips NYC | Caribbean Restaurant & Lounge - Happy Hour Search this site Embedded Files Skip to main content Skip to navigation TAG US ON IG FOR A FREE SHOT HAPPY HOUR Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact More Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Happy Hour WED - Thu| 4 PM - 7 PM FRI| 4 PM - 6 PM Happy Hour Drinks All Day WED - Thu Sip & Munch specialS (Bar & Lounge Area Only) Until 7PM Wed-Thu #TGIF Free Shot Friday 4PM - 7pm ** 90 min seating at the time your order is placed** FOOD Drips Taco Trio 8 Jerk Chicken | Shrimp Drippy Wings 8 Regular | Chili Quesadilla 8 Jerk Chicken | Shrimp | Cheese Fries 5 Regular | Ca jun DRINKS Island R um P unch 8 Margarita 8 Mango | Pineapple | Coconut | Strawberry Lemon \"Drip\" 8 Tequila Sunrise 8 Sex on the Beac",
+      "ango | Pineapple | Strawberry Mojito Pitcher 48 Mango | Pineapple | Strawberry Heineken 5 C orona B eer 5 House Shots 5 Happy Hour S peci al (Bar & Lounge Area Only) Sip and bite Margarita OR Lemon Drop with Wings + Taco $ 9. 99 Sip and munch Margarita OR Lemon Drop with Quesadilla OR Fries+Wings $13.99 ** PLEASE INFORM YOUR SERVER OF ANY ALLERGIES. Our menu may contain allergens, and while we take precautions to prevent it, we cannot guarantee complete absence of cross-contamination. ** A 18% service charge is added to all checks. This charge is not a gratuity. Additional"
+     ]
+    },
+    {
+     "url": "https://www.dripsnyc.com/menus/happy-hour/taste-of-drips",
+     "pdf": false,
+     "snippets": [
+      "e - Taste of Drips Search this site Embedded Files Skip to main content Skip to navigation TAG US ON IG FOR A FREE SHOT HAPPY HOUR Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact More Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact \"Taste Of drips\" $45 Wednesday & Thursday Valid for up to 2 guests cant combine with Happy Hour Three-Course Prix Fixe ** 90 min seating at the time your order is placed** An 18% gratuity and service fee is automatically charged on all bills. Course 1 STARTERS Drips Taco Fried Shrimp | Jerk Chicken Stuffed Plantain Bites Ackee and Codfish | Veggies Drippy Wings Sweet Chili Course 2 ENTREES Jerk Chicken Rice & Peas Shrimp Fried Rice Rasta Pasta Jerk Chicken Course 3 dessert Red Velvet Cake Carrot Cake Lemon Cake ** PLEASE INFORM YOUR SERVER"
+     ]
+    },
+    {
+     "url": "https://www.dripsnyc.com/menus/bottle-service",
+     "pdf": false,
+     "snippets": [
+      "e - Bottle Service Search this site Embedded Files Skip to main content Skip to navigation TAG US ON IG FOR A FREE SHOT HAPPY HOUR Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact More Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Bottle Service Champagne MOËT 165 T E Q U I L A CLASE AZUL 350 Patron anejo 200 DON JULIO AÑEJO 200 Casamigos Reposado 18 5 DON JULIO Reposado 185 Casamigos Blanco 16 5 Patron Silver 155 cognac Hennessy vso"
+     ]
+    },
+    {
+     "url": "https://www.dripsnyc.com/menus/brunch",
+     "pdf": false,
+     "snippets": [
+      "& Lounge - Brunch Search this site Embedded Files Skip to main content Skip to navigation TAG US ON IG FOR A FREE SHOT HAPPY HOUR Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Drips NYC | Caribbean Restaurant & Lounge Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact More Home Menus Main Drinks Brunch Happy Hour Taste of Drips Bottle Service Dinner Large Group Menu (10+) Brunch Large Group Menu (10+) Online Order Takeout Delivery DoorDash Grubhub UberEats Reservations Catering Private Event Weekly Feature About Press FAQs & Policies Join Team Contact Saturday Sip & Brunch Sunday Brunch & bubbly SAT - SUN | 1 PM - 5 PM B r unch special $ 39.99 per person Includes complimentary Drips porridge Choose One STARTERS Choose One ENTREE Add $ 24 90min Bottomless"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJZ6FjbQjzwokRdXebzRrAPbc",
+   "name": "Baby Crab",
+   "address": "5740 Broadway Unit C, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Spuyten Duyvil-Kingsbridge",
+   "website": "https://thebabycrab.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://static1.squarespace.com/static/607e4ef40063860bf97cdb26/t/6a8eea47320cb8750c6b989f/1787750983108/new+baby+crab+menu+8+26+26.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJYUaChLT1wokR-6m3lUCh8-c",
+   "name": "A1 Wings & Seafood",
+   "address": "3240 3rd Ave, Bronx, NY 10451, USA",
+   "borough": "Bronx",
+   "neighborhood": "Morrisania-Melrose",
+   "website": "https://wingsseafoodbronx.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://wingsseafoodbronx.com/images/menu26.5.17.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJi-ZBoIX1wokR2mKvU0H0PYU",
+   "name": "El Buen Sazon Restaurant & Deli",
+   "address": "1130 Zerega Ave, Bronx, NY 10462, USA",
+   "borough": "Bronx",
+   "neighborhood": "Westchester-Unionport",
+   "website": "https://www.elbuensazonnyc.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.elbuensazonnyc.com/assets/img/menu.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s",
+   "name": "Tin Marín Tapas",
+   "address": "3708 Riverdale Ave, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Spuyten Duyvil-Kingsbridge",
+   "website": "https://tinmarintapas.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.tinmarintapas.com/menu",
+     "pdf": false,
+     "snippets": [
+      "s Info 3708 Riverdale Avenue Bronx NY, 10463 (718)884-4800 info@tinmarintapas.com DINNER COCKTAILS CERVEZA WINE DESSERT HAPPY HOUR SOPAS $ 18 SOPA DE MARISCOS & VEGETALES Carrots, Potatoes, White Onions, Celery, Clams, Mussels, Shrimp $ 18 $ 14 CALDO GALLEGO White Beans, Russet Potatoes, Chorizo, Cabbage $ 14 ENSALADAS $ 14 ESTHER Romaine Tomatoes, Blue Cheese, Extra Virgin Olive Oil Fig Balsamic Glaze $ 14 $ 15 ARUGULA Baby Arugula, Beets, Citrus Vinaigrette, Goat Cheese, Fig Balsamic Glaze $ 15 $ 15 CAPRESE Baby Arugula, Cherry Tomatoes, Chickpeas, Basil, Fresh Mozzarella",
+      "CHOCOLATE LAVA CAKE Hot Chocolate Cake, Vanilla Ice Cream $ 12 $ 12 CONCON DE LECHE Sweet Milk Curd with Ice Cream $ 12 HAPPY HOUR MONDAY - THURSDAY 3PM-7PM, FRIDAY 2PM - 6PM MONDAY - THURSDAY 3PM-7PM, FRIDAY 2PM - 6PM $8 Sangria (Flavor add $1) $8 Margaritas (Flavor add $1) $8 House Wines $5 All beers"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ55NROaPzwokRN3XI3TLJty4",
+   "name": "Bronx Alehouse",
+   "address": "216 W 238th St, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Spuyten Duyvil-Kingsbridge",
+   "website": "https://www.bronxalehouse.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.bronxalehouse.com/",
+     "pdf": false,
+     "snippets": [
+      "Bronx Alehouse Skip to Content Open Menu Close Menu HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY Open Menu Close Menu HOME Folder: MENUS Back BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT ORDER ONLINE TODAY craft beer, pub fare. Bronx Alehouse, located in the heart of the Bronx, is your go-to neighborhood spot for a great time. With a diverse selection of craft beers and a menu filled with mouthwatering delights, it's the perfect place to kick back and enjoy the good company. Whether you're looking for a relaxed evening with friends or some comfort food and brews, t"
+     ]
+    },
+    {
+     "url": "https://www.bronxalehouse.com/happy-hour-menu",
+     "pdf": false,
+     "snippets": [
+      "HAPPY HOUR MENU — Bronx Alehouse Skip to Content Open Menu Close Menu HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY Open Menu Close Menu HOME Folder: MENUS Back BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT ORDER ONLINE TODAY HAPPY HOUR menu HAPPY HOUR Monday - Friday $2 Off 11AM-7PM All Well Drinks, Draft Beer & Wine $10 BITES 11AM-7PM BX Quarter Pounder Burger with Fries Fish Strips N' Fries Wings N' Mac 20% Gratuity is added to all parties of 6 or more 216 WEST 238TH ST. BRONX, NY 10463 718-601-0204 Accessibility Statement Kitchen Hours Sunday - Thursday 11AM - 12AM Friday & Saturday 11AM - 2AM Bar Hours Sunday - Thursday 11AM - 2AM Friday & Saturday 11AM - 4AM Newsletter Block This newslet"
+     ]
+    },
+    {
+     "url": "https://www.bronxalehouse.com/beer-menu",
+     "pdf": false,
+     "snippets": [
+      "BEER MENU — Bronx Alehouse Skip to Content Open Menu Close Menu HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY Open Menu Close Menu HOME Folder: MENUS Back BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT ORDER ONLINE TODAY beer menu 216 WEST 238TH ST. BRONX, NY 10463 718-601-0204 Accessibility Statement Kitchen Hours Sunday - Thursday 11AM - 12AM Friday & Saturday 11AM - 2AM Bar Hours Sunday - Thursday 11AM - 2AM Friday & Saturday 11AM - 4AM Newsletter Block This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab. SIGN UP"
+     ]
+    },
+    {
+     "url": "https://www.bronxalehouse.com/brunch-menu",
+     "pdf": false,
+     "snippets": [
+      "BRUNCH MENU — Bronx Alehouse Skip to Content Open Menu Close Menu HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY Open Menu Close Menu HOME Folder: MENUS Back BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT ORDER ONLINE TODAY Brunch menu $ 19 Breakfast Burger 8oz angus beef patty topped with sharp cheddar, braised bacon, and an egg served with hashbrowns $ 19 $ 19 Chicken N' Waffles A maple bourbon waffle topped with fried chicken & served with spicy maple syrup. Add an egg.(+2) $ 19 $ 24 Big Bronx Breakfast 8oz certified angus beef sirloin steak with two eggs, toast and potato hash $"
+     ]
+    },
+    {
+     "url": "https://www.bronxalehouse.com/catering",
+     "pdf": false,
+     "snippets": [
+      "CATERING — Bronx Alehouse Skip to Content Open Menu Close Menu HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY HOME MENUS BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT 0 0 ORDER ONLINE TODAY Open Menu Close Menu HOME Folder: MENUS Back BRUNCH MENU PUB MENU BEER MENU DRINK MENU HAPPY HOUR MENU WEEKLY EVENTS CATERING PRIVATE EVENTS GALLERY PRESS CONTACT ORDER ONLINE TODAY Catering PLATTERS Each of our handmade party platters are made for 20-30 people. If you have any special requests, we would be happy to accommodate. Any special requests will be priced accordingly. Refills of any platter will be charged at the listed price. $ 75.00 Pulled Pork Platter Our house smoked pulled pork tossed in BBQ sauce with country slaw and mini bun"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJD98NnT2LwokRXYEbiYFFuY8",
+   "name": "Patricia's Pizza of Tremont",
+   "address": "3883 E Tremont Ave, Bronx, NY 10465, USA",
+   "borough": "Bronx",
+   "neighborhood": "Schuylerville-Throgs Neck-Edgewater Park",
+   "website": "https://www.patrizias.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.patrizias.com/fort-lauderdale-menus/",
+     "pdf": false,
+     "snippets": [
+      "Main content starts here, tab to start navigating Fort Lauderdale Menus Dinner Menu Desserts Wine List To Go & Catering Happy Hour Martini Mondays Every monday All special martinis $10 Wine Down Wednesdays 50% off all bottles Antipasti Nonna’s Meatballs Wagyu meatballs, San Marzano tomato, Parmigiano fonduta, toasted breadcrumbs $ 22 Fried Calamari Crispy calamari, marinara, lemon $ 26 Artichoke Oreganata Pan-seared artichokes, lemon-caper white wine sauce, citrus zest $ 21 Lamb Arrosticini Grilled lamb skewers, citrus salad, white balsamic $ 22 Tuna Tartare Ahi tuna, avoca",
+      "to D’Asti Sangria Red or White Red Wine Chanti Classico Cabernet Sauvignon Pinot Noir Merlot Rosé Whispering Angel $ 10 Happy Hour Cocktails Venetian Peach Old Fashioned Evan Williams bourbon, peach preserve, Angostura, orange bitters $ 10 Negroni Arancia Rossa New Amsterdam gin, Cinzano Vermouth, Campari, blood orange Pellegrino $ 10 Firestarter Sauza Tequila Galliano, Ancho Reyes, spicy bitters, mango, lime $ 10 Matcha Dream Sauza tequila, matcha, triple sec, agave, lime $ 10 Capri Sour New Amsterdam vodka, Aperol strawberry, lemon, agave, egg white $ 10 Espresso Martini",
+      "iolette, La Gioiosa Prosecco $ 10 Mezcal Milano Illegal mezcal, Campari, orgeat, lime, saline, orange blossom foam $ 10 Happy Hour Spritzes Aperol $ 10 Campari $ 10 Hugo Limoncello $ 10 Orangecello $ 10 Happy Hour Mocktails Capri Rosa Strawberry, Lyre's NA Italian Aperitif, lemon, agave $ 10 Matcha Fresca Matcha, lime, agave $ 10 Piña Rosa (NA) Coconut cream, pineapple, raspberries $ 10 Draft Beer Miller Lite $ 5 Stella Artois $ 5 Peroni $ 5 Seasonal $ 5 Before placing your order, please inform your server if a person in your party has a food allergy. *Consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodbo"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJiTcRSufzwokRPeIkGKyEyQM",
+   "name": "Aroma Restaurant Bar",
+   "address": "5523 Broadway, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Spuyten Duyvil-Kingsbridge",
+   "website": "https://aromarestaurantbarnyc.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://aromarestaurantbarnyc.com/",
+     "pdf": false,
+     "snippets": [
+      "d tell a story of where these flavors come from. GALLERY Plates & Cocktails THE BAR Cocktails Inspired by the Caribbean Happy Hour. Monday to Friday from 4 to 7 PM. AROMA WEEKEND Aroma Saturdays Live Dj, Dinning experience Sunday Brunch Every Sunday, 12 to 5 PM — Live Music Location 5523 Broadway Bronx, NY 10463 Hours Open Daily 12 PM – 12 AM Reservations (718) 601-0020 Reserve Your Table © 2026 Aroma Restaurant & Bar. All Rights Reserved."
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJf5gfuYD0wokRpIa9duwFG5k",
+   "name": "Ann & Tony’s Restaurant",
+   "address": "2407 Arthur Ave, Bronx, NY 10458, USA",
+   "borough": "Bronx",
+   "neighborhood": "Belmont",
+   "website": "https://www.annandtonysonline.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.annandtonysonline.com/wp-content/uploads/2023/06/Ann-Tonys-An-Original-Arthur-Avenue-Restaurant-Menu.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJwSbhU1j1wokR15Mc9bFPbuI",
+   "name": "iNine Bistro",
+   "address": "53 Bruckner Blvd, Bronx, NY 10454, USA",
+   "borough": "Bronx",
+   "neighborhood": "Mott Haven-Port Morris",
+   "website": "https://ininebistro.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://ininebistro.com/menu",
+     "pdf": false,
+     "snippets": [
+      "& FINCH THE PROFS PINOTAGE $0 South Africa eMenu photo AGUA DE PIEDRA SELECTION MALBEC $0 Mendoza, Argentina Specialty Happy hour, late-night food, events, bottle service, and house specials. 21 / 27 items with eMenu photography BOTTLE SERVICE 0 / 4 photo-backed Live menu item No eMenu photo found in the current asset library for this item. 4 BOTTLE+ 4CHASERS $1600 Choice: Casamigos Tequila, Belvedere Vodka, Black Label Whiskey, Jameson Whiskey. Patron Tequila, Titos Vodka, Makers Mark Whisky,Veuve Clicquot champane, Count for 2 bottles. -Clase azul, Moet count for 2 bottl"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJPXS0R73zwokRWl5P4-BsJ7w",
+   "name": "Flame Bronx",
+   "address": "5740 Broadway Unit 5, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Spuyten Duyvil-Kingsbridge",
+   "website": "https://www.flameriverdale.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.flameriverdale.com/",
+     "pdf": false,
+     "snippets": [
+      "NX 🔥 Reservations Menu Social Media Promotions Contact Back Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours 🔥 Reservations Menu Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours Social Media Promotions Contact Scroll WELCOME TO FLAME HIBACHI BRONX Immerse yourself in the art of Hibachi dining with our exquisite entrees, each a culinary journey crafted with precision. But that's not all – we've got tasty Asian fusion dishes and sushi, too! Come enjoy a mix of great flavors in a relaxed setting. <a href=https://www.yelp.com/reservations/flame-bronx-2>Reserve at Flame - Bronx on Yelp</a> For reservations please call 718-884-2828 HAPPY HOUR DRINKS! AT HIBACHI, REGULAR TABLES AND THE BAR! MONDAY - FRIDAY (4:30 PM - 7:30 PM) SIGNATURE COCKTAILS $10 except Rum-Bowl & Tokyo Mule BEER $4 WINES $8 LYCHEE MARTINI $8 WE ARE OPEN AT 12 PM DAILY, NOW SERVING SUSHI & HIBACHI! MONDAY - THURSDAY: 12 - 9 PM FRIDAY: 12 - 9:30 PM SATURDAY: 12 - 9:30 PM SUNDAY: 12 - 9 PM FOLLOW US ON INSTAGRAM! Reservations Social Media FUN, DELICIOUS, AND FRESH QUALITY! Flame is a restaurant in New York City servi"
+     ]
+    },
+    {
+     "url": "https://www.flameriverdale.com/happyhours",
+     "pdf": false,
+     "snippets": [
+      "Happy Hours — FLAME BRONX 🔥 Reservations Menu Social Media Promotions Contact Back Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours 🔥 Reservations Menu Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours Social Media Promotions Contact HAPPY HOUR SPECIALS! PLEASE DRINK RESPONSIBLY! Mondays - Fridays 4:30 PM - 7:30 PM $10 ALL FLAME SIGNATURE COCKTAILS Except Rum-Bowl & Tokyo Mule. $4 ALL BEERS $8 LYCHEE MARTINIS $8 RED WINE (CABERNET) $8 WHITE WINE (CHARDONNAY) ______________________________________________________________________________________________ BACK TO TOP ↑ LOCATIONS OUR HOURS Riverdale 5740 Broadway Unit 5 (718) 884-2828 Upper West Side 100 W 82nd (646) 870-0301 www.flamenyc.c"
+     ]
+    },
+    {
+     "url": "https://www.flameriverdale.com/flamedrinkmenu",
+     "pdf": false,
+     "snippets": [
+      "NX 🔥 Reservations Menu Social Media Promotions Contact Back Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours 🔥 Reservations Menu Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours Social Media Promotions Contact DRINK MENU FLAME SPECIALTY COCKTAILS $ 26 Rum-Bowl ( For 2 guests) light rum, dark rum, spiced rum, coconut rum, 151 rum, raspberry liqueur, watermelon liqueur, pineapple, ruby red, and guava $ 26 $ 12 Flame Colada spiced rum, 151 rum, banana liqueur, creme de coconut $ 12 $ 13 Snow White Leeche citrus vodka, leeche liqueur, triple, calpico, passion fruit juice, and white grape juice $ 13 $ 13 Lingerie raspberry"
+     ]
+    },
+    {
+     "url": "https://www.flameriverdale.com/menu",
+     "pdf": false,
+     "snippets": [
+      "NX 🔥 Reservations Menu Social Media Promotions Contact Back Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours 🔥 Reservations Menu Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours Social Media Promotions Contact HIBACHI MENU HIBACHI all hibachi entrees served with onion soup OR miso soup, salad, vegetable dumpling (2pc) OR shrimp (2pc), hibachi vegetables, noodle & fried rice OR jasmine rice $ 23 Hibachi Vegetable $ 23 $ 26 Hibachi Free Range Chicken $ 26 $ 30 (8oz.) $37 (12oz.) Hibachi Sirloin $ 30 (8oz.) $37 (12oz.) $ 32 (8oz.) $39 (12oz.) Hibachi New York Strip Steak $ 32 (8oz.) $39 (12oz.) $ (8oz.) $34 Hibachi Skirt"
+     ]
+    },
+    {
+     "url": "https://www.flameriverdale.com/lunch-special",
+     "pdf": false,
+     "snippets": [
+      "NX 🔥 Reservations Menu Social Media Promotions Contact Back Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours 🔥 Reservations Menu Hibachi Menu Drink Menu Classic Dine-in Lunch Special Sushi Happy Hours Social Media Promotions Contact LUNCH SPECIALS LUNCH SPECIAL MONDAY - SUNDAY 12-3PM ONLY Sushi Lunch Specials served with miso soup and salad $ 15 Lunch Sushi Platter 5pcs with california roll $ 15 $ 19 Lunch Sashimi Platter 10 pcs with california roll $ 19 $ 22 Lunch Sushi & Sashimi Platter 3 pcs sushi, 9 pcs sashimi and california roll $ 22 $ 18 Lunch Tricolor Platter 2 pcs tuna, salmon, yellowtail and california roll $ 18 $ 19 Lunch Chirashi"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ94XbwHj1wokRqOj8F4QzP0E",
+   "name": "Fogon Restaurant",
+   "address": "2728 E Tremont Ave, Bronx, NY 10461, USA",
+   "borough": "Bronx",
+   "neighborhood": "Van Nest-Morris Park-Westchester Square",
+   "website": "https://www.fogonrestaurant.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.fogonrestaurant.com/",
+     "pdf": false,
+     "snippets": [
+      "| Latin American Cuisine | 2728 East Tremont Avenue, New York, NY, USA top of page Online Orders Book a Table Catering Happy Hour Private Parties Shows Discount Points QR MENU More Use tab to navigate through the menu items. Log In Reservation Order Online Catering Our Special Menu Chimi Sliders ......................... Mini beef burger, pickled cabbage, mojo, secret sauce, brioche bun. Alitas de pollo .......................... Crispy chicken wings, Naked, Buffalo, BBQ, Teriyaki, Garlic parmesan. Guacamole con Queso Frito......... Fried cheese guacamole, pico de gallo, l",
+      "ious Dining Experience Reservation ​ ​ Load More Follow @fogon_restaurant Upcoming Events No events at the moment Bronx Happy Hour Join us for Happy Hour at our restaurant and enjoy a great time with friends or colleagues. We offer an extensive list of drink specials and mouth-watering bar snacks that will meet your every craving. Happy Hour Shows Fogon Drinks Gallery Sip on Our Delicious Drinks Selection Fogon Catering Expert Catering for Your Special Occasion Catering Our Head Chef! As the head chef at Fogon Restaurant, I strive to offer diners high-quality food and service that will exceed their expectations. Our menu is served in a cozy, inviting atmosphere that's perfect for a romantic evening or a night out with friends. We pride ourselves on serving farm-to-table cuisine with"
+     ]
+    },
+    {
+     "url": "https://www.fogonrestaurant.com/happyhour",
+     "pdf": false,
+     "snippets": [
+      "Happy Hour | Fogon Restaurant top of page Online Orders Book a Table Catering Happy Hour Private Parties Shows Discount Points QR MENU More Use tab to navigate through the menu items. Log In Happy Hour Indulge in Exquisite Dining Experience Fogon Restaurant Indulge in the exquisite flavors of Fogon Restaurant, where our culinary team uses only the freshest and highest quality ingredients. Special Events No events at the moment Information Open hours 2728 E Tremont Ave, Bronx, NY 10461 (347) - 293 - 5228 Where Culinary Traditions Meet Modern Flavors Mon - Thu: 3.00 PM - 2.00 AM Fri: 3:00 PM - 4.00AM Sat: 03.00 PM - 4.00 AM Sun: 02.00 PM - 2.00"
+     ]
+    },
+    {
+     "url": "https://www.fogonrestaurant.com/menu",
+     "pdf": false,
+     "snippets": [
+      "QR MENU | Fogon Restaurant top of page Online Orders Book a Table Catering Happy Hour Private Parties Shows Discount Points QR MENU More Use tab to navigate through the menu items. Log In Menu Dine In Appetizers Chimi Sliders Beef sliders topped with pickled cabbage and mayo-ketchup sauce. $12.00 Mozzarella Sticks/ Palitos de Mozzarella $10.00 Chicken Wings (6) / Alitas de Pollo Crispy chicken wings, Naked, Buffalo, BBQ, Teriyaki, Garlic parmesan. $12.00 Fried Calamari /Calamares Fritos Served with Marinara Sauce or Sweet Chili S"
+     ]
+    },
+    {
+     "url": "https://www.fogonrestaurant.com/online-ordering",
+     "pdf": false,
+     "snippets": [
+      "Online Orders | Fogon Restaurant top of page Online Orders Book a Table Catering Happy Hour Private Parties Shows Discount Points QR MENU More Use tab to navigate through the menu items. Log In Online Ordering You can order online! Browse our menu items and choose what you’d like to order from us. Accepting Orders Pickup Delivery Pickup time: Today 3:30 PM Change Pickup Address: 2728 East Tremont Avenue, The Bronx, NY 10461 Menu Take Out Appetizers/ Aperitivos Entrees Soups /Sopas Mofongos Picadera Al Fogon Fogón Sample Platter Sides/"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJm-_qK0zywokRRRqGnol2dtY",
+   "name": "Yukka",
+   "address": "5684 Riverdale Ave, Bronx, NY 10471, USA",
+   "borough": "Bronx",
+   "neighborhood": "North Riverdale-Fieldston-Riverdale",
+   "website": "https://yukkalatinbistronyc.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://yukkalatinbistronyc.com/",
+     "pdf": false,
+     "snippets": [
+      "r night out. From vibrant live performances to late-night beats, the energy keeps going all weekend long. Every Weekend Happy Hour at Yukka Special Drinks • Great Bites • Relaxed Vibes The perfect spot to meet friends, enjoy cocktails, and start the evening right. Monday – Friday | 3PM – 7PM Contact We’d love to hear from you Response within 24–48 hours Send a Message Fill out the form and our team will get back to you as soon as possible. Please enable JavaScript in your browser to complete this form. Message Email Comment Name * First Last Email * Phone Comment or Message"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJcWnnWiz0wokR44AqFhzCJe4",
+   "name": "Hard Rock Cafe",
+   "address": "1 E 161st St, Bronx, NY 10451, USA",
+   "borough": "Bronx",
+   "neighborhood": "West Concourse",
+   "website": "https://cafe.hardrock.com/yankee-stadium/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://cafe.hardrock.com/yankee-stadium/#utm_source=Google&utm_medium=Yext&utm_campaign=Listings",
+     "pdf": false,
+     "snippets": [
+      "ailable Game Days 10 AM to 3 PM Non Game Days 11 AM to 3 PM *Limit to 90 Minute time period Inquire Here 7th Inning Sip Happy Hour Join us for HAPPY HOUR! Available during the 7th Inning and beyond, also available pre-concert and soccer games! Discounted Food and Beverages for all your happy times! See Specials Celebrate With Us! Take your Yankee Stadium experience to the next level. Hard Rock Cafe’s Celebration Packages—perfect for parties of 2 or more—combine iconic vibes, great food, and are ideal for birthdays, anniversaries, graduations, and more. See The Package Catering For Any Occasion Br",
+      "vate events, from room rental to even full Cafe buyouts. A great location for Corporate Events, Social Parties, Groups, Happy Hour, Live Music. FACT SHEET CONTACT SALES Events View All Events Let's Talk Yankee Stadium Contact Phone Icon Phone Icon Fax +1-718-838-6966 Email Icon General Inquiries Email Icon Sales & Marketing Inquiries Directions & Parking Car Icon View Information × Directions & Parking Download Directions to Hard Rock Cafe Yankee Stadium (PDF) FOLLOW US: @HARDROCKCAFE Cafe Hotel Casino HardRock.com Connect Facebook X YouTube Instagram Tik Tok Corporate Care"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJab4BX1CLwokRiF5OKtl6xjo",
+   "name": "Mamasushi Restaurant",
+   "address": "3478 E Tremont Ave, Bronx, NY 10465, USA",
+   "borough": "Bronx",
+   "neighborhood": "Schuylerville-Throgs Neck-Edgewater Park",
+   "website": "https://mamasushi.com/bronx",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://mamasushi.com/bronx/wp-content/uploads/sites/3/2024/05/HAPPY-HOUR-BRONX.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://mamasushi.com/bronx/wp-content/uploads/sites/3/2024/05/0215224_Menu_bx-FINAL-1.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://mamasushi.com/bronx/wp-content/uploads/sites/3/2024/05/BEV-NEW.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://mamasushi.com/bronx/",
+     "pdf": false,
+     "snippets": [
+      "THURSDAY 12:00pm – 12:00am FRIDAY & SATURDAY 12:00pm – 2:00am SUNDAY 12:00pm – 1:00am Scroll Down Food Menu Drinks Menu Happy Hour Menu Brunch Menu Desert Menu Reservations Online Ordering Pick up & Delivery Our Menu View our diverse menu Our Location 3478 E Tremont Ave, Bronx, NY 10465 Book an Event Book your special party directly with us! Events & Specials Summer Vibes at MamaSushi Harlem May 27, 2024 | Uncategorized Good Times Await Summer is in full swing, and MamaSushi Harlem is the place to be for... Memorial Day Specials at MamaSushi May 27, 2024 | Event , Specials"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJAQAQfEnzwokR5cXlw6wWYxU",
+   "name": "Code Red Restaurant & Lounge",
+   "address": "1320 E Gun Hill Rd, Bronx, NY 10469, USA",
+   "borough": "Bronx",
+   "neighborhood": "Allerton-Pelham Gardens",
+   "website": "https://coderedrestaurant.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://coderedrestaurant.com/",
+     "pdf": false,
+     "snippets": [
+      "ample vegan and vegetarian choices. Join us for lunch, brunch, or dinner. Come enjoy the beats from our DJ, a delicious Happy Hour, warm service and relax in our lounge to watch the game on large HD TVs. Book Your Party Business Hours Monday, Tuesday, Thursday & Sunday 11 am – 1 am Wednesday, Friday & Saturday 11 am – 2 am Happy Hour Monday to Friday 4 pm – 9 pm “Chef Raynard did his thing” This was my first time at this place, and I'm definitely coming back. When I say the food was absolutely amazing is an understatement. Chef Raynard did his thing! Everything was so well seasoned. There was so much I couldn't even finish it. A perfect date. — Sean L. “Love love love this place!” We came in on Wednesday, which is seafood Wednesday. When I tell you that was the best $50 I’ve",
+      "frozen margaritas. View Menu Seafood Wednesday Birthday packages are available; contact us for more details! View Menu Happy Hour Monday to Friday 4 pm – 9 pm View Menu (718) 881-1808 [email protected] ‍ Code Red Restaurant & Lounge 1320 E Gun Hill Rd, Bronx, NY 10469"
+     ]
+    },
+    {
+     "url": "https://coderedrestaurant.com/menus/happy-hour",
+     "pdf": false,
+     "snippets": [
+      "Happy Hour Menu | Code Red Restaurant & Lounge Bronx 1320 E Gun Hill Rd, Bronx, NY [email protected] (718) 881-1808 Home about Menus Specials Gallery Private Events Reservations Contact Order Online Menu All Day Drinks Happy Hour Taco Tuesday Seafood Wednesday Happy Hour Menu Please note: A 3% credit card processing fee is applied to all card transactions to cover our processing costs. Sales tax applies to all orders. We appreciate your understanding. Drinks Frozen Rum Punch $12 Frozen Margaritas $12 Cosmopolitan $8 Rum Punch $8 Miami Vice $8 Strawberry Daiquiri $8 Piña Colada $8 Bahama Mama $8 Pineapple Mai Tai $8 Red Wine $8 White Wine $8 Food $8 Steak Tostones Green plantain topped with steak bites and chimic"
+     ]
+    },
+    {
+     "url": "https://coderedrestaurant.com/menus/all-day",
+     "pdf": false,
+     "snippets": [
+      "] (718) 881-1808 Home about Menus Specials Gallery Private Events Reservations Contact Order Online Menu All Day Drinks Happy Hour Taco Tuesday Seafood Wednesday All Day Menu Please note: A 3% credit card processing fee is applied to all card transactions to cover our processing costs. Sales tax applies to all orders. We appreciate your understanding. Appetizers Island Bang Bang Shrimp $18 Crispy shrimp drenched in a creamy, Scotch bonnet aioli, citrus, and Caribbean seasoning Philly Steak & Cheese Egg Roll (d) $16 classic cheesesteak with crispy golden egg roll, drizzled w"
+     ]
+    },
+    {
+     "url": "https://coderedrestaurant.com/menus/drinks",
+     "pdf": false,
+     "snippets": [
+      "] (718) 881-1808 Home about Menus Specials Gallery Private Events Reservations Contact Order Online Menu All Day Drinks Happy Hour Taco Tuesday Seafood Wednesday Drinks Please note: A 3% credit card processing fee is applied to all card transactions to cover our processing costs. Sales tax applies to all orders. We appreciate your understanding. Cocktails Code Red'S Rum Punch $16 Overproof rums dark, Homemade punch Long Bay Beach $15 5 light and dark rums, dash of lime juice, passion and mango Hypnotic Breeze $15 Hypnotic liqueur, Splash of Pineapple, Malibu Rum Rose Sangri"
+     ]
+    },
+    {
+     "url": "https://coderedrestaurant.com/menus/seafood-wednesday",
+     "pdf": false,
+     "snippets": [
+      "] (718) 881-1808 Home about Menus Specials Gallery Private Events Reservations Contact Order Online Menu All Day Drinks Happy Hour Taco Tuesday Seafood Wednesday Seafood Wednesday Please note: A 3% credit card processing fee is applied to all card transactions to cover our processing costs. Sales tax applies to all orders. We appreciate your understanding. All seafood menu items are consumed in house. Food cannot be taken to go. 90 minutes seating ONLY!!! Boil is not to be shared Happy Hour 4 pm - 9 pm *Indicate Spicy seafood pot Choose your sauce: 🌶️ Cajun (Spicy) (Mild), Curry, Garlic Butter, Code Red Signature Sauce, Jerk Pick Your Boil $49.99 1 per person to qualify for AYCE (90-min seating) Your choice of sauce and your choice of spice level ‍ Please order what you can eat as many round as you want. We reserve the right to impose charge for leftover food ($15/lb). Appetizer choose 1 Codfish cake Mozzarella stick Onion rings Se"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w",
+   "name": "Home BX Steak",
+   "address": "224 W 238th St, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Spuyten Duyvil-Kingsbridge",
+   "website": "https://homebxsteak.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.homebxsteak.com/",
+     "pdf": false,
+     "snippets": [
+      "Home BX 0 Skip to Content Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Folder: Privacy Policy Back New Page Not Your Typical Steakhouse 224W 238th St. / Bronx, New York LOCATION MENU Order Online Reservations homesteaknyc@gmail.com 929.243.3527 Gift Cards"
+     ]
+    },
+    {
+     "url": "https://www.homebxsteak.com/happy-hour",
+     "pdf": false,
+     "snippets": [
+      "Happy Hour — Home BX 0 Skip to Content Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Folder: Privacy Policy Back New Page Definitely not your typical steakhouse happy hour menu Mon 12pm–7pm / Tue All Day Wed - Fri 12pm –7pm Shareables Oysters $2 Irish Point Oysters East Coast Empanadas $8 Calamares $10 Nachos $12 Chimi Sliders $12 Croquetas De Berenjena $10 Home Wings $10 Pork Belly $10 Drinks Tequila Shots $4 Most Beers $5 Wine $8 Sangria $8 Mojitos $8 Margaritas $8 Add Flavor $1 (Passion Fruit, Coconut, Guava, Mango, Tamarindo) homesteaknyc@gmail.com 929.243.3527 Gift Cards"
+     ]
+    },
+    {
+     "url": "https://www.homebxsteak.com/hours",
+     "pdf": false,
+     "snippets": [
+      "Hours — Home BX 0 Skip to Content Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Folder: Privacy Policy Back New Page Mon - Thu: Kitchen 12pm-11pm Bar 12pm-1am Fri - Sat: Kitchen 12pm-12am Bar 12pm-3am Sunday Kitchen 12pm-11pm Bar 12pm-1am homesteaknyc@gmail.com 929.243.3527 Gift Cards"
+     ]
+    },
+    {
+     "url": "https://www.homebxsteak.com/menu",
+     "pdf": false,
+     "snippets": [
+      "Menu — Home BX 0 Skip to Content Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Folder: Privacy Policy Back New Page homesteaknyc@gmail.com 929.243.3527 Gift Cards"
+     ]
+    },
+    {
+     "url": "https://www.homebxsteak.com/special-events",
+     "pdf": false,
+     "snippets": [
+      "General 4 — Home BX 0 Skip to Content Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Privacy Policy New Page Open Menu Close Menu Home Menu Happy Hour Hours Special Events Gallery Folder: Privacy Policy Back New Page For private events, special celebrations, or prix fixe menu inquiries, we’d love to host you. Please contact us below to start planning your experience. let's make it happen homesteaknyc@gmail.com 929.243.3527 Gift Cards"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ9wgdeUeLwokRx15bzhipegY",
+   "name": "Mama Puebla",
+   "address": "3465 E Tremont Ave, Bronx, NY 10465, USA",
+   "borough": "Bronx",
+   "neighborhood": "Schuylerville-Throgs Neck-Edgewater Park",
+   "website": "https://mamapuebla.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://mamapuebla.com/",
+     "pdf": false,
+     "snippets": [
+      "MAMA PUEBLA – AUTHENTIC MEXICAN CUSINE Skip to content MAMA PUEBLA Menu Menu Drinks Happy Hours Events Gallery ORDER HERE Mexican Restaurant ORDER NOW GIFT CARDS Check our menu MENU Check our menu Facebook Instagram Sunday to Thursday Bar & Kitchen 11:00 am – 11:00 pm Friday to Saturday Kitchen 11:00 am – 1:00 am Bar 11:00 am – 2:00 am (718) 792-6262 Copyright © 2026 MAMA PUEBLA | Powered by Printing depot NYC"
+     ]
+    },
+    {
+     "url": "https://mamapuebla.com/happy_hours/",
+     "pdf": false,
+     "snippets": [
+      "Happy Hours – MAMA PUEBLA Skip to content MAMA PUEBLA Menu Menu Drinks Happy Hours Events Gallery ORDER HERE Happy Hours Facebook Instagram Sunday to Thursday Bar & Kitchen 11:00 am – 11:00 pm Friday to Saturday Kitchen 11:00 am – 1:00 am Bar 11:00 am – 2:00 am (718) 792-6262 Copyright © 2026 MAMA PUEBLA | Powered by Printing depot NYC"
+     ]
+    },
+    {
+     "url": "https://mamapuebla.com/drinks/",
+     "pdf": false,
+     "snippets": [
+      "Drinks – MAMA PUEBLA Skip to content MAMA PUEBLA Menu Menu Drinks Happy Hours Events Gallery ORDER HERE Drinks MARGARITAS MOJITOS Mezcal Shots BEERS SANGRIA $10 MICHELADA $8 WHISKEY TEQUILA COGNAC FROZEN DRINKS NON ALCOHOLIC BOTTLED SODAS NATURAL JUICES CANNED SODAS DESSERT Facebook Instagram Sunday to Thursday Bar & Kitchen 11:00 am – 11:00 pm Friday to Saturday Kitchen 11:00 am – 1:00 am Bar 11:00 am – 2:00 am (718) 792-6262 Copyright © 2026 MAMA PUEBLA | Powered by Printing depot NYC"
+     ]
+    },
+    {
+     "url": "https://mamapuebla.com/menu/",
+     "pdf": false,
+     "snippets": [
+      "Menu – MAMA PUEBLA Skip to content MAMA PUEBLA Menu Menu Drinks Happy Hours Events Gallery ORDER HERE MENU APPETIZERS SOUP FAJITAS BREAKFAST ENCHILADAS BURGERS BURRITOS CHALUPAS CHILAQUILES NACHOS NACHOS RANCHEROS CHALUPAS CHIMICHANGA FLAUTAS Mix & MATCH TACOS TACOS SPECIALITIES OF THE HOUSE DESSERT EXTRAS SEAFOOD SOPES HUARACHES TRADITIONAL PLATTERS KID'S MENU THE FAMOUS BURRITO DINNERS TOSTADAS GORDITAS DE CHICHARRON MEXICAN SANDWICHES TORTAS CEMITAS PAMBAZO $12 BIRRIA TORTA $17 SALAD BEVERAGES HOT BEVERAGES SMOOTHIE"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q",
+   "name": "Rosa's At Park",
+   "address": "2568 Park Ave 1st Floor, Bronx, NY 10451, USA",
+   "borough": "Bronx",
+   "neighborhood": null,
+   "website": "https://rosaatpark.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://rosaatpark.com/bronx-bronx-rosa-s-at-park-happy-hours-specials",
+     "pdf": false,
+     "snippets": [
+      "Reserve corporate events Catering Jobs About Our Rooftop SIGN UP DAILY Specials Monday December 7th Downstairs: All Day Happy Hour & $1 Wings! 03:00 PM - 09:00 PM Tuesday December 8th Happy Hour from 4:00-7:00pm 04:00 PM - 07:00 PM Wednesday December 9th Downstairs: All Day Happy Hour & $1 Wings! 03:00 PM - 09:00 PM Thursday December 10th Taco Thursday, 3 Tacos (Chicken, Shrimp or Steak) + 1 Margarita (Passion, Coconut, Strawberry, Mango) for $18 03:00 PM - 09:00 PM Happy Hour from 4:00-7:00pm 04:00 PM - 07:00 PM Friday December 11th Happy Hour from 3:00pm -7:00pm 03:00 PM - 07:00 PM All Day Brunch! Unlimited Mimosas, Screwdrivers, Sangria for $29.95 per person with a purchase of an entree! 03:00 PM - 08:30 PM Saturday December 12th All Day Brunch! Unlimited Mimosas, Screwdrivers, Sangria for $29.95 per person with a purchase of an entree! 11:00 AM - 08:30 PM Sunday December 13th Dining Area: 11am - 7:30pm Brunch! Unlimited Mimosas, Screwdrivers, Sangria for $29.95 per person with the purchase of an entree! Dining Area: 3pm - 7pm Happy Hour Rootop Brunch: 1pm - 3pm Rooftop Longue: 5pm - 9pm | $5 Addmission Fee 11:00 AM - 08:00 PM Book a Party , opens in a new tab"
+     ]
+    },
+    {
+     "url": "https://rosaatpark.com/bronx-bronx-rosa-s-at-park-food-menu",
+     "pdf": false,
+     "snippets": [
+      "line Doordash order online Reserve corporate events Catering Jobs About Our Rooftop SIGN UP Our Menu Menu Brunch Dinner Happy Hour! Prix-Fixe Menu Please inform your server of any food allergies or dietary restrictions. Appetizers Fried Mac & Cheese Balls $12.00 Four mac & cheese balls. Sweet Plantain Ragoons $13.00 Fried sweet plantain & cheese wontons, sweet chili sauce. Shrimp Croquette $16.00 Creamy yucca croquette topped with shrimp in Caribbean coconut sauce. Wings $15.00 Fried chicken wings : Guava Thai Chili | BBQ | Buffalo Calamari $15.00 Fried calamari, sweet chil",
+      "side of sour cream, guac & pico de gallo • Add Chicken +$4.00 | Steak +$7.00 | Shrimp +$8.00 (not offered on weekends) Happy Hour! Monday & Wednesday - All Day Tuesday, Thursday & Friday 4-7 pm Classics $9.00 Martini, Mule, Old Fashioned Rum Punch, Piña Colada Margaritas & Mojitos $8.00 Classic Lime, Strawberry, Mango, Coconut, Guava, Passion Fruit, Spicy Jalapeño Wines $7.00 Sauvignon Blanc, Chardonnay, Pinot Grigio, Malbec, Cabernet, Rose Well Drinks $7.00 Vodka, Tequila, Rum, Gin, Whiskey Beers $6.00 Corona, Heineken, Modelo Especial Well Shots $5.00 Vodka, Tequila, Rum"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJQyZvJMeLwokRdAS7RdX3sKQ",
+   "name": "ROYAL FUSION",
+   "address": "3168 E Tremont Ave, Bronx, NY 10461, USA",
+   "borough": "Bronx",
+   "neighborhood": "Schuylerville-Throgs Neck-Edgewater Park",
+   "website": "https://royalfusionnyc.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://royalfusionnyc.com/",
+     "pdf": false,
+     "snippets": [
+      "s, sangria, rum punch and champagne. The Bronx's most decadent weekend ritual. See Brunch Menu 02 Mon – Fri · 12 – 8 PM Happy Hour $4 drafts · $7 margaritas Mojitos, rum punch and sangria at $8, plus bites from $6. Slip out of work and into something golden. Happy Hour Menu 03 Groups & Bottle Service Private Parties Packages from $230 Birthdays, holiday parties and corporate nights with sparklers, premium bottles and the best section in the house. Plan Your Party 04 We Come to You Catering Bespoke menus Every event tailored to your tastes — trays of jollof and jerk, plated oxtail and ceviche cups, wherever you gather. Request a Quote Pours until 4 AM Fri & Sat The Bar Cocktails worth crossing the city for Our",
+      "ub Royal Fusion Call Reserve Order Book a Table Open daily in the Bronx ✕ Thursday, November 26 Thanksgiving Brunch and Happy Hour 12 Noon - PM $1 wings, tacos from $2, $5 house shots and $8 margaritas, plus Hennessy and Don Julio Reposado bottle specials. Reserve a Table See All Events Maybe Later"
+     ]
+    },
+    {
+     "url": "https://royalfusionnyc.com/events/",
+     "pdf": false,
+     "snippets": [
+      "le Upcoming Mark your calendar 29 Oct Pre-Halloween Party Night! Thursday · 8 PM – 4 AM Halloween is around the corner! Happy Hour 4 PM – 8 PM Halloween drink specials Music by DJ Q Yung Selecta Reserve 26 Nov thanksgiving Thursday · 11 AM – 3 AM Bring your friends and family by on Thanksgiving Day for a celebratory feast. Reserve 25 Dec Christmas Friday · 11 AM – 4 AM Happy holidays to all of our fans! Join us with family and friends. Reserve 31 Dec New Year's Eve Thursday · 11 AM – 3 AM Celebrate the new year with us — ring in the countdown at Royal Fusion. Reserve 18 Jan",
+      "90 minutes of unlimited Mimosas, Sangria, Rum Punch & more Kids' brunch $19.99 See Brunch Menu Every Week Daily rituals Happy Hour Monday – Friday, 12 – 8 PM. $4 drafts, $7 margaritas, $8 mojitos and rum punch, plus bites from $6. Happy Hour Menu Lunch Specials Monday – Friday, 12 – 4 PM. Oxtail, churrasco, rasta pasta and more — each with a fountain soda. Lunch Menu Game Nights Catch the World Series and the NBA season on our screens, with drinks flowing and wings on the table. Save a Table The Royal VIP Club Exclusive offers and the first word on events Join the Royal Fusion VIP Club for members-only perks, birthday treats and early access to our biggest nights. Join the Club Rese"
+     ]
+    },
+    {
+     "url": "https://royalfusionnyc.com/menu/",
+     "pdf": false,
+     "snippets": [
+      "Pineapple fried rice served inside a fresh pineapple. Swipe to see more → Brunch Menu Prix Fixe Menu Royal Fusion Menu Happy Hour Lunch Specials Saturday & Sunday · 12 – 6 PM Bottomless Brunch $39.99 Per person + tax & gratuity Includes 90 minutes of unlimited drinks: Red Sangria · Champagne · Mimosas · Wicki Tiki · Rum Punch. Brunch seating is limited to 90 minutes per table. An 18% gratuity is added for groups of 6 or more. Please inform your server of any food allergies or dietary restrictions prior to ordering. Appetizers Your choice Chicken Wings (4) Flavors: Hennessy",
+      "may change. An 18% gratuity is added for groups of 6 or more. Order for Pickup or Delivery Monday – Friday · 12 – 8 PM Happy Hour Appetizers Fried Shrimp (5) $12 Shrimp seasoned and breaded with herbs and spices, then fried. Served with French fries. Calamari $10 Crispy golden fried calamari. Served with marinara sauce and fresh lemon wedges. Tacos (3) From $8 Topped with: Chicken $8 · Fish $12 · Shrimp $13 · Oxtail $15 Sliders (2) $12 Two juicy mini beef burgers served on soft buns with golden French fries. Chicken Wings (4) $10 Served with French fries. Flavors: Hennessy"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJ7xJUhgX1wokRzz0vicS9T_o",
+   "name": "Fratilli's Pizza",
+   "address": "404 Hunts Point Ave, Bronx, NY 10474, USA",
+   "borough": "Bronx",
+   "neighborhood": "Hunts Point",
+   "website": "https://fratillis.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.fratillis.com/_files/ugd/0ca3fd_0a377bb06fc64c169f99fefc039709fe.pdf?index=true",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://www.fratillis.com/_files/ugd/0ca3fd_9258578bfc2d47d68a0ea8fff8257874.pdf?index=true",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJCdXhVYD0wokRdg-4W4T1QCs",
+   "name": "Michaelangelo's Restaurant of Arthur Ave",
+   "address": "2477 Arthur Ave, Bronx, NY 10458, USA",
+   "borough": "Bronx",
+   "neighborhood": "Belmont",
+   "website": "https://michaelangelosnyc.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://michaelangelosnyc.com/",
+     "pdf": false,
+     "snippets": [
+      "nu Menu Michaelangelos's Restaurant 2477 Arthur Avenue, Bronx NY, 10458 (718)-220-8455 m.angelosbx@gmail.com About Menu Happy Hour Events Order Make A Reservation Parties & Events Catering Jobs Gallery Facebook page Instagram page Google page Facebook page Instagram page Google page Toggle navigation About Menu Happy Hour Events Order Make A Reservation Parties & Events Catering Jobs Gallery The decorative video is currently playing The decorative video sound is off Reservations Book Now for an Unforgettable Experience Secure your table effortlessly at our Italian haven through OpenTable, ensuring a seamless reservation experience. Whether planning an intimate dinner or a larger gathering, book with us online for an unforgettable dining experience that brings the",
+      ", Italian Inspired book a party Your Event, Infused with Italian Tradition catering Where Every Hour is Happily Italian happy hour ONLINE ORDERS Taste Italy Without Leaving Home Enjoy the convenience of having authentic Italian cuisine from the heart of the Bronx delivered straight to your doorstep. Indulge in expertly crafted dishes with the freshest ingredients, all from the comfort of your home. Order now Skip Photo Gallery About us A Taste of Italy in the Heart of the Bronx Michaelangelo's Restaurant is one of Arthur Avenue’s hotspots and it's a must-see place. We are d"
+     ]
+    },
+    {
+     "url": "https://michaelangelosnyc.com/bronx-bedford-park-fordham-bronx-zoo-botanical-garden-little-italy-belmont-michaelangelo-s-restaurant-of-arthur-ave-happy-hours-specials",
+     "pdf": false,
+     "snippets": [
+      "nu Menu Michaelangelos's Restaurant 2477 Arthur Avenue, Bronx NY, 10458 (718)-220-8455 m.angelosbx@gmail.com About Menu Happy Hour Events Order Make A Reservation Parties & Events Catering Jobs Gallery Facebook page Instagram page Google page Facebook page Instagram page Google page Toggle navigation About Menu Happy Hour Events Order Make A Reservation Parties & Events Catering Jobs Gallery Specials Come and enjoy happy hour at our bar with discounted drinks and bar bites happy hour monday - friday from 3-7pm Wednesday December 9th Wine Down Wednesday Half-off Bottled Wines and a Complimentary Cheese Platter Every Wednesday By the Bar 03:00 PM - 07:00 PM Order Reserve Parties Catering Jobs"
+     ]
+    },
+    {
+     "url": "https://michaelangelosnyc.com/-events?source=header&spot_id=496716&destination=events&promotion=christmas",
+     "pdf": false,
+     "snippets": [
+      "nu Menu Michaelangelos's Restaurant 2477 Arthur Avenue, Bronx NY, 10458 (718)-220-8455 m.angelosbx@gmail.com About Menu Happy Hour Events Order Make A Reservation Parties & Events Catering Jobs Gallery Facebook page Instagram page Google page Facebook page Instagram page Google page Toggle navigation About Menu Happy Hour Events Order Make A Reservation Parties & Events Catering Jobs Gallery Events Christmas Friday December 25th Happy Holidays to all of our fans! Join us with family and friends! 11:00 AM - 10:30 AM New Year's Eve Thursday December 31st Celebrate the New Year with us and join us on New Year's Eve! 11:00 AM - 09:30 PM National Pizza Day Tuesday February 9th Best. Day. Ever. Join us for National Pizza Day February 9th ! 11:00 AM - 09:30 PM Valentine"
+     ]
+    },
+    {
+     "url": "https://michaelangelosnyc.com/bronx-bedford-park-fordham-bronx-zoo-botanical-garden-little-italy-belmont-michaelangelo-s-restaurant-of-arthur-ave-food-menu",
+     "pdf": false,
+     "snippets": [
+      "nu Menu Michaelangelos's Restaurant 2477 Arthur Avenue, Bronx NY, 10458 (718)-220-8455 m.angelosbx@gmail.com About Menu Happy Hour Events Order Make A Reservation Parties & Events Catering Jobs Gallery Facebook page Instagram page Google page Facebook page Instagram page Google page Toggle navigation About Menu Happy Hour Events Order Make A Reservation Parties & Events Catering Jobs Gallery Our Menu Dinner Please give notice of any food allergies or restrictions | Whole wheat & gluten free pasta available upon request | All chicken dishes come with your choice of pasta or roasted red potatoes and sautéed vegetables Appetizers Mussels Sautéed in your choice of marinara or white wine sauce Coconut Shrimp Battered with shaved coconut, fried and served with orange m"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJq1XtH5fzwokRyUjVe6nRJp0",
+   "name": "The Bronx Public",
+   "address": "170 W 231st St, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Van Cortlandt Village",
+   "website": "https://www.thebronxpublic.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.bronxpublic.com/",
+     "pdf": false,
+     "snippets": [
+      "er nights. Food that doesn't apologize for itself. Cocktails built by hand. Music loud enough to matter. Weekdays bring happy hour, Tuesdays bring tacos, Fridays and Saturdays the DJs take over, and Sundays are brunch — whatever night you walk in, something's already happening. The kitchen runs American comfort food with a Latin accent: the BXP Burger, Signature Wings, tacos, Chopped Cheese Egg Rolls — a Bronx original — Green Chilaquiles, and Chicken & Waffles. On Saturdays and Sundays, brunch runs 12–5 PM. Read the full story → View full menus → The week at BXP There's al"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJdeE8S4H1wokR-rQ5ndCHO3U",
+   "name": "Estrellita Mixteca",
+   "address": "1813 Westchester Ave, Bronx, NY 10472, USA",
+   "borough": "Bronx",
+   "neighborhood": null,
+   "website": "https://www.estrellitamixteca.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.estrellitamixteca.com/pdf/estrellita-mixteca-menu-NEW.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJY4egG7_zwokRzfCjNkCrQAI",
+   "name": "Metate",
+   "address": "3515 Johnson Ave, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": "Spuyten Duyvil-Kingsbridge",
+   "website": "https://metateriverdalerestaurant.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://metateriverdalerestaurant.com/",
+     "pdf": false,
+     "snippets": [
+      "d salsa). 3515 Johnson Ave, on Riverdale, Bronx, NY 10463 Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us WELCOME TO Metate Restaurant Metate, Authentic Mexican Food in New York. BOOK A TABLE EVENT INQUIRIES Working Hours Regular Monday to Thursday: 11 am – 10:30 pm Friday and Saturday: 11 am to 11:30 pm Sunday: 11 am – 10 pm Happy Hour Bar & Tables Monday to Friday 11 am – 7 pm > See menu Lunch Special All $14.95 Monday to Friday 11 am – 4 pm > See menu Delivery & Take out Free On Site Delivery​ (718) 543-4444 LUNCH & DINNER SEE MENU LUNCH SPECIAL SEE MENU BRUNCH SEE MENU DRINKS SEE MENU HAPPY HOUR SEE MENU DESSERTS SEE MENU Reviews & Testimonials Gallery How To Get There 3515 Johnson Ave, on Riverdale, Bronx, NY 10463 (718) 543-4444 Sign Up for Email Updates Name Email Subscribe More info Reservations Party Inquiries Location 3515 Johnson Ave, on Riverdale, Bronx, NY 10463 (718) 543-4444 METATE RESTAURANT 2025 © – ALL RIGHTS RESERVED DEVELOPED BY FLAVSMEDIA Reservations Name Email Guests Phone Date Time Special Request Send Party Inquiry"
+     ]
+    },
+    {
+     "url": "https://metateriverdalerestaurant.com/happy-hour/",
+     "pdf": false,
+     "snippets": [
+      "Happy Hour – Metate Restaurant Skip to content To-go liquor or wine must be accompanied by a \"substantial food item\" (like Chips and salsa). 3515 Johnson Ave, on Riverdale, Bronx, NY 10463 Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us MENU Happy Hour Sections LUNCH & DINNER LUNCH SPECIAL Side Orders HAPPY HOUR BRUNCH MENU DESSERTS Drinks Kids Daily Happy Hour Monday to Friday, 11 am to 7 pm. Bar & tables Lime Margarita Rocks or Frozen Regular $8.00 Large $15.00 Add extra flavor: Regular +$2.00 Large +$3.00 $8.00 Beer $7.00 Piña Colada $7.00 Sangria Red or white $7.00 Well Drinks Vodka, rum, whisky & tequila house $7.00 House Tequila Shot $5.00 If you have a food allergy or special dietary requirement, please inform a member of staff. Thank you! Sign Up for Email Updates Name Email Subscribe More info"
+     ]
+    },
+    {
+     "url": "https://metateriverdalerestaurant.com/brunch/",
+     "pdf": false,
+     "snippets": [
+      "d salsa). 3515 Johnson Ave, on Riverdale, Bronx, NY 10463 Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us MENU Brunch Menu Sections LUNCH & DINNER LUNCH SPECIAL Side Orders HAPPY HOUR DESSERTS Brunch menu Drinks Kids Brunch Everyday 11 am to 3 pm Breakfast Special Served with coffee or juice $9.00 Eggs any style Served with home fries or French fries, and toast. With meat (sausage, bacon, ham or turkey ham) $13.75 $9.75 French Toast, Pancakes or Waffles With Meat (Sausage, bacon, ham, or turkey bacon) $13.95 $11.95 Muffin $4.50 Bagel With Cream Cheese $4.75 $3.50 English Muffin $2.25 Omelettes Western 3 eggs with ham, peppers"
+     ]
+    },
+    {
+     "url": "https://metateriverdalerestaurant.com/desserts/",
+     "pdf": false,
+     "snippets": [
+      "d salsa). 3515 Johnson Ave, on Riverdale, Bronx, NY 10463 Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us MENU Desserts Sections LUNCH & DINNER LUNCH SPECIAL Side Orders HAPPY HOUR BRUNCH MENU DESSERTS Drinks Kids Postres / Desserts Churros $10.00 Tres Leches / Tres Leches Guava $8.95 Homemade Flan $10.00 Chocolate Mousse $10.00 If you have a food allergy or special dietary requirement, please inform a member of staff. Thank you! Sign Up for Email Updates Name Email Subscribe More info Reservations Party Inquiries Location 3515 Johnson Ave, on Riverdale, Bronx, NY 10463 (718) 543-4444 METATE RESTAURANT 2025 © – ALL RIGHTS"
+     ]
+    },
+    {
+     "url": "https://metateriverdalerestaurant.com/drinks/",
+     "pdf": false,
+     "snippets": [
+      "d salsa). 3515 Johnson Ave, on Riverdale, Bronx, NY 10463 Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us Home Menu Lunch & Dinner Restaurant Week Lunch Special Brunch Happy Hour Drinks Desserts Kids Side Orders Gallery Location Contact Us MENU Drinks Sections LUNCH & DINNER LUNCH SPECIAL Side Orders HAPPY HOUR BRUNCH MENU DESSERTS Drinks Kids Margaritas With base of organic blue agave and fresh squeezed lime juice. Skinny Margarita Silver tequila, fresh squeezed lime juice, orange liquor $17.00 Spicy Margarita Silver tequila, fresh jalapeño, Grand Marnier, fresh lime juice & agave nectar $17.00 Mezcalita Grilled thin slice pineapple with 400 Conejos Mezcal $17.00 La Mexicana With hibiscus extract and Ilegal Mezcal $17.00 Margarita de Sandía Fresh mudd"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJkbtOQBiLwokRQXPKNr8n2oY",
+   "name": "New Green Dragon",
+   "address": "4111 E Tremont Ave, Bronx, NY 10465, USA",
+   "borough": "Bronx",
+   "neighborhood": "Schuylerville-Throgs Neck-Edgewater Park",
+   "website": "https://www.newgreendragon.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.newgreendragon.com/menu.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJPWq5XnzzwokRAO4-vaQKngg",
+   "name": "Hudson Garden Grill",
+   "address": "2900 Southern Blvd, Bronx, NY 10458, USA",
+   "borough": "Bronx",
+   "neighborhood": "park-cemetery-etc-Bronx",
+   "website": "https://www.nybg.org/visit/hudson-garden-grill.php",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.nybg.org/content/uploads/2026/08/Kids-Options-ADA.pdf",
+     "pdf": true,
+     "snippets": []
+    },
+    {
+     "url": "https://www.nybg.org/content/uploads/2026/11/HGG-Winter-26-Menu-Front.Back_.pdf",
+     "pdf": true,
+     "snippets": []
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJBSmBtZfzwokRBFWXpuSb0q0",
+   "name": "Playoffs Sport Lounge",
+   "address": "5668 Broadway, Bronx, NY 10463, USA",
+   "borough": "Bronx",
+   "neighborhood": null,
+   "website": "https://www.playoffsnyc.com/",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://www.playoffsnyc.com/",
+     "pdf": false,
+     "snippets": [
+      "Playoffs Sports Lounge – Bronx Sports Bar & Latin-American Cuisine | Games, Brunch & Happy Hour ABOUT US MENUS PRIVATE PARTIES THE HUDDLE HOME ABOUT MENUS PRIVATE PARTIES THE HUDDLE GALLERY EVENTS RESERVATIONS CONTACT GALLERY EVENTS RESERVATIONS Contact Welcome to Playoffs Sports Lounge Not your regular #SportsBar 🏈⚾️🎾⚽️💥 RESERVATIONS Not your regular #SportsBar 🏈⚾️🎾⚽️💥 Welcome to Playoffs Sports Lounge With innovative Latin American cuisine, superb cocktails, and an elegant space with white banquettes, Playoffs Sports Lounge is an incredible venue with party vibes. Join us Monday to Friday for happy hour, cocktails, and dinner from 5 pm until late and Sunday for brunch from 1 pm to 2 am. We've got you covered for all sporting events and party spaces. It's the perfect venue for parties and celebrations: dinner, brunch, DJ, and sports—all in one place. Stop in with friends to experience why Playoffs has become the destination weekend spot. Hours: Monday to Thursday: 5 pm to 12 am Friday: 3 pm to 4 am Saturday: 5 pm to 4 am Sunday: 1 pm to 2 am Happy Hour: Knockout Hours Monday to Friday 5 pm - 8 pm Contact: 5668 Broadway, Bronx NY 718-601-0777 MAKE YOUR RESERVATION DINNER MENU BRUNCH MENU COCKTAILS HAPPY HOUR Bottles Menu Friday & Saturday Celebration Packages Private Parties Please inquire using the form below, and our manager will get back to you shortly. Thank you! Your submission has been received! Oops! Something went wrong while submitting the form. Gallery FOOD & DRINKS INTERIOR EVENTS Weekly Events Check again soon! Follow Your Team! Watch all games at Playoffs Sports Lounge 🏈⚾ 🎾⚽️💥. Any game. Any sport. Any day. Any Time! 40 TV's and Giant V"
+     ]
+    },
+    {
+     "url": "https://www.playoffsnyc.com/our-menus",
+     "pdf": false,
+     "snippets": [
+      "6 MASHED POTATO 6 RICE AND BEANS 6 Dessert TRES LECHE 12 LOVERS CHOCOLATE $12 Warmed chocolate cake, vanilla ice cream Happy Hour Knockout Hours Monday to Friday 5pm - 8pm CLASSIC BURGER 15 4oz beef patty, cheddar cheese, lettuce, tomatoes, red onions aioli served with fries TACOS 2 for $5 Chicken tinga or Shrimp, pico de gallo & sour cream CHICHARRON DE POLLO 10 Crispy fried chicken bites, mayo ketchup sauce, lime wedge CHICKEN QUESADILLA 8 Grilled chicken, onions, sour cream & salsa GAME DAY PLATTER 35 Chicken quesadilla, shrimp tacos, onion rings, fried chicken bites &"
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "place_id": "ChIJkdKNctT1wokRIDyxYd0CKcM",
+   "name": "Applebee's Grill + Bar",
+   "address": "610 Exterior St, Bronx, NY 10451, USA",
+   "borough": "Bronx",
+   "neighborhood": "West Concourse",
+   "website": "https://restaurants.applebees.com/en-us/ny/bronx/610-exterior-street-76043?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=76043&utm_content=website",
+   "near": null,
+   "pages": [
+    {
+     "url": "https://restaurants.applebees.com/en-us/ny/bronx/610-exterior-street-76043?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=76043&utm_content=website",
+     "pdf": false,
+     "snippets": [
+      "tion is OPEN for Dine In Plus ToGo, Delivery, Catering and, Online Ordering. Order via Applebees.com or the mobile app. Happy Hour & Late-night drink specials and 1/2-price appetizers! Happy Hour every night 3-6pm. Late Night 10pm to close every night. Restaurant Hours Mon 09:00am - 11:00pm Tue 09:00am - 11:00pm Wed 09:00am - 11:00pm Thu 09:00am - 11:00pm Fri 09:00am - 12:00am Sat 09:00am - 12:00am Sun 09:00am - 11:00pm Available At this Location Pick Up Inside Dine-In Online Ordering Bronx Takeout Bronx Delivery Bronx Catering In a hurry? Place your order using our Carside To Go service and pick up your food without leaving your car. St",
+      "ankee Stadium, making it the perfect family-friendly place to eat for lunch, late-night dining, watch the game, or find happy hour or lunch specials in Bronx . If dining in is not on the menu, this restaurant proudly offers restaurant delivery , takeout , and catering . Whether grabbing dinner with friends, enjoying a family meal, or ordering takeout and delivery, you’ll love our delicious steaks, mouthwatering burgers , shareable appetizers, and famous boneless wings tossed in signature sauces. Returning from an evening flight from LGA airport? Applebee’s is open late just",
+      "Street At Applebee's, we offer irresistible deals, specials, and rewards to enhance your dining experience. Join us for Happy Hour in Bronx and enjoy discounted drinks and appetizers. Take advantage of current Bronx specials and promotions, and sign up for Club Applebee’s and receive exclusive perks. Limited time. Price, participation and selection may vary. © 2026 Applebee’s Restaurants LLC. MUSIC TO YOUR EARS AND STOMACH Sizzlin’ Skillets are back at Applebee’s starting at just $12.99. Learn More Become An NFL Season Wing Ticket Holder Get 6 Free Boneless Wings To Go ever"
+     ]
+    },
+    {
+     "url": "https://restaurants.applebees.com/en-us/ny/bronx/610-exterior-street-76043/happy-hour",
+     "pdf": false,
+     "snippets": [
+      "Applebee's Happy Hour in Bronx - Apps & Drinks Deals Everyday! Skip to main content MENU OFFERS LOCATIONS CATERING GIFT CARDS CAREERS Skip to main content HI, WELCOME ORDER NOW MENU PAY FROM TABLE OFFERS LOCATIONS CATERING GIFT CARDS CAREERS Log In Don't have an account? Sign Up Applebee’s® Happy Hour Bar Near You in Bronx Join the fun at Applebee's in Bronx for Happy Hour. Enjoy cocktails, delicious appetizers, high-quality burgers, and thrilling sports games on 610 Exterior Street . Start Order Locations / New York / Bronx / Applebee's 610 Exterior Street / Happy Hour Visit us during Happy Hour At Applebee's On Exterior Street Indulge in the best deals in the neighborhood at Applebee's in Bronx on Exterior Street. From crisp cocktails to cold draft beers, our bar is the perfect place to relax, catch up with friends, and enjoy a variety drink specials. Call ahead to learn more about our current happy hour specials! See Drink Specials Ask about Happy Hour Deals In Bronx At our Applebee's Restaurant Bar Enjoy our signature cocktails and draft beer, or wine and dine on our Brew Pub Pretzels & Beer Cheese Dip , Boneless Wings , and more. Visit Applebee’s on 610 Exterior Street and ask about our Happy Hour specials. See Appetizers Enjoy A Lively Sports Atmosphere Near You! Catch the game while enjoying your favorite drinks at Applebee’s Bar in Bronx. With TVs tuned to the latest sports events, you'll never miss a moment. Whether you're a dedicated fan or looking for a fun spot to hang out with friends, make our bar your go to spot to watch the game. Visit us today at 610 Exterior Street and experience the excitement of our Bronx sports bar! Find Restaurant Bar Connect with this Applebee's Frequently Asked Questions What time is happy hour at Applebee's bar? Happy Hour & Late-night drink specials and 1/2-price appetizers! Happy Hour every night 3-6pm. Late Night 10pm to close every night. Applebee's Happy Hour times vary by location. For the most accurate information about Happy Hour availability and times, contact your local Applebee's location. Do I need a reservation for Applebee's Happy Hour? Reservations are not required at Applebee's! However, it’s best to call ahead during peak hours to check for availability. Can I bring a large group to Happy Hour? Absolutely! You are welcome to bring a large group to Happy Hour at Applebee's. Come on in and enjoy a great time with your friends, family, or colleagues during Happy Hour. Do you offer non-alcoholic drink options during Happy Hour? Applebee's offers a variety of beverages, including non-alcoholic options, which may be available during happy hour. To learn about our non-alcoholic drink deals during happy hour, check with your local Applebee's restaurant, as our offerings may vary by location. Order Now HUNGRY? Takeout Order Delivery Restaurant List Nutrition & Allergens ABOUT APPLEBEE'S About Us Contact Us News Commercials Franchising Corporate Club Applebee's ESG JOIN OUR TEAM Careers Applicant & Employee Privacy Notice GET THE APP Accessibility Statement Privacy Policy Your Advertising Choices Privacy Web Form Terms Other Terms Sitemap © 2026 Apple"
+     ]
+    }
+   ],
+   "error": null
+  }
+ ]
+}

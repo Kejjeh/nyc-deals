@@ -2,15 +2,16 @@
 
 ## What this is
 
-A public, year-round list of New York City fixed-price menus that are cheap enough to count as Deals, and a second list of Happy Hours (ADR 0004). Each Deal and Happy Hour links to the restaurant's own menu as Proof and shows Rankings from the owner's other sites. A static site (`docs/`, GitHub Pages) built from committed JSON by Python 3.13 standard library code. No database, no framework. **Current state: built; no research Deals yet; 20 Happy Hours (16 restaurants, 3 in the Bronx) seeded 2026-12-08, checked by Claude, awaiting the owner's `--accept`.** The site shows Restaurant Week Deals only while a season runs. Read `HANDOFF.md` for what's next. `GLOSSARY.md` is the domain glossary; use its terms exactly (Set Menu, Deal, Deal Cap, Deal Price, Availability, Proof, Discovery Source, Recheck, Checked On, Stale Deal, Recheck List, Ranking, Happy Hour, Offer, Cheapest Offer).
+A public, year-round list of New York City fixed-price menus that are cheap enough to count as Deals, and a second list of Happy Hours (ADR 0004). Each Deal and Happy Hour links to the restaurant's own menu as Proof and shows Rankings from the owner's other sites. A static site (`docs/`, GitHub Pages) built from committed JSON by Python 3.13 standard library code. No database, no framework. **Current state: built; no research Deals yet; 89 Happy Hours (Bronx first, then near the 1/2/3 and 4/5/6 in Manhattan and Brooklyn), checked by Claude on each restaurant's own page, 2026-12-08.** The site shows Restaurant Week Deals only while a season runs. Read `HANDOFF.md` for what's next. `GLOSSARY.md` is the domain glossary; use its terms exactly (Set Menu, Deal, Deal Cap, Deal Price, Availability, Proof, Discovery Source, Recheck, Checked On, Stale Deal, Recheck List, Ranking, Happy Hour, Offer, Cheapest Offer).
 
 ## Commands (all verified from repo root)
 
 ```bash
 pip install -r requirements.txt            # pytest only
-python -m pytest -q                        # ~0.3s, offline. Expect: 102 passed
+python -m pytest -q                        # ~0.3s, offline. Expect: 106 passed
 python scripts/build.py                    # -> docs/data.json, docs/links.json + data/recheck_list.md (fetches nyc-restaurants' public season index; free)
 python scripts/recheck.py                  # fetch every research Proof page (Set Menus and Happy Hours) -> data/checks.json (free)
+python scripts/find_happy_hours.py --eats <nyc-eats restaurants.json> --borough Bronx [--near-lines 1,2,3,4,5,6]   # free crawl of restaurants' own sites -> research/candidates/ (run on the owner's PC; the cloud can't reach them)
 python scripts/match_places.py [--write]   # free place_ids from NYC Eats' published data (same building, ZIP, name >= 0.80)
 python scripts/recheck.py --accept ID ...  # owner has checked this Proof page: store it, Checked On = today
 python scripts/build_rankings.py           # -> data/rankings.json from local checkouts of Omakase, NYC Eats, NYC Restaurant Week (free)
@@ -62,7 +63,7 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 
 ## Before you finish any task
 
-1. `python -m pytest -q` -> `102 passed` (more if you added tests).
+1. `python -m pytest -q` -> `106 passed` (more if you added tests).
 2. `python scripts/build.py` -> exits 0. Read the counts. Out of season, expect `no Restaurant Week season running: 1`.
 3. `git diff --stat` -> only intended files, plus `docs/data.json`, `docs/links.json` and `data/recheck_list.md`.
 
