@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:15:41+00:00",
+ "generated_at": "2026-12-08T20:16:46+00:00",
  "today": "2026-12-08",
  "caps": {
   "lunch": 45,
@@ -2190,6 +2190,48 @@
    "place_id": "ChIJU6NNZcBZwokRwDFLapDiSDs"
   },
   {
+   "id": "carib-soul-bk-hh",
+   "restaurant": "Carib-Soul BK",
+   "address": "662 Washington Ave, Brooklyn, NY 11238",
+   "days": [
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "18:00",
+   "end": "20:00",
+   "where": "",
+   "cheapest": 5,
+   "cheapest_drink": 5,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Beer and wine",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Punches, cocktails and bites",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Prospect Heights",
+   "proof_url": "https://caribsoulbkny.com/events/happy-hour-menu/",
+   "checked_on": "2026-12-08",
+   "notes": "Also 5–6 PM: one hour of open bar with any appetizer bought at full price.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.38",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJQf-K2qZbwokRDcKVp-mM5Ig"
+    }
+   ],
+   "place_id": "ChIJQf-K2qZbwokRDcKVp-mM5Ig"
+  },
+  {
    "id": "clover-club-hh",
    "restaurant": "Clover Club",
    "address": "210 Smith St, Brooklyn, NY 11201",
@@ -3828,6 +3870,45 @@
    "place_id": "ChIJ8WoPpbFbwokRIzqmB9MYQm4"
   },
   {
+   "id": "black-forest-smith-st-hh",
+   "restaurant": "Black Forest Brooklyn",
+   "address": "181 Smith St, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": null,
+   "end": "18:00",
+   "where": "",
+   "cheapest": 6,
+   "cheapest_drink": 6,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Half liter of HB Original or Dunkel",
+     "price": 6,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Downtown Brooklyn-DUMBO-Boerum Hill",
+   "proof_url": "https://www.blackforestbrooklyn.com/",
+   "checked_on": "2026-12-08",
+   "notes": "Weekdays until 6 PM, except holidays. The site states this for Black Forest Brooklyn as a whole.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.42",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJV2vKuVFawokRhpb9MS8Dljg"
+    }
+   ],
+   "place_id": "ChIJV2vKuVFawokRhpb9MS8Dljg"
+  },
+  {
    "id": "cafe-maud-east-village-hh",
    "restaurant": "Café Maud",
    "address": "132 2nd Ave, New York, NY 10003",
@@ -4935,6 +5016,61 @@
    "place_id": "ChIJybOUCJlZwokRxiXBjbhX-iA"
   },
   {
+   "id": "table-87-atlantic-hh",
+   "restaurant": "Table 87",
+   "address": "87 Atlantic Ave, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "cheapest": 6,
+   "cheapest_drink": 6,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "House beer",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "House wines",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Brooklyn Heights",
+   "proof_url": "https://www.table87.com/brooklyn-heights-menu/",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "Omakase",
+     "key": "pizza",
+     "label": "Pizza list #396 of 877",
+     "url": "https://kejjeh.github.io/omakase/pizza/#place=ChIJN0LWs0VawokRlblPt3vRdBU"
+    },
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.41",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJN0LWs0VawokRlblPt3vRdBU"
+    }
+   ],
+   "place_id": "ChIJN0LWs0VawokRlblPt3vRdBU"
+  },
+  {
    "id": "the-rutherford-hh",
    "restaurant": "The Rutherford",
    "address": "W 33rd St, New York, NY 10119",
@@ -5973,6 +6109,96 @@
     }
    ],
    "place_id": "ChIJ8-Y8XgBZwokRoUtBlS4Vse4"
+  },
+  {
+   "id": "xochitl-boerum-hill-hh",
+   "restaurant": "Xochitl Taqueria",
+   "address": "176 Smith St, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "cheapest": 7,
+   "cheapest_drink": 7,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Margaritas",
+     "price": 7,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Downtown Brooklyn-DUMBO-Boerum Hill",
+   "proof_url": "https://www.xochitlnyc.com/menu-boerumhill",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.50",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJMaQBUh5bwokRd9F4CxLCQt0"
+    }
+   ],
+   "place_id": "ChIJMaQBUh5bwokRd9F4CxLCQt0"
+  },
+  {
+   "id": "belli-hh",
+   "restaurant": "Belli Ristorante & Bar",
+   "address": "860 Fulton St, Brooklyn, NY 11238",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "17:00",
+   "end": "18:30",
+   "where": "",
+   "cheapest": 8,
+   "cheapest_drink": 8,
+   "cheapest_food": 8,
+   "offers": [
+    {
+     "item": "Bar bites",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Beer and wine",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Clinton Hill",
+   "proof_url": "https://www.bellibrooklyn.com/home",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.58",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJnf_8xaRbwokRN3PJjLF565w"
+    }
+   ],
+   "place_id": "ChIJnf_8xaRbwokRN3PJjLF565w"
   },
   {
    "id": "bueno-hh",
