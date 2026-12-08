@@ -6519,7 +6519,8 @@
    "lat": 40.68327,
    "lng": -73.96654199999999,
    "google_name": "Belli Ristorante & Bar",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "bb1e5ffca5e80bc6"
   },
   {
    "id": "xochitl-boerum-hill-hh",
@@ -6551,7 +6552,8 @@
    "lat": 40.685738,
    "lng": -73.9913475,
    "google_name": "Xochitl Taqueria",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "babe6cbbfc670624"
   },
   {
    "id": "black-forest-smith-st-hh",
@@ -6583,7 +6585,8 @@
    "lat": 40.6856255,
    "lng": -73.990996,
    "google_name": "Black Forest Brooklyn - Smith Street",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "683a3edcc9d34ff8"
   },
   {
    "id": "table-87-atlantic-hh",
@@ -6625,7 +6628,8 @@
    "lat": 40.6913317,
    "lng": -73.9973037,
    "google_name": "Table 87",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "38b134c82d77e88a"
   },
   {
    "id": "carib-soul-bk-hh",
@@ -6660,7 +6664,8 @@
    "lat": 40.6783212,
    "lng": -73.9641432,
    "google_name": "Carib-Soul BK",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "dd703c5f48b10b4d"
   }
  ]
 }
