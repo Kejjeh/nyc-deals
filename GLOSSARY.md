@@ -28,10 +28,24 @@ _Avoid_: Hours, schedule
 A Deal from the NYC Restaurant Week program, taken from the nyc-restaurants export and valid only during its season. It must pass the same Deal Cap as any other Set Menu.
 _Avoid_: RW menu (in prose)
 
+## Happy Hours
+
+**Happy Hour**:
+A recurring window (days, start and end time) in which a restaurant or bar sells listed drinks or food for less. Listed on the site when at least one of its Offers is at or under the Happy Hour Cap. It is not a Set Menu and never a Deal; it shares the Deal's rules for Proof, Recheck, Checked On and Stale.
+_Avoid_: Special, drink deal, aperitivo (except as the restaurant's own name for it)
+
+**Offer**:
+One item on a Happy Hour with its happy hour price: a drink or a food.
+_Avoid_: Special, deal
+
+**Happy Hour Cap**:
+$10, before tax and tip: a Happy Hour is listed when at least one Offer costs no more. Owner decision, 2026-12-08.
+_Avoid_: Price limit, threshold
+
 ## Evidence and freshness
 
 **Proof**:
-The restaurant's own page (its menu or website) showing the Deal, with the date it was seen.
+The restaurant's own page (its menu or website) showing the Deal or Happy Hour, with the date it was seen.
 _Avoid_: Source (when a roundup is meant)
 
 **Discovery Source**:
@@ -39,7 +53,7 @@ A roundup or list (Eater, The Infatuation, and so on) used only to find candidat
 _Avoid_: Proof, citation
 
 **Recheck**:
-A fresh fetch of a Deal's Proof page. If the page is unchanged, that confirms the Deal; if it changed or won't load, the Deal goes on the Recheck List.
+A fresh fetch of a Deal's or Happy Hour's Proof page. If the page is unchanged, that confirms the Deal; if it changed or won't load, the Deal goes on the Recheck List.
 _Avoid_: Refresh, scrape
 
 **Checked On**:

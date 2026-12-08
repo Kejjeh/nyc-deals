@@ -19,6 +19,10 @@ NYC_EATS_URL = "https://kejjeh.github.io/nyc-eats/#place={pid}"
 AWARDS_URL = "https://kejjeh.github.io/nyc-restaurants/#place={pid}"
 
 
+# The display name of each Omakase list; a list missing here is capitalized.
+OMAKASE_LIST_NAMES = {"dimsum": "Dim sum"}
+
+
 def omakase_badges(rows: list[dict], ratings_cache: dict, list_name: str) -> tuple[dict, dict]:
     """One Omakase cuisine list: rank by composite rating; only trusted Google matches carry a place_id."""
     ranked = sorted((r for r in rows if r.get("composite_rating") is not None),
@@ -33,7 +37,7 @@ def omakase_badges(rows: list[dict], ratings_cache: dict, list_name: str) -> tup
         if not pid:
             report["no place_id"] += 1
             continue
-        badges[pid] = {"site": "Omakase", "key": list_name, "label": f"{list_name.capitalize()} list #{i} of {n}",
+        badges[pid] = {"site": "Omakase", "key": list_name, "label": f"{OMAKASE_LIST_NAMES.get(list_name, list_name.capitalize())} list #{i} of {n}",
                        "url": OMAKASE_URL.format(list=list_name, pid=pid)}
         report["badges"] += 1
     return badges, dict(report)

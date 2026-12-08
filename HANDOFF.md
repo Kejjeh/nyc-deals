@@ -13,6 +13,14 @@ Built from the design session of 2026-11-21/22 (decisions in `GLOSSARY.md` and `
 
 Not yet on GitHub: no remote, no Pages, and the weekly Action has never run.
 
+## Happy Hours (2026-12-08)
+
+Added as a second category (ADR 0004). 17 rows for 13 restaurants are in `data/happy_hours.json`, each checked by Claude against the restaurant's own page on 2026-12-08 (WebFetch; the cloud network can't fetch those pages directly, so no Proof fingerprint is stored yet). 13 have place_ids from NYC Eats via `match_places.py`; Mezze on the River, Beckett's (2 rows) and Conwell Coffee & Cocktail Hall need the billed `lookup_places.py --spend` (3 lookups, about $0.10), with the owner's OK.
+
+Checked and left out: Maison Premiere (its site says the oyster happy hour is not offered), The Lions Bar and Golden HOF (happy hour only as an image), La Nacional (PDF prices can't be matched to items), Paris Cafe (no days), Felice and Fresh Salt (no prices), Mad Dog & Beans (page doesn't say which of its two locations).
+
+Next: the owner opens each proof_url and runs `python scripts/recheck.py --accept <ids>` (until then the weekly Recheck lists them as "no baseline"). Run `research/Happy_Hours_Research_Prompt.md` monthly for more.
+
 ## Next, in order
 
 1. **Owner:** create the public repo `Kejjeh/nyc-deals`, push, and turn on Pages from `main` / `docs`.
