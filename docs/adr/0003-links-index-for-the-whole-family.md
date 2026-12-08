@@ -19,3 +19,7 @@ ADR 0002 built the only join across the owner's sites: `data/rankings.json`, eve
 
 - The index is as fresh as the last `build_rankings.py` (local checkouts) and the weekly `build.py`. Deals in it refresh weekly; Rankings only when `build_rankings.py` is re-run.
 - The roster and the Omakase lists need the place_id in their own published data to show badges and to open `#place=` links. Those are changes in those repos.
+
+## Amendment, 2026-12-08: more indexes in the same shape
+
+A site that publishes its own index as `{site: {name, url}, places: {place_id: {label}}}` joins by one entry in `EXTRA` in `docs/family.js`. `loadLinks()` fetches `links.json` and every `EXTRA` index in parallel and merges each as one more site key, so each site's own badge code is unchanged. One that cannot be loaded is left out. The first is `grade`, the health inspection grade from Kejjeh/nyc-health-grades (`/nyc-health-grades/grades.json`). This page shows those badges next to a Deal's Rankings.
