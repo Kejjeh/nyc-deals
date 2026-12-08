@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:13:03+00:00",
+ "generated_at": "2026-12-08T20:15:41+00:00",
  "today": "2026-12-08",
  "caps": {
   "lunch": 45,
@@ -1725,13 +1725,13 @@
      "kind": "drink"
     }
    ],
-   "borough": null,
-   "neighborhood": null,
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.beckettsny.com/menu/",
    "checked_on": "2026-12-07",
    "notes": "Draft excludes Guinness and Asahi.",
    "rankings": [],
-   "place_id": null
+   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4"
   },
   {
    "id": "chavelas-hh",
@@ -4968,13 +4968,20 @@
      "kind": "drink"
     }
    ],
-   "borough": null,
-   "neighborhood": null,
+   "borough": "Manhattan",
+   "neighborhood": "Midtown South-Flatiron-Union Square",
    "proof_url": "https://www.therutherfordnyc.com/menu",
    "checked_on": "2026-12-07",
    "notes": "",
-   "rankings": [],
-   "place_id": null
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.50",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ_SRPqI1ZwokRcBVTMGsnBLE"
+    }
+   ],
+   "place_id": "ChIJ_SRPqI1ZwokRcBVTMGsnBLE"
   },
   {
    "id": "toast-125-hh",
@@ -5266,13 +5273,13 @@
      "kind": "drink"
     }
    ],
-   "borough": null,
-   "neighborhood": null,
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.beckettsny.com/menu/",
    "checked_on": "2026-12-07",
    "notes": "Surfside Happy Hour, all day.",
    "rankings": [],
-   "place_id": null
+   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4"
   },
   {
    "id": "bierhaus-nyc-hh",

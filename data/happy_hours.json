@@ -464,7 +464,12 @@
    "checked_on": "2026-12-07",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
    "notes": "Draft excludes Guinness and Asahi.",
-   "proof_hash": "0c07b4605c266478"
+   "proof_hash": "0c07b4605c266478",
+   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4",
+   "lat": 40.7041262,
+   "lng": -74.01034229999999,
+   "google_name": "Beckett's Sports Bar",
+   "place_match": "trusted (1.00, 2026-12-08)"
   },
   {
    "id": "becketts-surfside-hh",
@@ -494,7 +499,12 @@
    "checked_on": "2026-12-07",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
    "notes": "Surfside Happy Hour, all day.",
-   "proof_hash": "0c07b4605c266478"
+   "proof_hash": "0c07b4605c266478",
+   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4",
+   "lat": 40.7041262,
+   "lng": -74.01034229999999,
+   "google_name": "Beckett's Sports Bar",
+   "place_match": "trusted (1.00, 2026-12-08)"
   },
   {
    "id": "mezcali-hh",
@@ -2996,7 +3006,12 @@
    "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
-   "proof_hash": "5aa5b709a31dd57c"
+   "proof_hash": "5aa5b709a31dd57c",
+   "place_id": "ChIJ_SRPqI1ZwokRcBVTMGsnBLE",
+   "lat": 40.7514713,
+   "lng": -73.99346349999999,
+   "google_name": "The Rutherford",
+   "place_match": "trusted (1.00, 2026-12-08)"
   },
   {
    "id": "the-clam-hh",
