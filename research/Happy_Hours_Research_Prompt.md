@@ -8,7 +8,7 @@ Find restaurants and bars in New York City (all five boroughs) that currently ru
 
 **What counts**
 - The happy hour is on the restaurant's **own** website or menu (a page, or a PDF it links to), as text. Roundups (Eater, The Infatuation, Time Out, Downtown Alliance, OpenTable, amNY, InsideHook, Yelp, Google) may lead you to it, but the restaurant's own page is the only Proof. Skip one shown only as an image or only on Instagram.
-- It states its days and times, and at least one item with a happy hour price. The site lists it when at least one item costs **$10 or less**; report every one you find anyway.
+- It states its days and times, and at least one item with a happy hour price. The site lists every one with prices and filters by the cheapest item, opening on $10 or less.
 - Roundups go stale: check that the restaurant's own page still shows it. Some say "not currently offered".
 
 **Report, for each one** (one row per window: weekday and Friday hours are two rows)

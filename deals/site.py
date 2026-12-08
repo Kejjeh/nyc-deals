@@ -10,7 +10,7 @@ from datetime import date, datetime, timezone
 
 from deals import geo
 from deals.freshness import STALE_AFTER_DAYS, effective_checked_on, is_stale
-from deals.happy_hour import HAPPY_HOUR_CAP, HappyHour, happy_hour_verdict
+from deals.happy_hour import HAPPY_HOUR_DEFAULT_MAX, HAPPY_HOUR_PRICE_STEPS, HappyHour, happy_hour_verdict
 from deals.model import DEAL_CAPS, SetMenu, deal_verdict
 from deals.rankings import attach
 
@@ -92,7 +92,7 @@ def build_site(menus: list[SetMenu], checks: dict, rankings_index: dict, today: 
         "today": today.isoformat(),
         "caps": DEAL_CAPS,
         "stale_after_days": STALE_AFTER_DAYS,
-        "happy_hour_cap": HAPPY_HOUR_CAP,
+        "happy_hour_prices": {"steps": list(HAPPY_HOUR_PRICE_STEPS), "default": HAPPY_HOUR_DEFAULT_MAX},
         "deals": deals,
         "happy_hours": hours,
     }

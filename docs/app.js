@@ -116,7 +116,8 @@ export function inWindow(h, day, time) {
 }
 
 /** Does a Happy Hour pass the filters? Day may be "any", "today", "now" or a day code. A meal filter
- * (lunch, dinner, brunch) is about Set Menus, so it hides Happy Hours. */
+ * (lunch, dinner, brunch) is about Set Menus, so it hides Happy Hours. `hhMax` tests the cheapest Offer;
+ * the Set Menu price filter (`maxPrice`) does not apply here. */
 export function matchesHappyHour(h, f, now) {
   if (f.kind === "deals") return false;
   if (f.meal !== "any") return false;
@@ -126,7 +127,7 @@ export function matchesHappyHour(h, f, now) {
     if (day !== "any" && !h.days.includes(day)) return false;
   }
   if (f.borough !== "any" && h.borough !== f.borough) return false;
-  if (f.maxPrice != null && h.cheapest > f.maxPrice) return false;
+  if (f.hhMax != null && h.cheapest > f.hhMax) return false;
   return true;
 }
 
@@ -138,7 +139,7 @@ export function offersLine(h) {
 // ---------------------------------------------------------------- browser only
 if (typeof document !== "undefined") {
   const $ = (id) => document.getElementById(id);
-  const state = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, data: null, place: null, family: null };
+  const state = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, hhMax: 10, data: null, place: null, family: null };
   // A link from another of the owner's sites opens one restaurant: #place=<place_id> (family.js).
   const readPlace = () => { state.place = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null; };
   const fmtDate = (s) => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
@@ -253,10 +254,13 @@ if (typeof document !== "undefined") {
       return;
     }
     const caps = state.data.caps;
-    $("rule").textContent = `A Deal is a fixed-price menu of two or more courses at or under ${money(caps.lunch)} for lunch or ${money(caps.dinner)} for dinner, before tax and tip, counting any supplement you can't avoid. Every Deal links to the restaurant's own menu and drops off if nobody has confirmed it in ${state.data.stale_after_days} days. A Happy Hour is listed when something on it costs ${money(state.data.happy_hour_cap)} or less, with the same check.`;
+    $("rule").textContent = `A Deal is a fixed-price menu of two or more courses at or under ${money(caps.lunch)} for lunch or ${money(caps.dinner)} for dinner, before tax and tip, counting any supplement you can't avoid. Every Deal links to the restaurant's own menu and drops off if nobody has confirmed it in ${state.data.stale_after_days} days. Happy hours are checked the same way; the list opens on those with something at ${money(state.data.happy_hour_prices.default)} or less.`;
     $("updated").textContent = `Updated ${fmtDate(state.data.today)}`;
     const sel = $("borough");
     for (const b of boroughs(state.data.deals, state.data.happy_hours)) sel.append(new Option(b, b));
+    state.hhMax = state.data.happy_hour_prices.default;
+    $("hhmax").value = String(state.hhMax);
+    $("hhmax").addEventListener("change", (e) => { state.hhMax = e.target.value === "any" ? null : Number(e.target.value); render(); });
     $("kind").addEventListener("change", (e) => { state.kind = e.target.value; render(); });
     $("meal").addEventListener("change", (e) => { state.meal = e.target.value; render(); });
     $("day").addEventListener("change", (e) => { state.day = e.target.value; render(); });

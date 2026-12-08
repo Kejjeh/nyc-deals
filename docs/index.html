@@ -82,8 +82,11 @@ footer a { color: var(--ink-2); }
     <label>Borough
       <select id="borough"><option value="any">All boroughs</option></select>
     </label>
-    <label>Price
-      <select id="max"><option value="any">Any price</option><option value="10">Up to $10</option><option value="30">Up to $30</option><option value="45">Up to $45</option><option value="60">Up to $60</option></select>
+    <label>Set menu price
+      <select id="max"><option value="any">Any price</option><option value="30">Up to $30</option><option value="45">Up to $45</option><option value="60">Up to $60</option></select>
+    </label>
+    <label>Happy hour price
+      <select id="hhmax"><option value="10" selected>Something $10 or less</option><option value="15">Something $15 or less</option><option value="20">Something $20 or less</option><option value="25">Something $25 or less</option><option value="any">Any ($25+)</option></select>
     </label>
   </section>
 
@@ -96,7 +99,7 @@ footer a { color: var(--ink-2); }
   <p class="empty" id="empty" hidden>No confirmed Deals or Happy Hours right now. New ones are added after each is checked against the restaurant's own page, and Restaurant Week Deals appear while the program runs.</p>
 
   <footer>
-    <p>Set menus are sorted by price per course; Restaurant Week menus, whose course counts aren't published, come after by price. Happy hours are sorted by their cheapest item, and "Happy hour now" counts one whose opening or closing time isn't published as on, if the place is open. Badges are rankings from <a href="https://kejjeh.github.io/omakase/">The Restaurant Report</a>, <a href="https://kejjeh.github.io/nyc-eats/">NYC Eats</a> and <a href="https://kejjeh.github.io/nyc-restaurants/">the NYC award roster</a>, shown side by side and never combined. Every site of the family, by neighborhood: <a href="https://kejjeh.github.io/nyc-food/">NYC Food</a>. <span id="updated"></span></p>
+    <p>Set menus are sorted by price per course; Restaurant Week menus, whose course counts aren't published, come after by price. Happy hours are sorted by their cheapest item, and the happy hour price filter is about that cheapest item; and "Happy hour now" counts one whose opening or closing time isn't published as on, if the place is open. Badges are rankings from <a href="https://kejjeh.github.io/omakase/">The Restaurant Report</a>, <a href="https://kejjeh.github.io/nyc-eats/">NYC Eats</a> and <a href="https://kejjeh.github.io/nyc-restaurants/">the NYC award roster</a>, shown side by side and never combined. Every site of the family, by neighborhood: <a href="https://kejjeh.github.io/nyc-food/">NYC Food</a>. <span id="updated"></span></p>
   </footer>
 </div>
 <script src="family.js?v=4"></script>

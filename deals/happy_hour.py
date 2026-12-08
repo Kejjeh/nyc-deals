@@ -1,8 +1,9 @@
 """Happy Hours, the second kind of listing (GLOSSARY.md, ADR 0004).
 
 A Happy Hour is a recurring window (days, and a start and end time) in which a
-restaurant or bar sells listed drinks or food for less. It is listed when at least
-one of its Offers costs no more than the Happy Hour Cap. Like a Deal, it is shown
+restaurant or bar sells listed drinks or food for less. There is no price cap:
+every one with a published price is listed (owner decision, 2026-12-08, replacing a
+$10 cap the same day); the page filters by its cheapest Offer. Like a Deal, it is shown
 only with Proof on the restaurant's own page, and drops off when nobody has
 confirmed it for 30 days: the same Recheck, Checked On and Stale rules.
 
@@ -19,7 +20,10 @@ from pathlib import Path
 
 from deals.model import DAYS, _iso, _number, check_proof_url
 
-HAPPY_HOUR_CAP = 10  # dollars, before tax and tip: at least one Offer at or under it. See ADR 0004.
+# The page's happy hour price filter, by cheapest Offer: "Up to $10" ... "Up to $25", then any.
+# It opens on $10 so the list still reads as cheap (owner decision, 2026-12-08; ADR 0004).
+HAPPY_HOUR_PRICE_STEPS = (10, 15, 20, 25)
+HAPPY_HOUR_DEFAULT_MAX = 10
 KINDS = ("drink", "food")
 
 
@@ -64,9 +68,10 @@ class HappyHour:
 
 
 def happy_hour_verdict(h: HappyHour) -> tuple[bool, str]:
-    """(is it listed, why). The reason is shown in the build log for every one left out."""
-    if h.cheapest > HAPPY_HOUR_CAP:
-        return False, f"nothing at or under the ${HAPPY_HOUR_CAP} Happy Hour Cap (cheapest ${h.cheapest:g})"
+    """(is it listed, why). Every well-formed Happy Hour has a priced Offer (validate), and
+    there is no price cap, so each is listed; the build still counts any left out by reason."""
+    if not h.offers:
+        return False, "no priced Offer"
     return True, "Happy Hour"
 
 

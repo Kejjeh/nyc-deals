@@ -1,12 +1,20 @@
 {
- "generated_at": "2026-12-08T03:15:32+00:00",
+ "generated_at": "2026-12-08T03:30:55+00:00",
  "today": "2026-12-08",
  "caps": {
   "lunch": 45,
   "dinner": 75
  },
  "stale_after_days": 30,
- "happy_hour_cap": 10,
+ "happy_hour_prices": {
+  "steps": [
+   10,
+   15,
+   20,
+   25
+  ],
+  "default": 10
+ },
  "deals": [],
  "happy_hours": [
   {
@@ -467,6 +475,103 @@
    "proof_url": "https://www.beckettsny.com/menu/",
    "checked_on": "2026-12-08",
    "notes": "Draft excludes Guinness and Asahi.",
+   "rankings": [],
+   "place_id": null
+  },
+  {
+   "id": "royal-fusion-hh",
+   "restaurant": "Royal Fusion",
+   "address": "3168 E Tremont Ave, Bronx, NY 10461",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "12:00",
+   "end": "20:00",
+   "where": "",
+   "cheapest": 4,
+   "cheapest_drink": 4,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Draft beer",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "Margarita",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Mojito, rum punch or sangria",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Bronx",
+   "neighborhood": "Throgs Neck-Schuylerville",
+   "proof_url": "https://royalfusionnyc.com/",
+   "checked_on": "2026-12-08",
+   "notes": "Bites from $6.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.34",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJQyZvJMeLwokRdAS7RdX3sKQ"
+    }
+   ],
+   "place_id": "ChIJQyZvJMeLwokRdAS7RdX3sKQ"
+  },
+  {
+   "id": "suyo-gastrofusion-hh",
+   "restaurant": "Suyo Gastrofusion",
+   "address": "1401 Plaza Dr, Bronx, NY 10452",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "15:00",
+   "end": "19:00",
+   "where": "",
+   "cheapest": 4,
+   "cheapest_drink": 4,
+   "cheapest_food": 6,
+   "offers": [
+    {
+     "item": "Bottled beer",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "Shots: tequila, whiskey, white rum or espresso vodka",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "French fries",
+     "price": 6,
+     "kind": "food"
+    },
+    {
+     "item": "House wine or sangria",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "borough": null,
+   "neighborhood": null,
+   "proof_url": "https://suyonyc.com/bar-menu",
+   "checked_on": "2026-12-08",
+   "notes": "$2 off all draft beers.",
    "rankings": [],
    "place_id": null
   },
@@ -944,6 +1049,55 @@
     }
    ],
    "place_id": "ChIJ7ek7qdRbwokRt3sVsitU9r4"
+  },
+  {
+   "id": "bronx-alehouse-hh",
+   "restaurant": "Bronx Alehouse",
+   "address": "216 W 238th St, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "11:00",
+   "end": "19:00",
+   "where": "",
+   "cheapest": 10,
+   "cheapest_drink": null,
+   "cheapest_food": 10,
+   "offers": [
+    {
+     "item": "BX Quarter Pounder burger with fries",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Fish strips and fries",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Wings and mac",
+     "price": 10,
+     "kind": "food"
+    }
+   ],
+   "borough": "Bronx",
+   "neighborhood": "Kingsbridge-Marble Hill",
+   "proof_url": "https://www.bronxalehouse.com/happy-hour-menu",
+   "checked_on": "2026-12-08",
+   "notes": "$2 off well drinks, draft beer and wine. 20% gratuity added for parties of 6 or more.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.50",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ55NROaPzwokRN3XI3TLJty4"
+    }
+   ],
+   "place_id": "ChIJ55NROaPzwokRN3XI3TLJty4"
   },
   {
    "id": "ms-alice-hh",

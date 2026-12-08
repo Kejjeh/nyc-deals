@@ -31,16 +31,16 @@ _Avoid_: RW menu (in prose)
 ## Happy Hours
 
 **Happy Hour**:
-A recurring window (days, start and end time) in which a restaurant or bar sells listed drinks or food for less. Listed on the site when at least one of its Offers is at or under the Happy Hour Cap. It is not a Set Menu and never a Deal; it shares the Deal's rules for Proof, Recheck, Checked On and Stale.
+A recurring window (days, start and end time) in which a restaurant or bar sells listed drinks or food for less. Listed on the site when it has at least one published price; there is no cap. It is not a Set Menu and never a Deal; it shares the Deal's rules for Proof, Recheck, Checked On and Stale.
 _Avoid_: Special, drink deal, aperitivo (except as the restaurant's own name for it)
 
 **Offer**:
 One item on a Happy Hour with its happy hour price: a drink or a food.
 _Avoid_: Special, deal
 
-**Happy Hour Cap**:
-$10, before tax and tip: a Happy Hour is listed when at least one Offer costs no more. Owner decision, 2026-12-08.
-_Avoid_: Price limit, threshold
+**Cheapest Offer**:
+A Happy Hour's lowest Offer price. The page sorts and filters Happy Hours by it ($10, $15, $20, $25 or less, or any), opening on $10. Owner decision, 2026-12-08; it replaced a $10 Happy Hour Cap.
+_Avoid_: Happy Hour Cap (retired), price
 
 ## Evidence and freshness
 
