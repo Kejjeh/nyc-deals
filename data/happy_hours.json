@@ -396,7 +396,7 @@
   },
   {
    "id": "becketts-hh",
-   "restaurant": "Beckett's",
+   "restaurant": "Beckett's Sports Bar",
    "address": "81 Pearl St, New York, NY 10004",
    "days": [
     "tue",
@@ -464,12 +464,16 @@
    "checked_on": "2026-12-07",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
    "notes": "Draft excludes Guinness and Asahi.",
-   "place_match": "untrusted: Google says \"Beckett's Sports Bar\" (0.62, 2026-12-07)",
-   "proof_hash": "0c07b4605c266478"
+   "proof_hash": "0c07b4605c266478",
+   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4",
+   "lat": 40.7041262,
+   "lng": -74.01034229999999,
+   "google_name": "Beckett's Sports Bar",
+   "place_match": "trusted (1.00, 2026-12-08)"
   },
   {
    "id": "becketts-surfside-hh",
-   "restaurant": "Beckett's",
+   "restaurant": "Beckett's Sports Bar",
    "address": "81 Pearl St, New York, NY 10004",
    "days": [
     "mon",
@@ -495,8 +499,12 @@
    "checked_on": "2026-12-07",
    "discovered_via": "https://downtownny.com/news/cheap-happy-hours-food-downtown-nyc/",
    "notes": "Surfside Happy Hour, all day.",
-   "place_match": "untrusted: Google says \"Beckett's Sports Bar\" (0.62, 2026-12-07)",
-   "proof_hash": "0c07b4605c266478"
+   "proof_hash": "0c07b4605c266478",
+   "place_id": "ChIJ3blcJRRawokRex4mbeb9Ix4",
+   "lat": 40.7041262,
+   "lng": -74.01034229999999,
+   "google_name": "Beckett's Sports Bar",
+   "place_match": "trusted (1.00, 2026-12-08)"
   },
   {
    "id": "mezcali-hh",
@@ -2998,7 +3006,12 @@
    "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
-   "proof_hash": "5aa5b709a31dd57c"
+   "proof_hash": "5aa5b709a31dd57c",
+   "place_id": "ChIJ_SRPqI1ZwokRcBVTMGsnBLE",
+   "lat": 40.7514713,
+   "lng": -73.99346349999999,
+   "google_name": "The Rutherford",
+   "place_match": "trusted (1.00, 2026-12-08)"
   },
   {
    "id": "the-clam-hh",
@@ -5787,7 +5800,12 @@
    "checked_on": "2026-12-08",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
-   "proof_hash": "ab562999d096c91b"
+   "proof_hash": "ab562999d096c91b",
+   "place_id": "ChIJq6rqPh_0wokRYx9DPUPrCJs",
+   "lat": 40.8475308,
+   "lng": -73.93146349999999,
+   "google_name": "Radio Restaurant",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
   },
   {
    "id": "arte-cafe-hh",
@@ -6458,6 +6476,196 @@
    "google_name": "TAO Uptown",
    "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
    "proof_hash": "e15b9ccbd29718df"
+  },
+  {
+   "id": "belli-hh",
+   "restaurant": "Belli Ristorante & Bar",
+   "address": "860 Fulton St, Brooklyn, NY 11238",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "17:00",
+   "end": "18:30",
+   "where": "",
+   "offers": [
+    {
+     "item": "Bar bites",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Beer and wine",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.bellibrooklyn.com/home",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-08",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJnf_8xaRbwokRN3PJjLF565w",
+   "lat": 40.68327,
+   "lng": -73.96654199999999,
+   "google_name": "Belli Ristorante & Bar",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "bb1e5ffca5e80bc6"
+  },
+  {
+   "id": "xochitl-boerum-hill-hh",
+   "restaurant": "Xochitl Taqueria",
+   "address": "176 Smith St, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Margaritas",
+     "price": 7,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.xochitlnyc.com/menu-boerumhill",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-08",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJMaQBUh5bwokRd9F4CxLCQt0",
+   "lat": 40.685738,
+   "lng": -73.9913475,
+   "google_name": "Xochitl Taqueria",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "babe6cbbfc670624"
+  },
+  {
+   "id": "black-forest-smith-st-hh",
+   "restaurant": "Black Forest Brooklyn",
+   "address": "181 Smith St, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": null,
+   "end": "18:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Half liter of HB Original or Dunkel",
+     "price": 6,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.blackforestbrooklyn.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-08",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Weekdays until 6 PM, except holidays. The site states this for Black Forest Brooklyn as a whole.",
+   "place_id": "ChIJV2vKuVFawokRhpb9MS8Dljg",
+   "lat": 40.6856255,
+   "lng": -73.990996,
+   "google_name": "Black Forest Brooklyn - Smith Street",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "683a3edcc9d34ff8"
+  },
+  {
+   "id": "table-87-atlantic-hh",
+   "restaurant": "Table 87",
+   "address": "87 Atlantic Ave, Brooklyn, NY 11201",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "House beer",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "House wines",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://www.table87.com/brooklyn-heights-menu/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-08",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "",
+   "place_id": "ChIJN0LWs0VawokRlblPt3vRdBU",
+   "lat": 40.6913317,
+   "lng": -73.9973037,
+   "google_name": "Table 87",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "38b134c82d77e88a"
+  },
+  {
+   "id": "carib-soul-bk-hh",
+   "restaurant": "Carib-Soul BK",
+   "address": "662 Washington Ave, Brooklyn, NY 11238",
+   "days": [
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "18:00",
+   "end": "20:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Beer and wine",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Punches, cocktails and bites",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://caribsoulbkny.com/events/happy-hour-menu/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-08",
+   "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
+   "notes": "Also 5–6 PM: one hour of open bar with any appetizer bought at full price.",
+   "place_id": "ChIJQf-K2qZbwokRDcKVp-mM5Ig",
+   "lat": 40.6783212,
+   "lng": -73.9641432,
+   "google_name": "Carib-Soul BK",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "dd703c5f48b10b4d"
   }
  ]
 }

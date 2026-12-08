@@ -56,8 +56,12 @@ def zip_from_address(address: str | None) -> str | None:
 
 
 def building_number(address: str | None) -> str | None:
-    m = re.match(r"\s*(\d+(?:-\d+)?)\b", address or "")
-    return m.group(1).replace("-", "") if m else None
+    # The street part may follow a venue prefix: "Inside Radio Hotel, 2420 Amsterdam Ave, ..."
+    for part in (address or "").split(",")[:2]:
+        m = re.match(r"\s*(\d+(?:-\d+)?)\b", part)
+        if m:
+            return m.group(1).replace("-", "")
+    return None
 
 
 def index_by_building(restaurants: list[dict]) -> dict[tuple[str, str], list[dict]]:
