@@ -36,6 +36,7 @@ _Avoid_: Special, drink deal, aperitivo (except as the restaurant's own name for
 
 **Offer**:
 One item on a Happy Hour with its happy hour price: a drink or a food.
+Its price is what one real purchase costs: with a minimum order, the minimum times the price each, written in the item ("6 oysters ($1.50 each, 6 minimum)"). Owner decision, 2026-12-08.
 _Avoid_: Special, deal
 
 **Cheapest Offer**:

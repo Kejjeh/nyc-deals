@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:17:18+00:00",
+ "generated_at": "2026-12-08T20:30:30+00:00",
  "today": "2026-12-08",
  "caps": {
   "lunch": 45,
@@ -17,124 +17,6 @@
  },
  "deals": [],
  "happy_hours": [
-  {
-   "id": "red-hook-lobster-pound-hh",
-   "restaurant": "Red Hook Lobster Pound",
-   "address": "284 Van Brunt St, Brooklyn, NY 11231",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "16:00",
-   "end": "18:00",
-   "where": "Dine-in only",
-   "cheapest": 1,
-   "cheapest_drink": 5,
-   "cheapest_food": 1,
-   "offers": [
-    {
-     "item": "Oysters, chef's selection, each",
-     "price": 1,
-     "kind": "food"
-    },
-    {
-     "item": "Gansett lager draft",
-     "price": 5,
-     "kind": "drink"
-    },
-    {
-     "item": "Rosé or Chardonnay, glass",
-     "price": 5,
-     "kind": "drink"
-    },
-    {
-     "item": "Fish tacos",
-     "price": 10,
-     "kind": "food"
-    },
-    {
-     "item": "Margarita",
-     "price": 10,
-     "kind": "drink"
-    }
-   ],
-   "borough": "Brooklyn",
-   "neighborhood": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
-   "proof_url": "https://redhooklobster.getbento.com/menus/",
-   "checked_on": "2026-12-07",
-   "notes": "Not on weekday holidays.",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.41",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJXXhKdopawokRo9I9ZkB7GP0"
-    }
-   ],
-   "place_id": "ChIJXXhKdopawokRo9I9ZkB7GP0"
-  },
-  {
-   "id": "tao-uptown-hh",
-   "restaurant": "TAO Uptown",
-   "address": "42 E 58th St, New York, NY 10022",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "17:00",
-   "end": "19:00",
-   "where": "Bar and lounge",
-   "cheapest": 1,
-   "cheapest_drink": 8,
-   "cheapest_food": 1,
-   "offers": [
-    {
-     "item": "Peking chicken wing, each (7 minimum)",
-     "price": 1,
-     "kind": "food"
-    },
-    {
-     "item": "Beer",
-     "price": 8,
-     "kind": "drink"
-    },
-    {
-     "item": "Eats",
-     "price": 9,
-     "kind": "food"
-    },
-    {
-     "item": "Wine",
-     "price": 9,
-     "kind": "drink"
-    },
-    {
-     "item": "Cocktails",
-     "price": 11,
-     "kind": "drink"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Midtown-Times Square",
-   "proof_url": "https://taogroup.com/venues/tao-uptown-new-york/lucky-hour/",
-   "checked_on": "2026-12-08",
-   "notes": "Lucky Hour.",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.21",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJh3qVsvpYwokRVtJoHuKeQ3M"
-    }
-   ],
-   "place_id": "ChIJh3qVsvpYwokRVtJoHuKeQ3M"
-  },
   {
    "id": "ten-bells-hh",
    "restaurant": "The Ten Bells",
@@ -175,281 +57,6 @@
     }
    ],
    "place_id": "ChIJv5QvLQddwokR8sH0Q-NHt5Q"
-  },
-  {
-   "id": "trinity-place-hh",
-   "restaurant": "Trinity Place",
-   "address": "115 Broadway, New York, NY 10006",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "15:00",
-   "end": "17:00",
-   "where": "",
-   "cheapest": 1.29,
-   "cheapest_drink": 9,
-   "cheapest_food": 1.29,
-   "offers": [
-    {
-     "item": "Tandoori chicken skewer, each (4 minimum)",
-     "price": 1.29,
-     "kind": "food"
-    },
-    {
-     "item": "Empanadas",
-     "price": 7.22,
-     "kind": "food"
-    },
-    {
-     "item": "Wine by the glass",
-     "price": 9,
-     "kind": "drink"
-    },
-    {
-     "item": "Cocktails",
-     "price": 10.31,
-     "kind": "drink"
-    },
-    {
-     "item": "Burrata",
-     "price": 12.37,
-     "kind": "food"
-    },
-    {
-     "item": "Bucket of 4 bottled beers",
-     "price": 20.62,
-     "kind": "drink"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Financial District-Battery Park City",
-   "proof_url": "https://trinityplacenyc.com/new-york-fidi-trinity-place-bar-and-restaurant-happy-hour-menu",
-   "checked_on": "2026-12-07",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.41",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ4_AAQhdawokRzbYlVLyzKlk"
-    }
-   ],
-   "place_id": "ChIJ4_AAQhdawokRzbYlVLyzKlk"
-  },
-  {
-   "id": "amelias-hh",
-   "restaurant": "Amelia's",
-   "address": "450 Park Ave S, New York, NY 10016",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "14:00",
-   "end": "18:00",
-   "where": "",
-   "cheapest": 1.5,
-   "cheapest_drink": 6,
-   "cheapest_food": 1.5,
-   "offers": [
-    {
-     "item": "Oysters, each (6 minimum)",
-     "price": 1.5,
-     "kind": "food"
-    },
-    {
-     "item": "Fries",
-     "price": 5,
-     "kind": "food"
-    },
-    {
-     "item": "Surfsides, spiked seltzers or Miller Lite",
-     "price": 6,
-     "kind": "drink"
-    },
-    {
-     "item": "Spritzes, well drinks, wines or martinis",
-     "price": 10,
-     "kind": "drink"
-    },
-    {
-     "item": "Chips and guacamole",
-     "price": 10,
-     "kind": "food"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Midtown South-Flatiron-Union Square",
-   "proof_url": "https://www.amelias.nyc/menus/",
-   "checked_on": "2026-12-07",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.60",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJl8lNGklZwokR74ZlsWi3uoY"
-    }
-   ],
-   "place_id": "ChIJl8lNGklZwokR74ZlsWi3uoY"
-  },
-  {
-   "id": "eccolo-hh",
-   "restaurant": "Eccolo",
-   "address": "315 W 48th St, New York, NY 10036",
-   "days": [
-    "sun",
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": null,
-   "end": null,
-   "where": "Bar or outside",
-   "cheapest": 1.5,
-   "cheapest_drink": 5,
-   "cheapest_food": 1.5,
-   "offers": [
-    {
-     "item": "Oysters, each (6 minimum)",
-     "price": 1.5,
-     "kind": "food"
-    },
-    {
-     "item": "Domestic beer",
-     "price": 5,
-     "kind": "drink"
-    },
-    {
-     "item": "Red or white sangria",
-     "price": 7,
-     "kind": "drink"
-    },
-    {
-     "item": "House wine",
-     "price": 7,
-     "kind": "drink"
-    },
-    {
-     "item": "Aperol spritz or mimosa",
-     "price": 8,
-     "kind": "drink"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Hell's Kitchen",
-   "proof_url": "https://eccolonyc.com/food-menu",
-   "checked_on": "2026-12-07",
-   "notes": "All day, while oysters last.",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.67",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJLw4CvMJZwokRvHDNjvd2gDM"
-    }
-   ],
-   "place_id": "ChIJLw4CvMJZwokRvHDNjvd2gDM"
-  },
-  {
-   "id": "fraunces-tavern-hh",
-   "restaurant": "Fraunces Tavern",
-   "address": "54 Pearl St, New York, NY 10004",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "16:00",
-   "end": "19:00",
-   "where": "Independence Bar and Lafayette's Hideout",
-   "cheapest": 1.5,
-   "cheapest_drink": 7,
-   "cheapest_food": 1.5,
-   "offers": [
-    {
-     "item": "Oysters, each (6 minimum)",
-     "price": 1.5,
-     "kind": "food"
-    },
-    {
-     "item": "SingleCut Nice draft, 14 oz",
-     "price": 7,
-     "kind": "drink"
-    },
-    {
-     "item": "Escorihuela 1884 Malbec",
-     "price": 12,
-     "kind": "drink"
-    },
-    {
-     "item": "Irish Mule",
-     "price": 15,
-     "kind": "drink"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Financial District-Battery Park City",
-   "proof_url": "https://frauncestavern.com/new-york-fidi-battery-park-downtown-lower-east-side-tribeca-city-hall-south-street-seaport-fraunces-tavern-menus-happy-hour",
-   "checked_on": "2026-12-07",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.50",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJn-PPbBRawokR3o5lQeBaB_w"
-    }
-   ],
-   "place_id": "ChIJn-PPbBRawokR3o5lQeBaB_w"
-  },
-  {
-   "id": "laccolade-hh",
-   "restaurant": "L'Accolade",
-   "address": "302 Bleecker St, New York, NY 10014",
-   "days": [
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "17:00",
-   "end": "19:00",
-   "where": "",
-   "cheapest": 1.5,
-   "cheapest_drink": null,
-   "cheapest_food": 1.5,
-   "offers": [
-    {
-     "item": "Oysters, each",
-     "price": 1.5,
-     "kind": "food"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "West Village",
-   "proof_url": "https://www.accolade-ny.com/btg",
-   "checked_on": "2026-12-08",
-   "notes": "Also Saturday 3–6 PM. Oysters while they last.",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.58",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ1VhVNalZwokRaEDR4BORVlE"
-    }
-   ],
-   "place_id": "ChIJ1VhVNalZwokRaEDR4BORVlE"
   },
   {
    "id": "winnie-said-hh",
@@ -1129,241 +736,6 @@
    "place_id": "ChIJSZ__agBbwokRFqNZkOBfbsk"
   },
   {
-   "id": "mermaid-inn-uws-hh",
-   "restaurant": "The Mermaid Inn",
-   "address": "335 Columbus Ave, New York, NY 10023",
-   "days": [
-    "tue",
-    "wed",
-    "thu",
-    "fri",
-    "sat",
-    "sun"
-   ],
-   "start": "16:30",
-   "end": "18:00",
-   "where": "",
-   "cheapest": 2,
-   "cheapest_drink": null,
-   "cheapest_food": 2,
-   "offers": [
-    {
-     "item": "Chef's choice oysters or littleneck clams, each (6 minimum)",
-     "price": 2,
-     "kind": "food"
-    },
-    {
-     "item": "Mini clam chowder",
-     "price": 4,
-     "kind": "food"
-    },
-    {
-     "item": "Mini fish taco, each",
-     "price": 4,
-     "kind": "food"
-    },
-    {
-     "item": "Spinach and artichoke dip",
-     "price": 9,
-     "kind": "food"
-    },
-    {
-     "item": "Grilled shrimp and avocado slider, each",
-     "price": 9,
-     "kind": "food"
-    },
-    {
-     "item": "Crispy calamari",
-     "price": 12,
-     "kind": "food"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Upper West Side (Central)",
-   "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
-   "checked_on": "2026-12-07",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.58",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJd7KhRQBZwokR7dweqs5pnec"
-    }
-   ],
-   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec"
-  },
-  {
-   "id": "mermaid-inn-uws-hh-mon",
-   "restaurant": "The Mermaid Inn",
-   "address": "335 Columbus Ave, New York, NY 10023",
-   "days": [
-    "mon"
-   ],
-   "start": null,
-   "end": null,
-   "where": "",
-   "cheapest": 2,
-   "cheapest_drink": null,
-   "cheapest_food": 2,
-   "offers": [
-    {
-     "item": "Chef's choice oysters or littleneck clams, each (6 minimum)",
-     "price": 2,
-     "kind": "food"
-    },
-    {
-     "item": "Mini clam chowder",
-     "price": 4,
-     "kind": "food"
-    },
-    {
-     "item": "Mini fish taco, each",
-     "price": 4,
-     "kind": "food"
-    },
-    {
-     "item": "Spinach and artichoke dip",
-     "price": 9,
-     "kind": "food"
-    },
-    {
-     "item": "Grilled shrimp and avocado slider, each",
-     "price": 9,
-     "kind": "food"
-    },
-    {
-     "item": "Crispy calamari",
-     "price": 12,
-     "kind": "food"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Upper West Side (Central)",
-   "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
-   "checked_on": "2026-12-07",
-   "notes": "Monday all night.",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.58",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJd7KhRQBZwokR7dweqs5pnec"
-    }
-   ],
-   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec"
-  },
-  {
-   "id": "marsanne-hh-bar",
-   "restaurant": "Marsanne",
-   "address": "233 8th Ave, New York, NY 10011",
-   "days": [
-    "sun",
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "15:30",
-   "end": "18:30",
-   "where": "Bar",
-   "cheapest": 2.5,
-   "cheapest_drink": null,
-   "cheapest_food": 2.5,
-   "offers": [
-    {
-     "item": "Oysters, each (6 minimum)",
-     "price": 2.5,
-     "kind": "food"
-    },
-    {
-     "item": "Bread",
-     "price": 5,
-     "kind": "food"
-    },
-    {
-     "item": "Olives",
-     "price": 8,
-     "kind": "food"
-    },
-    {
-     "item": "Mezze: labne, ricotta, babaganoush, hummus, spicy feta or crudité",
-     "price": 9,
-     "kind": "food"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Chelsea-Hudson Yards",
-   "proof_url": "https://www.marsannenyc.com/new-york-city-chelsea-marsanne-food-menu/",
-   "checked_on": "2026-12-08",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.86",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJvUrPybtZwokRLpRG-xjwExQ"
-    }
-   ],
-   "place_id": "ChIJvUrPybtZwokRLpRG-xjwExQ"
-  },
-  {
-   "id": "marsanne-hh-dining-room",
-   "restaurant": "Marsanne",
-   "address": "233 8th Ave, New York, NY 10011",
-   "days": [
-    "sun",
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "15:30",
-   "end": "17:30",
-   "where": "Dining room",
-   "cheapest": 2.5,
-   "cheapest_drink": null,
-   "cheapest_food": 2.5,
-   "offers": [
-    {
-     "item": "Oysters, each (6 minimum)",
-     "price": 2.5,
-     "kind": "food"
-    },
-    {
-     "item": "Bread",
-     "price": 5,
-     "kind": "food"
-    },
-    {
-     "item": "Olives",
-     "price": 8,
-     "kind": "food"
-    },
-    {
-     "item": "Mezze: labne, ricotta, babaganoush, hummus, spicy feta or crudité",
-     "price": 9,
-     "kind": "food"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "Chelsea-Hudson Yards",
-   "proof_url": "https://www.marsannenyc.com/new-york-city-chelsea-marsanne-food-menu/",
-   "checked_on": "2026-12-08",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.86",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJvUrPybtZwokRLpRG-xjwExQ"
-    }
-   ],
-   "place_id": "ChIJvUrPybtZwokRLpRG-xjwExQ"
-  },
-  {
    "id": "mino-brasserie-hh",
    "restaurant": "Mino Brasserie",
    "address": "225 W 12th St, New York, NY 10011",
@@ -1944,6 +1316,190 @@
    "place_id": "ChIJvRXKoD70wokRgXaViMBas0Q"
   },
   {
+   "id": "mermaid-inn-uws-hh",
+   "restaurant": "The Mermaid Inn",
+   "address": "335 Columbus Ave, New York, NY 10023",
+   "days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+   ],
+   "start": "16:30",
+   "end": "18:00",
+   "where": "",
+   "cheapest": 4,
+   "cheapest_drink": null,
+   "cheapest_food": 4,
+   "offers": [
+    {
+     "item": "6 chef's choice oysters or littleneck clams ($2 each, 6 minimum)",
+     "price": 12,
+     "kind": "food"
+    },
+    {
+     "item": "Mini clam chowder",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Mini fish taco, each",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Spinach and artichoke dip",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Grilled shrimp and avocado slider, each",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Crispy calamari",
+     "price": 12,
+     "kind": "food"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Upper West Side (Central)",
+   "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
+   "checked_on": "2026-12-07",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.58",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJd7KhRQBZwokR7dweqs5pnec"
+    }
+   ],
+   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec"
+  },
+  {
+   "id": "mermaid-inn-uws-hh-mon",
+   "restaurant": "The Mermaid Inn",
+   "address": "335 Columbus Ave, New York, NY 10023",
+   "days": [
+    "mon"
+   ],
+   "start": null,
+   "end": null,
+   "where": "",
+   "cheapest": 4,
+   "cheapest_drink": null,
+   "cheapest_food": 4,
+   "offers": [
+    {
+     "item": "6 chef's choice oysters or littleneck clams ($2 each, 6 minimum)",
+     "price": 12,
+     "kind": "food"
+    },
+    {
+     "item": "Mini clam chowder",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Mini fish taco, each",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Spinach and artichoke dip",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Grilled shrimp and avocado slider, each",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Crispy calamari",
+     "price": 12,
+     "kind": "food"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Upper West Side (Central)",
+   "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
+   "checked_on": "2026-12-07",
+   "notes": "Monday all night.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.58",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJd7KhRQBZwokR7dweqs5pnec"
+    }
+   ],
+   "place_id": "ChIJd7KhRQBZwokR7dweqs5pnec"
+  },
+  {
+   "id": "amelias-hh",
+   "restaurant": "Amelia's",
+   "address": "450 Park Ave S, New York, NY 10016",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "14:00",
+   "end": "18:00",
+   "where": "",
+   "cheapest": 5,
+   "cheapest_drink": 6,
+   "cheapest_food": 5,
+   "offers": [
+    {
+     "item": "6 oysters ($1.50 each, 6 minimum)",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Fries",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Surfsides, spiked seltzers or Miller Lite",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "Spritzes, well drinks, wines or martinis",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Chips and guacamole",
+     "price": 10,
+     "kind": "food"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Midtown South-Flatiron-Union Square",
+   "proof_url": "https://www.amelias.nyc/menus/",
+   "checked_on": "2026-12-07",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.60",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJl8lNGklZwokR74ZlsWi3uoY"
+    }
+   ],
+   "place_id": "ChIJl8lNGklZwokR74ZlsWi3uoY"
+  },
+  {
    "id": "benares-tribeca-hh",
    "restaurant": "Benares",
    "address": "45 Murray St, New York, NY 10007",
@@ -2407,6 +1963,66 @@
    "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo"
   },
   {
+   "id": "eccolo-hh",
+   "restaurant": "Eccolo",
+   "address": "315 W 48th St, New York, NY 10036",
+   "days": [
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": null,
+   "end": null,
+   "where": "Bar or outside",
+   "cheapest": 5,
+   "cheapest_drink": 5,
+   "cheapest_food": 9,
+   "offers": [
+    {
+     "item": "6 oysters ($1.50 each, 6 minimum)",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Domestic beer",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Red or white sangria",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "House wine",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Aperol spritz or mimosa",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Hell's Kitchen",
+   "proof_url": "https://eccolonyc.com/food-menu",
+   "checked_on": "2026-12-07",
+   "notes": "All day, while oysters last.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.67",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJLw4CvMJZwokRvHDNjvd2gDM"
+    }
+   ],
+   "place_id": "ChIJLw4CvMJZwokRvHDNjvd2gDM"
+  },
+  {
    "id": "emmy-squared-ues-hh",
    "restaurant": "Emmy Squared Pizza",
    "address": "1426 3rd Ave, New York, NY 10028",
@@ -2795,6 +2411,116 @@
    "place_id": "ChIJt1KQKxhawokRujL-AUeoW-Y"
   },
   {
+   "id": "marsanne-hh-bar",
+   "restaurant": "Marsanne",
+   "address": "233 8th Ave, New York, NY 10011",
+   "days": [
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:30",
+   "end": "18:30",
+   "where": "Bar",
+   "cheapest": 5,
+   "cheapest_drink": null,
+   "cheapest_food": 5,
+   "offers": [
+    {
+     "item": "6 oysters ($2.50 each, 6 minimum)",
+     "price": 15,
+     "kind": "food"
+    },
+    {
+     "item": "Bread",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Olives",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Mezze: labne, ricotta, babaganoush, hummus, spicy feta or crudité",
+     "price": 9,
+     "kind": "food"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea-Hudson Yards",
+   "proof_url": "https://www.marsannenyc.com/new-york-city-chelsea-marsanne-food-menu/",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.86",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJvUrPybtZwokRLpRG-xjwExQ"
+    }
+   ],
+   "place_id": "ChIJvUrPybtZwokRLpRG-xjwExQ"
+  },
+  {
+   "id": "marsanne-hh-dining-room",
+   "restaurant": "Marsanne",
+   "address": "233 8th Ave, New York, NY 10011",
+   "days": [
+    "sun",
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:30",
+   "end": "17:30",
+   "where": "Dining room",
+   "cheapest": 5,
+   "cheapest_drink": null,
+   "cheapest_food": 5,
+   "offers": [
+    {
+     "item": "6 oysters ($2.50 each, 6 minimum)",
+     "price": 15,
+     "kind": "food"
+    },
+    {
+     "item": "Bread",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Olives",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Mezze: labne, ricotta, babaganoush, hummus, spicy feta or crudité",
+     "price": 9,
+     "kind": "food"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Chelsea-Hudson Yards",
+   "proof_url": "https://www.marsannenyc.com/new-york-city-chelsea-marsanne-food-menu/",
+   "checked_on": "2026-12-08",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.86",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJvUrPybtZwokRLpRG-xjwExQ"
+    }
+   ],
+   "place_id": "ChIJvUrPybtZwokRLpRG-xjwExQ"
+  },
+  {
    "id": "pepe-rosso-hh",
    "restaurant": "Pepe Rosso",
    "address": "168 Sullivan St #1, New York, NY 10012",
@@ -2993,6 +2719,65 @@
     }
    ],
    "place_id": "ChIJq6rqPh_0wokRYx9DPUPrCJs"
+  },
+  {
+   "id": "red-hook-lobster-pound-hh",
+   "restaurant": "Red Hook Lobster Pound",
+   "address": "284 Van Brunt St, Brooklyn, NY 11231",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "where": "Dine-in only",
+   "cheapest": 5,
+   "cheapest_drink": 5,
+   "cheapest_food": 6,
+   "offers": [
+    {
+     "item": "6 oysters, chef's selection ($1 each, 6 minimum)",
+     "price": 6,
+     "kind": "food"
+    },
+    {
+     "item": "Gansett lager draft",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Rosé or Chardonnay, glass",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Fish tacos",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Margarita",
+     "price": 10,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Brooklyn",
+   "neighborhood": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+   "proof_url": "https://redhooklobster.getbento.com/menus/",
+   "checked_on": "2026-12-07",
+   "notes": "Not on weekday holidays. Its raw bar has a 6-oyster minimum.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.41",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJXXhKdopawokRo9I9ZkB7GP0"
+    }
+   ],
+   "place_id": "ChIJXXhKdopawokRo9I9ZkB7GP0"
   },
   {
    "id": "rosas-at-park-hh",
@@ -3665,6 +3450,70 @@
     }
    ],
    "place_id": "ChIJxeHdPCVdwokRe_xaKbxRZ7U"
+  },
+  {
+   "id": "trinity-place-hh",
+   "restaurant": "Trinity Place",
+   "address": "115 Broadway, New York, NY 10006",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "15:00",
+   "end": "17:00",
+   "where": "",
+   "cheapest": 5.16,
+   "cheapest_drink": 9,
+   "cheapest_food": 5.16,
+   "offers": [
+    {
+     "item": "4 tandoori chicken skewers ($1.29 each, 4 minimum)",
+     "price": 5.16,
+     "kind": "food"
+    },
+    {
+     "item": "Empanadas",
+     "price": 7.22,
+     "kind": "food"
+    },
+    {
+     "item": "Wine by the glass",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 10.31,
+     "kind": "drink"
+    },
+    {
+     "item": "Burrata",
+     "price": 12.37,
+     "kind": "food"
+    },
+    {
+     "item": "Bucket of 4 bottled beers",
+     "price": 20.62,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://trinityplacenyc.com/new-york-fidi-trinity-place-bar-and-restaurant-happy-hour-menu",
+   "checked_on": "2026-12-07",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.41",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ4_AAQhdawokRzbYlVLyzKlk"
+    }
+   ],
+   "place_id": "ChIJ4_AAQhdawokRzbYlVLyzKlk"
   },
   {
    "id": "arco-cafe-hh",
@@ -5663,6 +5512,60 @@
    "place_id": "ChIJUSnLnRtawokRvxs34iq8GpQ"
   },
   {
+   "id": "fraunces-tavern-hh",
+   "restaurant": "Fraunces Tavern",
+   "address": "54 Pearl St, New York, NY 10004",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "16:00",
+   "end": "19:00",
+   "where": "Independence Bar and Lafayette's Hideout",
+   "cheapest": 7,
+   "cheapest_drink": 7,
+   "cheapest_food": 9,
+   "offers": [
+    {
+     "item": "6 oysters ($1.50 each, 6 minimum)",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "SingleCut Nice draft, 14 oz",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Escorihuela 1884 Malbec",
+     "price": 12,
+     "kind": "drink"
+    },
+    {
+     "item": "Irish Mule",
+     "price": 15,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Financial District-Battery Park City",
+   "proof_url": "https://frauncestavern.com/new-york-fidi-battery-park-downtown-lower-east-side-tribeca-city-hall-south-street-seaport-fraunces-tavern-menus-happy-hour",
+   "checked_on": "2026-12-07",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.50",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJn-PPbBRawokR3o5lQeBaB_w"
+    }
+   ],
+   "place_id": "ChIJn-PPbBRawokR3o5lQeBaB_w"
+  },
+  {
    "id": "leles-roman-hh",
    "restaurant": "Lele's Roman",
    "address": "252 Schermerhorn St, Brooklyn, NY 11217",
@@ -6055,6 +5958,65 @@
     }
    ],
    "place_id": "ChIJ04qK9Y1ZwokRgw_VSJz_lAY"
+  },
+  {
+   "id": "tao-uptown-hh",
+   "restaurant": "TAO Uptown",
+   "address": "42 E 58th St, New York, NY 10022",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "Bar and lounge",
+   "cheapest": 7,
+   "cheapest_drink": 8,
+   "cheapest_food": 7,
+   "offers": [
+    {
+     "item": "7 Peking chicken wings ($1 each, 7 minimum)",
+     "price": 7,
+     "kind": "food"
+    },
+    {
+     "item": "Beer",
+     "price": 8,
+     "kind": "drink"
+    },
+    {
+     "item": "Eats",
+     "price": 9,
+     "kind": "food"
+    },
+    {
+     "item": "Wine",
+     "price": 9,
+     "kind": "drink"
+    },
+    {
+     "item": "Cocktails",
+     "price": 11,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "Midtown-Times Square",
+   "proof_url": "https://taogroup.com/venues/tao-uptown-new-york/lucky-hour/",
+   "checked_on": "2026-12-08",
+   "notes": "Lucky Hour.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.21",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJh3qVsvpYwokRVtJoHuKeQ3M"
+    }
+   ],
+   "place_id": "ChIJh3qVsvpYwokRVtJoHuKeQ3M"
   },
   {
    "id": "the-bar-downstairs-hh",
@@ -6903,6 +6865,44 @@
     }
    ],
    "place_id": "ChIJhcJN3sn1wokR0cb1UfxrGvQ"
+  },
+  {
+   "id": "laccolade-hh",
+   "restaurant": "L'Accolade",
+   "address": "302 Bleecker St, New York, NY 10014",
+   "days": [
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "19:00",
+   "where": "",
+   "cheapest": 9,
+   "cheapest_drink": null,
+   "cheapest_food": 9,
+   "offers": [
+    {
+     "item": "6 oysters ($1.50 each, 6 minimum)",
+     "price": 9,
+     "kind": "food"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "West Village",
+   "proof_url": "https://www.accolade-ny.com/btg",
+   "checked_on": "2026-12-08",
+   "notes": "Also Saturday 3–6 PM. Oysters by the half dozen or dozen, while they last; $3 each without a drink.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.58",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJ1VhVNalZwokRaEDR4BORVlE"
+    }
+   ],
+   "place_id": "ChIJ1VhVNalZwokRaEDR4BORVlE"
   },
   {
    "id": "boni-and-mott-hh",
