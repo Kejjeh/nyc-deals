@@ -1087,14 +1087,15 @@
    ],
    "proof_url": "https://iliostaverna.com/happy-hour-menu/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJXZTlKgCLwokRBdRdeKb1dSw",
    "lat": 40.8441014,
    "lng": -73.8301761,
    "google_name": "Ilios Taverna",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "6df83719ca1b0dee"
   },
   {
    "id": "tin-marin-tapas-hh-mon-thu",
@@ -1133,14 +1134,15 @@
    ],
    "proof_url": "https://www.tinmarintapas.com/menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Flavored margarita or sangria +$1.",
    "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s",
    "lat": 40.887039699999995,
    "lng": -73.9068549,
    "google_name": "Tin Marín Tapas",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0b550956bc895a5e"
   },
   {
    "id": "tin-marin-tapas-hh-fri",
@@ -1176,14 +1178,15 @@
    ],
    "proof_url": "https://www.tinmarintapas.com/menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Flavored margarita or sangria +$1.",
    "place_id": "ChIJnRjrrr7zwokRc6Uo6E8DI7s",
    "lat": 40.887039699999995,
    "lng": -73.9068549,
    "google_name": "Tin Marín Tapas",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0b550956bc895a5e"
   },
   {
    "id": "flame-bronx-hh",
@@ -1223,14 +1226,15 @@
    ],
    "proof_url": "https://www.flameriverdale.com/happyhours",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Signature cocktails except the Rum-Bowl and Tokyo Mule.",
    "place_id": "ChIJPXS0R73zwokRWl5P4-BsJ7w",
    "lat": 40.8827421,
    "lng": -73.90155770000001,
    "google_name": "Flame Bronx",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "1ef042619469d381"
   },
   {
    "id": "home-bx-steak-hh",
@@ -1304,14 +1308,15 @@
    ],
    "proof_url": "https://www.homebxsteak.com/happy-hour",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w",
    "lat": 40.884724299999995,
    "lng": -73.8998893,
    "google_name": "Home BX Steak",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "3b10af00ef1328e8"
   },
   {
    "id": "home-bx-steak-hh-tue",
@@ -1382,14 +1387,15 @@
    ],
    "proof_url": "https://www.homebxsteak.com/happy-hour",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Tuesday: all day.",
    "place_id": "ChIJ4V1lvjHzwokRind0ISFkC-w",
    "lat": 40.884724299999995,
    "lng": -73.8998893,
    "google_name": "Home BX Steak",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "3b10af00ef1328e8"
   },
   {
    "id": "rosas-at-park-hh-all-day",
@@ -1436,14 +1442,15 @@
    ],
    "proof_url": "https://rosaatpark.com/bronx-bronx-rosa-s-at-park-food-menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Monday and Wednesday: all day.",
    "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q",
    "lat": 40.812850499999996,
    "lng": -73.9283126,
    "google_name": "Rosa's At Park",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ad5204d1c9e7fbfa"
   },
   {
    "id": "rosas-at-park-hh",
@@ -1491,14 +1498,15 @@
    ],
    "proof_url": "https://rosaatpark.com/bronx-bronx-rosa-s-at-park-food-menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJgfSTonj1wokRA3vK2Lzo04Q",
    "lat": 40.812850499999996,
    "lng": -73.9283126,
    "google_name": "Rosa's At Park",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ad5204d1c9e7fbfa"
   },
   {
    "id": "playoffs-sport-lounge-hh",
@@ -1538,14 +1546,15 @@
    ],
    "proof_url": "https://www.playoffsnyc.com/our-menus",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJBSmBtZfzwokRBFWXpuSb0q0",
    "lat": 40.8807045,
    "lng": -73.9026152,
    "google_name": "Playoffs Sport Lounge",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "120f378f2244f80e"
   },
   {
    "id": "kingsbridge-social-club-hh",
@@ -1585,14 +1594,15 @@
    ],
    "proof_url": "https://www.kingsbridgesocialclub.com/happy-hour",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "$2 off draft beer, wine and sangria.",
    "place_id": "ChIJL0e13bzzwokRulAKSvMY5rw",
    "lat": 40.884581,
    "lng": -73.901999,
    "google_name": "Kingsbridge Social Club",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "4d5d47f6a5d3d4d7"
   },
   {
    "id": "drips-hh",
@@ -1639,14 +1649,15 @@
    ],
    "proof_url": "https://www.dripsnyc.com/menus/happy-hour",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo",
    "lat": 40.9034664,
    "lng": -73.8509648,
    "google_name": "Drips Restaurant and Lounge",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "45331f5704cd4be6"
   },
   {
    "id": "drips-hh-fri",
@@ -1692,14 +1703,15 @@
    ],
    "proof_url": "https://www.dripsnyc.com/menus/happy-hour",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ15sUaMHzwokRjLSPxsMekxo",
    "lat": 40.9034664,
    "lng": -73.8509648,
    "google_name": "Drips Restaurant and Lounge",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "45331f5704cd4be6"
   },
   {
    "id": "metate-hh",
@@ -1744,14 +1756,15 @@
    ],
    "proof_url": "https://metateriverdalerestaurant.com/happy-hour/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJY4egG7_zwokRzfCjNkCrQAI",
    "lat": 40.886077199999995,
    "lng": -73.9100217,
    "google_name": "Metate",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "09b6e6556c075dde"
   },
   {
    "id": "greyz-bistro-hh",
@@ -1784,14 +1797,15 @@
    ],
    "proof_url": "https://www.greyzbistro.com/happy-hour",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJfbMdAOhbwokRAFMM9nVXAW8",
    "lat": 40.6712389,
    "lng": -73.9395412,
    "google_name": "Greyz Bistro",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "85241a3920d50c1c"
   },
   {
    "id": "chavelas-hh",
@@ -1830,14 +1844,15 @@
    ],
    "proof_url": "https://chavelasnyc.com/dinner/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJJ5J8yJ9bwokRjpOkpYgii5k",
    "lat": 40.6734559,
    "lng": -73.9572247,
    "google_name": "Chavela's",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ed5ff17eca497d10"
   },
   {
    "id": "fogo-de-chao-brooklyn-hh",
@@ -1871,14 +1886,15 @@
    ],
    "proof_url": "https://fogodechao.com/location/brooklyn/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "All day.",
    "place_id": "ChIJpzhgZ_ZbwokRZfnZ0DQkpVg",
    "lat": 40.6913407,
    "lng": -73.98250929999999,
    "google_name": "Fogo de Chão Brazilian Steakhouse",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "05c9081abce58a3b"
   },
   {
    "id": "tutt-heights-cafe-hh",
@@ -1918,14 +1934,15 @@
    ],
    "proof_url": "https://tutt-heights-brooklyn.cloveronline.com/menu/all",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJAQAsDTdawokRbXcJnQ55gBM",
    "lat": 40.700213,
    "lng": -73.993316,
    "google_name": "Tutt Heights Cafe",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "090def18a09ec9b5"
   },
   {
    "id": "strange-delight-hh",
@@ -1949,14 +1966,15 @@
    ],
    "proof_url": "https://www.strangedelight.nyc/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJSZ__agBbwokRFqNZkOBfbsk",
    "lat": 40.6873624,
    "lng": -73.9760048,
    "google_name": "Strange Delight",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ffc8a480b88ce4bc"
   },
   {
    "id": "velvet-room-hh",
@@ -1996,14 +2014,15 @@
    ],
    "proof_url": "https://www.velvetroombk.com/about-8",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJxeHdPCVdwokRe_xaKbxRZ7U",
    "lat": 40.6658514,
    "lng": -73.9201605,
    "google_name": "VELVET ROOM",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7a911d6ab82fa959"
   },
   {
    "id": "bijans-hh",
@@ -2033,14 +2052,15 @@
    ],
    "proof_url": "https://bijansbrooklyn.com/food-menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "$3 off cocktails.",
    "place_id": "ChIJ9dhbu01awokRdKfkixsK10w",
    "lat": 40.687971399999995,
    "lng": -73.9867095,
    "google_name": "Bijan's",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "b0877ea8fb213829"
   },
   {
    "id": "black-forest-brooklyn-hh",
@@ -2065,14 +2085,15 @@
    ],
    "proof_url": "https://www.blackforestbrooklyn.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Weekdays until 6 PM, except holidays.",
    "place_id": "ChIJ8WoPpbFbwokRIzqmB9MYQm4",
    "lat": 40.6867553,
    "lng": -73.9750998,
    "google_name": "Black Forest Brooklyn",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "683a3edcc9d34ff8"
   },
   {
    "id": "leles-roman-hh",
@@ -2099,14 +2120,15 @@
    ],
    "proof_url": "https://www.lelesroman.com/our-bar/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ__CJJwJbwokRj_bp4d16M5I",
    "lat": 40.6878762,
    "lng": -73.9838418,
    "google_name": "Lele's Roman",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "415b1146b39bbfef"
   },
   {
    "id": "arden-hh",
@@ -2168,14 +2190,15 @@
    ],
    "proof_url": "https://www.ardenbk.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJZ4ItFoVbwokRHlQHjgwVqsk",
    "lat": 40.6716888,
    "lng": -73.9577448,
    "google_name": "Arden",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "203d47790de3d2dc"
   },
   {
    "id": "hey-thai-hh",
@@ -2210,14 +2233,15 @@
    ],
    "proof_url": "https://hey-thai-nyc.com/drink-menu/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJJU3qKzRbwokRbfw1WrUWIJ4",
    "lat": 40.707359499999995,
    "lng": -74.0052138,
    "google_name": "Hey Thai",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "889cbc181ae5f2bb"
   },
   {
    "id": "hey-thai-hh-weekend",
@@ -2249,14 +2273,15 @@
    ],
    "proof_url": "https://hey-thai-nyc.com/drink-menu/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJJU3qKzRbwokRbfw1WrUWIJ4",
    "lat": 40.707359499999995,
    "lng": -74.0052138,
    "google_name": "Hey Thai",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "889cbc181ae5f2bb"
   },
   {
    "id": "song-e-napule-west-village-hh",
@@ -2293,14 +2318,15 @@
    ],
    "proof_url": "https://www.songenapule.us/west-village-menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ04qK9Y1ZwokRgw_VSJz_lAY",
    "lat": 40.727921599999995,
    "lng": -74.0014088,
    "google_name": "Song' E Napule",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "13134e296c64f108"
   },
   {
    "id": "fogo-de-chao-wtc-hh",
@@ -2334,14 +2360,15 @@
    ],
    "proof_url": "https://fogodechao.com/location/world-trade-center/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "All day.",
    "place_id": "ChIJh4dG-7JbwokRxmnHUUnscBQ",
    "lat": 40.7109156,
    "lng": -74.0116917,
    "google_name": "Fogo de Chão Brazilian Steakhouse",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "c47d20cb8811882e"
   },
   {
    "id": "mino-brasserie-hh",
@@ -2376,14 +2403,15 @@
    ],
    "proof_url": "https://minobrasserie.com/menu/happy-hour",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJh0Elkf1ZwokRrFXIVkSPvKU",
    "lat": 40.7377938,
    "lng": -74.0016243,
    "google_name": "Mino Brasserie",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "feda04105ae119f9"
   },
   {
    "id": "sempre-oggi-hh",
@@ -2410,14 +2438,15 @@
    ],
    "proof_url": "https://www.semprenyc.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ25ryEZ5ZwokRNUaYyZc52_8",
    "lat": 40.7802763,
    "lng": -73.97988939999999,
    "google_name": "Sempre Oggi",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "f4bfe655c217afc6"
   },
   {
    "id": "foursome-hh",
@@ -2447,14 +2476,15 @@
    ],
    "proof_url": "https://foursomenyc.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJpwziPABZwokRSbS8krTax2s",
    "lat": 40.7323265,
    "lng": -74.0022166,
    "google_name": "Foursome Restaurant and Bar",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "30bc2b1d5ef77948"
   },
   {
    "id": "amelias-hh",
@@ -2499,14 +2529,15 @@
    ],
    "proof_url": "https://www.amelias.nyc/menus/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJl8lNGklZwokR74ZlsWi3uoY",
    "lat": 40.744984699999996,
    "lng": -73.983182,
    "google_name": "Amelia's",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "30cc6719208718a4"
   },
   {
    "id": "la-parisienne-hh",
@@ -2536,14 +2567,15 @@
    ],
    "proof_url": "https://www.laparisiennenyc.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJt1KQKxhawokRujL-AUeoW-Y",
    "lat": 40.70959,
    "lng": -74.009362,
    "google_name": "La Parisienne",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "636d39ccd4cb2253"
   },
   {
    "id": "bobo-hh",
@@ -2575,14 +2607,15 @@
    ],
    "proof_url": "https://www.bobonyc.com/menus/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "L'Apéro.",
    "place_id": "ChIJn6dnQpRZwokRqXNiYx0ZzLw",
    "lat": 40.7344552,
    "lng": -74.0026304,
    "google_name": "Bobo",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "783c6dd049ed0d90"
   },
   {
    "id": "eccolo-hh",
@@ -2628,14 +2661,15 @@
    ],
    "proof_url": "https://eccolonyc.com/food-menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "All day, while oysters last.",
    "place_id": "ChIJLw4CvMJZwokRvHDNjvd2gDM",
    "lat": 40.7615255,
    "lng": -73.987697,
    "google_name": "Eccolo Italian Restaurant",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "61fb5f4f33ddb67d"
   },
   {
    "id": "bondi-sushi-grand-central-hh",
@@ -2660,14 +2694,15 @@
    ],
    "proof_url": "https://bondisushi.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "place_id": "ChIJO-U0bxJZwokRDWdwHFLEsj4",
    "lat": 40.7523671,
    "lng": -73.9814987,
    "google_name": "Bondi Sushi",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
   },
   {
    "id": "bondi-sushi-uws-hh",
@@ -2692,14 +2727,15 @@
    ],
    "proof_url": "https://bondisushi.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "place_id": "ChIJU6NNZcBZwokRwDFLapDiSDs",
    "lat": 40.777321199999996,
    "lng": -73.98180649999999,
    "google_name": "Bondi Sushi",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
   },
   {
    "id": "bondi-sushi-tribeca-hh",
@@ -2724,14 +2760,15 @@
    ],
    "proof_url": "https://bondisushi.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "place_id": "ChIJV0nkRolbwokR1xFkYW5BCNc",
    "lat": 40.7151719,
    "lng": -74.0109679,
    "google_name": "Bondi Sushi",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
   },
   {
    "id": "bondi-sushi-ues-hh",
@@ -2756,14 +2793,15 @@
    ],
    "proof_url": "https://bondisushi.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "place_id": "ChIJ02NSt55ZwokRVjivTKtQWc8",
    "lat": 40.766525,
    "lng": -73.9632017,
    "google_name": "Bondi Sushi",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
   },
   {
    "id": "bondi-sushi-nomad-hh",
@@ -2788,14 +2826,15 @@
    ],
    "proof_url": "https://bondisushi.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "place_id": "ChIJBxKYEqZZwokR1-EW0_lSSUs",
    "lat": 40.744765099999995,
    "lng": -73.9878047,
    "google_name": "Bondi Sushi",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e388b2e4ac3d25e"
   },
   {
    "id": "lithos-hh",
@@ -2840,14 +2879,15 @@
    ],
    "proof_url": "https://lithosnyc.com/food-menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ4abcLXNbwokRVjkolmXB4TM",
    "lat": 40.7057375,
    "lng": -74.0051538,
    "google_name": "Lithos Mediterranean Cuisine",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "6c313fcaf523807c"
   },
   {
    "id": "the-wolfe-hh",
@@ -2877,14 +2917,15 @@
    ],
    "proof_url": "https://www.thewolfenyc.com/menus/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ7bVx_8RZwokR1CtZHxbP4vg",
    "lat": 40.7840177,
    "lng": -73.9774888,
    "google_name": "The Wolfe",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "390621c19f4cb291"
   },
   {
    "id": "pepe-rosso-hh",
@@ -2911,14 +2952,15 @@
    ],
    "proof_url": "https://peperossotogo.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ1YPD7o1ZwokRovclLvtvx8M",
    "lat": 40.7279024,
    "lng": -74.0013162,
    "google_name": "Pepe Rosso",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0e9ab1695d81b0e0"
   },
   {
    "id": "the-rutherford-hh",
@@ -2953,9 +2995,10 @@
    ],
    "proof_url": "https://www.therutherfordnyc.com/menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
-   "notes": ""
+   "notes": "",
+   "proof_hash": "5aa5b709a31dd57c"
   },
   {
    "id": "the-clam-hh",
@@ -2989,14 +3032,15 @@
    ],
    "proof_url": "https://www.theclamnyc.com/menus/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJlbeHNO1ZwokRMmA4nr55vBw",
    "lat": 40.7303199,
    "lng": -74.0065674,
    "google_name": "The Clam",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "5ce33bdcdf97497e"
   },
   {
    "id": "avenida-hh",
@@ -3036,14 +3080,15 @@
    ],
    "proof_url": "https://www.avenida-nyc.com/menu",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJM8DJ2k1ZwokRcmw3Vm5HuiU",
    "lat": 40.7517901,
    "lng": -73.9931885,
    "google_name": "Avenida",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "02dc296bb5c24444"
   },
   {
    "id": "file-gumbo-bar-hh",
@@ -3078,14 +3123,15 @@
    ],
    "proof_url": "https://www.filenyc.com/menus/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJTeT7fTxbwokRdPDRDrqWjyM",
    "lat": 40.718491,
    "lng": -74.0048398,
    "google_name": "Filé Gumbo Bar",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "adea1e06259a30fe"
   },
   {
    "id": "cha-cha-tang-hh",
@@ -3125,14 +3171,15 @@
    ],
    "proof_url": "https://www.chachatang.com/menus",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJteQQa4RZwokRxrQRw-hpCqI",
    "lat": 40.729025899999996,
    "lng": -74.00280699999999,
    "google_name": "Cha Cha Tang",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "cc246598b859985c"
   },
   {
    "id": "the-bar-downstairs-hh",
@@ -3172,14 +3219,15 @@
    ],
    "proof_url": "https://www.bardownstairs.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ8-Y8XgBZwokRoUtBlS4Vse4",
    "lat": 40.752862799999996,
    "lng": -73.98102759999999,
    "google_name": "The Bar Downstairs & Kitchen",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "baf38252f11be70e"
   },
   {
    "id": "the-shakespeare-hh",
@@ -3219,14 +3267,15 @@
    ],
    "proof_url": "https://www.theshakespearenyc.com/menus/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "$2 off Narragansett and Lagunitas Daytime IPA.",
    "place_id": "ChIJI7jw2ABZwokR_N3wkrCRL0A",
    "lat": 40.7504717,
    "lng": -73.9802584,
    "google_name": "The Shakespeare",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "9b9ad80a005c726c"
   },
   {
    "id": "emmy-squared-ues-hh",
@@ -3261,14 +3310,15 @@
    ],
    "proof_url": "https://www.emmysquaredpizza.com/location/upper-east-side/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJo3ImdCVZwokReFP7Bc1M4ag",
    "lat": 40.775589,
    "lng": -73.956614,
    "google_name": "Emmy Squared Pizza: Upper East Side",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "bcb99e72e305cc95"
   },
   {
    "id": "dos-caminos-lexington-hh",
@@ -3308,14 +3358,15 @@
    ],
    "proof_url": "https://www.doscaminos.com/location/dos-caminos-lexington/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
    "lat": 40.7542328,
    "lng": -73.9742795,
    "google_name": "Dos Caminos",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "56363ace1683503e"
   },
   {
    "id": "dos-caminos-lexington-hh-late",
@@ -3355,14 +3406,15 @@
    ],
    "proof_url": "https://www.doscaminos.com/location/dos-caminos-lexington/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
    "lat": 40.7542328,
    "lng": -73.9742795,
    "google_name": "Dos Caminos",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "56363ace1683503e"
   },
   {
    "id": "dos-caminos-lexington-hh-sat",
@@ -3398,14 +3450,15 @@
    ],
    "proof_url": "https://www.doscaminos.com/location/dos-caminos-lexington/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Saturday: all day.",
    "place_id": "ChIJa-TVwLZZwokRmS6lmOgg0p4",
    "lat": 40.7542328,
    "lng": -73.9742795,
    "google_name": "Dos Caminos",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "56363ace1683503e"
   },
   {
    "id": "coopers-hh",
@@ -3428,14 +3481,15 @@
    ],
    "proof_url": "https://www.coopersnyc.com/menus",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
    "lat": 40.7269839,
    "lng": -73.9890629,
    "google_name": "Cooper's Craft & Cocktails",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7e60a7e2f631fab9"
   },
   {
    "id": "coopers-hh-thu-fri",
@@ -3457,14 +3511,15 @@
    ],
    "proof_url": "https://www.coopersnyc.com/menus",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
    "lat": 40.7269839,
    "lng": -73.9890629,
    "google_name": "Cooper's Craft & Cocktails",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7e60a7e2f631fab9"
   },
   {
    "id": "ponty-bistro-hh",
@@ -3506,14 +3561,15 @@
    ],
    "proof_url": "https://pontybistroharlem.com/new-york-harlem-ponty-bistro-happy-hours-specials",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJNYJPTHf2wokRhjM4dcIZnE4",
    "lat": 40.8176037,
    "lng": -73.94158089999999,
    "google_name": "Ponty Bistro",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "4efc40503a980ebd"
   },
   {
    "id": "hard-rock-cafe-times-square-hh",
@@ -3553,14 +3609,15 @@
    ],
    "proof_url": "https://cafe.hardrock.com/new-york/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJh3tl5lRYwokRtY1QuaZADu0",
    "lat": 40.7570897,
    "lng": -73.9865949,
    "google_name": "Hard Rock Cafe",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d567c8d988ec9f1c"
   },
   {
    "id": "judy-zs-hh-mon",
@@ -3586,14 +3643,15 @@
    ],
    "proof_url": "https://www.judyznyc.com/location/judyz/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJqYfcXz5ZwokRBU0xHJdmJBk",
    "lat": 40.7296988,
    "lng": -74.0048157,
    "google_name": "Judy Z’s Sports Tavern & Kitchen",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "2c7a5c6bd2b2c0ba"
   },
   {
    "id": "judy-zs-hh",
@@ -3621,14 +3679,15 @@
    ],
    "proof_url": "https://www.judyznyc.com/location/judyz/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJqYfcXz5ZwokRBU0xHJdmJBk",
    "lat": 40.7296988,
    "lng": -74.0048157,
    "google_name": "Judy Z’s Sports Tavern & Kitchen",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "2c7a5c6bd2b2c0ba"
   },
   {
    "id": "emmetts-on-grove-hh",
@@ -3663,14 +3722,15 @@
    ],
    "proof_url": "https://www.emmettsongrove.com/menus/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJIUmWODtZwokRc33t3aurFco",
    "lat": 40.732921,
    "lng": -74.00451420000002,
    "google_name": "Emmett's on Grove",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d17749b6809127d3"
   },
   {
    "id": "croton-reservoir-tavern-hh",
@@ -3710,14 +3770,15 @@
    ],
    "proof_url": "https://www.crotonnyc.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJGT9P4qpZwokRCvqefHD-rTE",
    "lat": 40.753696,
    "lng": -73.9858327,
    "google_name": "Croton Reservoir Tavern",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d57cc0983c74a054"
   },
   {
    "id": "toast-125-hh",
@@ -3744,14 +3805,15 @@
    ],
    "proof_url": "https://toastnyc.com/drink-menu/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Dine in only. Drinks-only late happy hour Mon–Fri 10 PM–close.",
    "place_id": "ChIJbVAZC2r2wokRaRaEKh56x8U",
    "lat": 40.814772,
    "lng": -73.959351,
    "google_name": "Toast 125",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "f5eb2934bc5fd9ca"
   },
   {
    "id": "playa-bettys-hh",
@@ -3793,14 +3855,15 @@
    ],
    "proof_url": "https://www.playabettys.com/event/happy-hour/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJK5VpoYlYwokRzzsrtQ0hmOM",
    "lat": 40.7808482,
    "lng": -73.9803395,
    "google_name": "Playa Betty’s",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "f953b6d330f462a9"
   },
   {
    "id": "saint-hh",
@@ -3830,14 +3893,15 @@
    ],
    "proof_url": "https://saintny.com/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJ6atD-WRZwokRULgcZ4TWin8",
    "lat": 40.7286979,
    "lng": -73.9872499,
    "google_name": "SAINT RESTAURANT BAR & SPEAKEASY",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "32890c7e5e7c43e9"
   },
   {
    "id": "smithfield-hall-hh",
@@ -3861,14 +3925,15 @@
    ],
    "proof_url": "https://smithfieldnyc.com/menus/lunch-specials/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJkzk9I6VZwokRJpievwzdRu0",
    "lat": 40.7447306,
    "lng": -73.99354439999999,
    "google_name": "Smithfield Hall NYC",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ef067b09bf1c8fca"
   },
   {
    "id": "nonono-hh",
@@ -3908,14 +3973,15 @@
    ],
    "proof_url": "https://www.nonononyc.com/drinks",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJB1doqRxZwokRsfCIrgphnFM",
    "lat": 40.7454616,
    "lng": -73.9848504,
    "google_name": "NONONO",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "6d587c8c5d08e652"
   },
   {
    "id": "jack-and-charlies-118-hh",
@@ -3947,14 +4013,15 @@
    ],
    "proof_url": "https://www.jackandcharlies118.com/menus/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJt4VcYsZZwokRYEw3XwUJP_I",
    "lat": 40.738512899999996,
    "lng": -74.0020857,
    "google_name": "Jack & Charlie’s No. 118",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "9bbf3bf009353b09"
   },
   {
    "id": "boni-and-mott-hh",
@@ -3985,14 +4052,15 @@
    ],
    "proof_url": "https://boniandmott.com/drinks/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "",
    "place_id": "ChIJBaTaUQBZwokRydDB5iH3PY8",
    "lat": 40.722679299999996,
    "lng": -73.99493819999999,
    "google_name": "Boni and Mott",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "f443bf5fd60cb09b"
   },
   {
    "id": "ocean-prime-nyc-hh",
@@ -4018,14 +4086,15 @@
    ],
    "proof_url": "https://ocean-prime.com/locations-menus/new-york-city/",
    "seen_on": "2026-12-08",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
    "notes": "Not on holidays.",
    "place_id": "ChIJE8UCHflYwokRYNnt69kYmrQ",
    "lat": 40.761729599999995,
    "lng": -73.9806295,
    "google_name": "Ocean Prime",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "78e458e16ef8fdb3"
   }
  ]
 }
