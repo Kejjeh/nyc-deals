@@ -19,6 +19,8 @@ Added as a second category (ADR 0004). 17 rows for 13 restaurants are in `data/h
 
 Checked and left out: Maison Premiere (its site says the oyster happy hour is not offered), The Lions Bar and Golden HOF (happy hour only as an image), La Nacional (PDF prices can't be matched to items), Paris Cafe (no days), Felice and Fresh Salt (no prices), Mad Dog & Beans (page doesn't say which of its two locations).
 
+Bronx (added later the same day): Royal Fusion, Bronx Alehouse and Suyo Gastrofusion. Suyo also needs `lookup_places.py --spend` (4 lookups in all, about $0.13). Checked and left out in the Bronx: Charlie's Bar & Kitchen and iNine Bistro (times or prices missing from their own pages), The Bronx Public (no times), Hacienda Agave (no times in its PDF), Rosa's at Park (a week-by-week calendar, no prices), Clinton Hall Bronx, Beatstro, City Island Lobster House, Rambling House, An Beal Bocht, Tin Marín, Talavera Cantina, Sobro Garden, Maisonetta and Zero Otto Nove (no happy hour on their sites), Casa Del Mar (its domain is no longer the restaurant's).
+
 Next: the owner opens each proof_url and runs `python scripts/recheck.py --accept <ids>` (until then the weekly Recheck lists them as "no baseline"). Run `research/Happy_Hours_Research_Prompt.md` monthly for more.
 
 ## Next, in order

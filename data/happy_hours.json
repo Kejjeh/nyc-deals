@@ -889,6 +889,133 @@
    "lng": -73.9921382,
    "google_name": "Clover Club",
    "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+  },
+  {
+   "id": "royal-fusion-hh",
+   "restaurant": "Royal Fusion",
+   "address": "3168 E Tremont Ave, Bronx, NY 10461",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "12:00",
+   "end": "20:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Draft beer",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "Margarita",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Mojito, rum punch or sangria",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://royalfusionnyc.com/",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-08",
+   "discovered_via": "NYC Eats menu crawl (nyc-eats data/menus.json)",
+   "notes": "Bites from $6.",
+   "place_id": "ChIJQyZvJMeLwokRdAS7RdX3sKQ",
+   "lat": 40.8371123,
+   "lng": -73.8344744,
+   "google_name": "ROYAL FUSION",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+  },
+  {
+   "id": "bronx-alehouse-hh",
+   "restaurant": "Bronx Alehouse",
+   "address": "216 W 238th St, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "11:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "BX Quarter Pounder burger with fries",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Fish strips and fries",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Wings and mac",
+     "price": 10,
+     "kind": "food"
+    }
+   ],
+   "proof_url": "https://www.bronxalehouse.com/happy-hour-menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-08",
+   "discovered_via": "https://www.purewow.com/food/bronx-happy-hours",
+   "notes": "$2 off well drinks, draft beer and wine. 20% gratuity added for parties of 6 or more.",
+   "place_id": "ChIJ55NROaPzwokRN3XI3TLJty4",
+   "lat": 40.8846317,
+   "lng": -73.899705,
+   "google_name": "Bronx Alehouse",
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+  },
+  {
+   "id": "suyo-gastrofusion-hh",
+   "restaurant": "Suyo Gastrofusion",
+   "address": "1401 Plaza Dr, Bronx, NY 10452",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat"
+   ],
+   "start": "15:00",
+   "end": "19:00",
+   "where": "",
+   "offers": [
+    {
+     "item": "Bottled beer",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "Shots: tequila, whiskey, white rum or espresso vodka",
+     "price": 6,
+     "kind": "drink"
+    },
+    {
+     "item": "French fries",
+     "price": 6,
+     "kind": "food"
+    },
+    {
+     "item": "House wine or sangria",
+     "price": 8,
+     "kind": "drink"
+    }
+   ],
+   "proof_url": "https://suyonyc.com/bar-menu",
+   "seen_on": "2026-12-08",
+   "checked_on": "2026-12-08",
+   "discovered_via": "https://www.purewow.com/food/bronx-happy-hours",
+   "notes": "$2 off all draft beers."
   }
  ]
 }
