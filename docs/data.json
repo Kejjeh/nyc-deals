@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:40:28+00:00",
+ "generated_at": "2026-12-08T03:54:16+00:00",
  "today": "2026-12-07",
  "caps": {
   "lunch": 45,
@@ -64,7 +64,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
    "proof_url": "https://redhooklobster.getbento.com/menus/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Not on weekday holidays.",
    "rankings": [
     {
@@ -105,7 +105,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Bushwick (West)",
    "proof_url": "https://www.tenbellsbk.com/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Wine specials and Spanish tapas too; walk-ins welcome.",
    "rankings": [
     {
@@ -169,7 +169,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://trinityplacenyc.com/new-york-fidi-trinity-place-bar-and-restaurant-happy-hour-menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [
     {
@@ -223,7 +223,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://frauncestavern.com/new-york-fidi-battery-park-downtown-lower-east-side-tribeca-city-hall-south-street-seaport-fraunces-tavern-menus-happy-hour",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [
     {
@@ -272,7 +272,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://conwellhall.com/app/uploads/2026/03/CCH_Golden-Hour_WEB.pdf",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Called Golden Hour.",
    "rankings": [],
    "place_id": "ChIJgTMBOPtbwokR1Y0sSidhvqI"
@@ -330,7 +330,7 @@
    "borough": "Manhattan",
    "neighborhood": "Upper West Side (Central)",
    "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [
     {
@@ -390,7 +390,7 @@
    "borough": "Manhattan",
    "neighborhood": "Upper West Side (Central)",
    "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Monday all night.",
    "rankings": [
     {
@@ -473,7 +473,7 @@
    "borough": null,
    "neighborhood": null,
    "proof_url": "https://www.beckettsny.com/menu/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Draft excludes Guinness and Asahi.",
    "rankings": [],
    "place_id": null
@@ -515,7 +515,7 @@
    "borough": "Bronx",
    "neighborhood": "Throgs Neck-Schuylerville",
    "proof_url": "https://royalfusionnyc.com/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Bites from $6.",
    "rankings": [
     {
@@ -570,7 +570,7 @@
    "borough": "Bronx",
    "neighborhood": "Mount Eden-Claremont (West)",
    "proof_url": "https://suyonyc.com/bar-menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "$2 off all draft beers.",
    "rankings": [],
    "place_id": "ChIJvRXKoD70wokRgXaViMBas0Q"
@@ -617,7 +617,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
    "proof_url": "https://www.cloverclubny.com/happy-hour",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Half-price half dozen oysters too.",
    "rankings": [
     {
@@ -671,7 +671,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.mezzeontheriver.com/menu/happy-hour/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [],
    "place_id": "ChIJySoGRqBbwokRjQ3Z2U3Ben4"
@@ -705,7 +705,7 @@
    "borough": null,
    "neighborhood": null,
    "proof_url": "https://www.beckettsny.com/menu/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Surfside Happy Hour, all day.",
    "rankings": [],
    "place_id": null
@@ -776,7 +776,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://elveznyc.com/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [
     {
@@ -851,7 +851,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://elveznyc.com/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "The menu says 2–7pm on Friday; the hours box on the same page says 12–7pm.",
    "rankings": [
     {
@@ -935,7 +935,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.mezcalinyc.com/menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [
     {
@@ -988,7 +988,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.watermarkny.com/menu/happy-hour/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [
     {
@@ -1038,7 +1038,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.watermarkny.com/menu/happy-hour/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "",
    "rankings": [
     {
@@ -1087,7 +1087,7 @@
    "borough": "Bronx",
    "neighborhood": "Kingsbridge-Marble Hill",
    "proof_url": "https://www.bronxalehouse.com/happy-hour-menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "$2 off well drinks, draft beer and wine. 20% gratuity added for parties of 6 or more.",
    "rankings": [
     {
@@ -1151,7 +1151,7 @@
    "borough": "Manhattan",
    "neighborhood": "Lower East Side",
    "proof_url": "https://www.msalicenyc.com/menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-07",
    "notes": "Called Aperitivo Hour. $2 off all beer.",
    "rankings": [
     {
