@@ -4142,7 +4142,8 @@
    "lat": 40.7446196,
    "lng": -73.9992322,
    "google_name": "Marsanne",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "aef0c2851fef8f7e"
   },
   {
    "id": "marsanne-hh-dining-room",
@@ -4190,7 +4191,8 @@
    "lat": 40.7446196,
    "lng": -73.9992322,
    "google_name": "Marsanne",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "aef0c2851fef8f7e"
   },
   {
    "id": "lulla-hh",
@@ -4234,7 +4236,8 @@
    "lat": 40.7441117,
    "lng": -73.99299409999999,
    "google_name": "Lulla NYC",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "3a4d48b046b72243"
   },
   {
    "id": "la-voglia-hh",
@@ -4268,7 +4271,8 @@
    "lat": 40.7826745,
    "lng": -73.9508638,
    "google_name": "La Voglia NYC",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "000b8bc87521990c"
   },
   {
    "id": "st-tropez-west-village-hh",
@@ -4320,7 +4324,8 @@
    "lat": 40.737054,
    "lng": -74.0039038,
    "google_name": "St Tropez West Village",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "a7f8baaf009134ce"
   },
   {
    "id": "planta-nomad-hh",
@@ -4352,7 +4357,8 @@
    "lat": 40.7444547,
    "lng": -73.9883122,
    "google_name": "PLANTA New York",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "a2e0aac901a97274"
   },
   {
    "id": "planta-nomad-hh-late",
@@ -4385,7 +4391,8 @@
    "lat": 40.7444547,
    "lng": -73.9883122,
    "google_name": "PLANTA New York",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "a2e0aac901a97274"
   },
   {
    "id": "laccolade-hh",
@@ -4416,7 +4423,8 @@
    "lat": 40.7324838,
    "lng": -74.0039498,
    "google_name": "L'Accolade",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "9348030888f957ed"
   },
   {
    "id": "lelabar-hh",
@@ -4470,7 +4478,8 @@
    "lat": 40.730384,
    "lng": -74.006554,
    "google_name": "LELABAR",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "e27c497c64624239"
   },
   {
    "id": "winnie-said-hh",
@@ -4512,7 +4521,8 @@
    "lat": 40.822249899999996,
    "lng": -73.95001429999999,
    "google_name": "Winnie Said",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "cd7dd934e0150c3f"
   },
   {
    "id": "sixpoint-brookfield-hh",
@@ -4545,7 +4555,8 @@
    "lat": 40.7112127,
    "lng": -74.0156148,
    "google_name": "Sixpoint Brewery at Brookfield Place",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "0910e8cb6aa7ad76"
   },
   {
    "id": "420-bar-lounge-hh-thu",
@@ -4578,7 +4589,8 @@
    "lat": 40.861356799999996,
    "lng": -73.92001979999999,
    "google_name": "420 Bar & Lounge",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "243f5932f55dee66"
   },
   {
    "id": "420-bar-lounge-hh-fri",
@@ -4611,7 +4623,8 @@
    "lat": 40.861356799999996,
    "lng": -73.92001979999999,
    "google_name": "420 Bar & Lounge",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "243f5932f55dee66"
   },
   {
    "id": "420-bar-lounge-hh-sat",
@@ -4644,7 +4657,8 @@
    "lat": 40.861356799999996,
    "lng": -73.92001979999999,
    "google_name": "420 Bar & Lounge",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "243f5932f55dee66"
   },
   {
    "id": "arco-cafe-hh",
@@ -4686,7 +4700,8 @@
    "lat": 40.7987193,
    "lng": -73.9671848,
    "google_name": "Arco Cafe",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "12816b5c87e0ac78"
   },
   {
    "id": "left-bank-hh",
@@ -4733,7 +4748,8 @@
    "lat": 40.73515,
    "lng": -74.0067814,
    "google_name": "Left Bank",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "2b639cbe707cb2c0"
   },
   {
    "id": "left-bank-hh-weekend",
@@ -4777,7 +4793,8 @@
    "lat": 40.73515,
    "lng": -74.0067814,
    "google_name": "Left Bank",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "2b639cbe707cb2c0"
   },
   {
    "id": "odd-sister-hh",
@@ -4819,7 +4836,8 @@
    "lat": 40.7216611,
    "lng": -74.0013444,
    "google_name": "Odd Sister",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "3a84f405c466e3c5"
   },
   {
    "id": "amavi-hh-mon-wed",
@@ -4854,7 +4872,8 @@
    "lat": 40.749336299999996,
    "lng": -73.9831055,
    "google_name": "AMAVI Restaurant New York",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "cdb328564e5ef33b"
   },
   {
    "id": "amavi-hh-thu",
@@ -4887,7 +4906,8 @@
    "lat": 40.749336299999996,
    "lng": -73.9831055,
    "google_name": "AMAVI Restaurant New York",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "cdb328564e5ef33b"
   },
   {
    "id": "amavi-hh-fri",
@@ -4920,7 +4940,8 @@
    "lat": 40.749336299999996,
    "lng": -73.9831055,
    "google_name": "AMAVI Restaurant New York",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "cdb328564e5ef33b"
   },
   {
    "id": "leyla-hh",
@@ -4979,7 +5000,8 @@
    "lat": 40.778767800000004,
    "lng": -73.9783903,
    "google_name": "Leyla",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "35a0ce5a4834e5d3"
   },
   {
    "id": "emporio-hh",
@@ -5033,7 +5055,8 @@
    "lat": 40.7226287,
    "lng": -73.995291,
    "google_name": "Emporio",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "db928f9878f2a9b4"
   },
   {
    "id": "bueno-hh",
@@ -5097,7 +5120,8 @@
    "lat": 40.706055,
    "lng": -74.0110109,
    "google_name": "Bueno Restaurant & Bar",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "2ea52ad6bcef51a1"
   },
   {
    "id": "lucky-tiger-hh",
@@ -5144,7 +5168,8 @@
    "lat": 40.703511299999995,
    "lng": -74.0107685,
    "google_name": "Lucky Tiger",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7929ef6639cbb5db"
   },
   {
    "id": "lucky-tiger-hh-late",
@@ -5191,7 +5216,8 @@
    "lat": 40.703511299999995,
    "lng": -74.0107685,
    "google_name": "Lucky Tiger",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7929ef6639cbb5db"
   },
   {
    "id": "zen-ramen-sushi-hh",
@@ -5225,7 +5251,8 @@
    "lat": 40.7517636,
    "lng": -73.98897629999999,
    "google_name": "Zen Ramen & Sushi",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "7aa8f9aa78ebc5a4"
   },
   {
    "id": "leonetta-hh",
@@ -5267,7 +5294,8 @@
    "lat": 40.7445325,
    "lng": -73.9808436,
    "google_name": "Leonetta",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d71d54e1e6a4e60e"
   },
   {
    "id": "leonetta-hh-sun",
@@ -5305,7 +5333,8 @@
    "lat": 40.7445325,
    "lng": -73.9808436,
    "google_name": "Leonetta",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d71d54e1e6a4e60e"
   },
   {
    "id": "il-mulino-prime-hh",
@@ -5347,7 +5376,8 @@
    "lat": 40.7221986,
    "lng": -74.0037652,
    "google_name": "Il Mulino Prime",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "5da5201c1a69267c"
   },
   {
    "id": "il-mulino-prime-hh-weekend",
@@ -5386,7 +5416,8 @@
    "lat": 40.7221986,
    "lng": -74.0037652,
    "google_name": "Il Mulino Prime",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "5da5201c1a69267c"
   },
   {
    "id": "il-mulino-prime-hh-late",
@@ -5428,7 +5459,8 @@
    "lat": 40.7221986,
    "lng": -74.0037652,
    "google_name": "Il Mulino Prime",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "5da5201c1a69267c"
   },
   {
    "id": "brine-chelsea-hh",
@@ -5462,7 +5494,8 @@
    "lat": 40.7405633,
    "lng": -74.0016054,
    "google_name": "Brine",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "e1dde7c57e97ae89"
   },
   {
    "id": "cafe-maud-east-village-hh",
@@ -5506,7 +5539,8 @@
    "lat": 40.7286727,
    "lng": -73.9873887,
    "google_name": "Café Maud",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "04557b0c7ae8d465"
   },
   {
    "id": "hi-life-hh",
@@ -5553,7 +5587,8 @@
    "lat": 40.7855601,
    "lng": -73.97631129999999,
    "google_name": "Hi Life Bar & Grill",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "285caa69c7604dc6"
   },
   {
    "id": "hi-life-hh-weekend",
@@ -5597,7 +5632,8 @@
    "lat": 40.7855601,
    "lng": -73.97631129999999,
    "google_name": "Hi Life Bar & Grill",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "285caa69c7604dc6"
   },
   {
    "id": "dollys-hh",
@@ -5634,7 +5670,8 @@
    "lat": 40.7629417,
    "lng": -73.9863029,
    "google_name": "Dolly's",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "ed881ccf358de015"
   },
   {
    "id": "ribalta-hh",
@@ -5676,7 +5713,8 @@
    "lat": 40.7332782,
    "lng": -73.9915595,
    "google_name": "Ribalta",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "2322c2c25833d7df"
   },
   {
    "id": "double-knot-hh",
@@ -5710,7 +5748,8 @@
    "lat": 40.7599437,
    "lng": -73.9821247,
    "google_name": "Double Knot NYC",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "1e3092f7dc0e7c8f"
   },
   {
    "id": "radio-restaurant-hh",
@@ -5747,7 +5786,8 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-08",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
-   "notes": ""
+   "notes": "",
+   "proof_hash": "ab562999d096c91b"
   },
   {
    "id": "arte-cafe-hh",
@@ -5806,7 +5846,8 @@
    "lat": 40.778137799999996,
    "lng": -73.9788193,
    "google_name": "Arte Cafe",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "8718b919cf9db2d3"
   },
   {
    "id": "mad-dog-and-beans-fidi-hh",
@@ -5852,7 +5893,8 @@
    "lat": 40.7042511,
    "lng": -74.010346,
    "google_name": "Mad Dog & Beans Mexican Cantina",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "c2ff46240b770d04"
   },
   {
    "id": "bierhaus-nyc-hh",
@@ -5893,7 +5935,8 @@
    "lat": 40.7525325,
    "lng": -73.9733874,
    "google_name": "Bierhaus NYC",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "658f157b3ae841de"
   },
   {
    "id": "bills-bar-burger-downtown-hh",
@@ -5935,7 +5978,8 @@
    "lat": 40.709363,
    "lng": -74.0141805,
    "google_name": "Bill's Bar & Burger",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "64a22c3caa9139ad"
   },
   {
    "id": "sylvias-hh",
@@ -5982,7 +6026,8 @@
    "lat": 40.8086445,
    "lng": -73.944479,
    "google_name": "Sylvia's Restaurant - Queen of Soul Food",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "67bd9d2181f503db"
   },
   {
    "id": "the-heights-hh",
@@ -6024,7 +6069,8 @@
    "lat": 40.805167,
    "lng": -73.9663121,
    "google_name": "The Heights Bar & Grill",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d628eb665ce1543f"
   },
   {
    "id": "the-heights-hh-weekend",
@@ -6063,7 +6109,8 @@
    "lat": 40.805167,
    "lng": -73.9663121,
    "google_name": "The Heights Bar & Grill",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d628eb665ce1543f"
   },
   {
    "id": "the-heights-hh-late",
@@ -6107,7 +6154,8 @@
    "lat": 40.805167,
    "lng": -73.9663121,
    "google_name": "The Heights Bar & Grill",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d628eb665ce1543f"
   },
   {
    "id": "blue-fin-hh",
@@ -6166,7 +6214,8 @@
    "lat": 40.759375899999995,
    "lng": -73.98532519999999,
    "google_name": "Blue Fin",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d28b67762ab05b9d"
   },
   {
    "id": "blue-fin-hh-late",
@@ -6225,7 +6274,8 @@
    "lat": 40.759375899999995,
    "lng": -73.98532519999999,
    "google_name": "Blue Fin",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d28b67762ab05b9d"
   },
   {
    "id": "cathedrale-hh",
@@ -6273,7 +6323,8 @@
    "lat": 40.731533899999995,
    "lng": -73.98919750000002,
    "google_name": "Cathédrale Restaurant",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "d13f06305767b65f"
   },
   {
    "id": "sarabeths-uws-hh",
@@ -6307,7 +6358,8 @@
    "lat": 40.7838797,
    "lng": -73.97742439999999,
    "google_name": "Sarabeth's Upper West Side",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "00b3c50818f3c73a"
   },
   {
    "id": "benares-tribeca-hh",
@@ -6351,7 +6403,8 @@
    "lat": 40.7141495,
    "lng": -74.0092085,
    "google_name": "Benares Tribeca Indian Restaurant",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "e3361c7eb876e96a"
   },
   {
    "id": "tao-uptown-hh",
@@ -6403,7 +6456,8 @@
    "lat": 40.762659299999996,
    "lng": -73.9714411,
    "google_name": "TAO Uptown",
-   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)"
+   "place_match": "trusted: NYC Eats, same building and ZIP, name 1.00 (2026-12-08)",
+   "proof_hash": "e15b9ccbd29718df"
   }
  ]
 }
