@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { boroughs, familyBadges, forPlace, formatDays, formatTime, inWindow, isFresh, matches, matchesHappyHour, money, nycIsoDate, nycNow,
-  nycWeekday, offersLine, priceLine, windowText } from "../../docs/app.js";
+  nycWeekday, offersLine, onMap, popupText, priceLine, subwayLayer, windowText } from "../../docs/app.js";
 
 const Family = createRequire(import.meta.url)("../../docs/family.js");
 
@@ -169,4 +169,36 @@ test("a Deal shows family badges its Rankings don't already carry, such as the h
   assert.deepEqual(familyBadges(Family, links, d).map((b) => b.label), ["Health grade A"]);
   assert.deepEqual(familyBadges(Family, null, d), []);
   assert.deepEqual(familyBadges(Family, links, { ...d, place_id: null }), []);
+});
+
+test("the map places only rows with both coordinates; null is unknown, not 0", () => {
+  const rows = [{ id: "a", lat: 40.7, lng: -73.9 }, { id: "b", lat: null, lng: -73.9 }, { id: "c", lat: 0, lng: 0 }, { id: "d" }];
+  assert.deepEqual(onMap(rows).map((r) => r.id), ["a", "c"]);
+});
+
+const subway = {
+  routes: { 1: { name: "1", color: "#EE352E" }, 4: { name: "4", color: "#00933C" }, A: { name: "A", color: "#0062CF" }, GS: { name: "S", color: "#7C858C" }, FS: { name: "S", color: "#7C858C" } },
+  lines: [{ route: "1", path: [[40.8, -73.96], [40.81, -73.96]] }, { route: "A", path: [[40.8, -73.95], [40.81, -73.95]] }],
+  stations: [{ name: "96 St", lat: 40.79, lng: -73.97, routes: ["1", "4"] }, { name: "Jay St", lat: 40.69, lng: -73.98, routes: ["A"] },
+    { name: "Shuttle", lat: 40.7, lng: -73.9, routes: ["GS", "FS"] }],
+};
+
+test("the subway choice: all lines, only the 1/2/3 and 4/5/6, or none", () => {
+  const all = subwayLayer(subway, "all");
+  assert.equal(all.lines.length, 2);
+  assert.equal(all.lines[0].color, "#EE352E");
+  assert.deepEqual(all.stations.map((s) => s.label), ["1 4", "A", "S"]);   // two shuttles, one label
+  const mine = subwayLayer(subway, "123456");
+  assert.deepEqual(mine.lines.map((l) => l.route), ["1"]);
+  assert.deepEqual(mine.stations.map((s) => `${s.name}: ${s.label}`), ["96 St: 1 4"]);
+  assert.deepEqual(subwayLayer(subway, "off"), { lines: [], stations: [] });
+  assert.deepEqual(subwayLayer(null, "all"), { lines: [], stations: [] });   // subway.json didn't load: map still works
+});
+
+test("a map popup reads like its card", () => {
+  const hh = { restaurant: "Ten Bells", cheapest: 1, days: ["mon", "tue", "wed", "thu", "fri"], start: "16:00", end: "19:00", where: "bar only",
+    offers: [{ item: "Oysters, each", price: 1 }] };
+  assert.deepEqual(popupText(hh), { title: "Ten Bells", price: "Happy hour from $1", when: "Mon–Fri, 4–7pm · bar only", detail: "Oysters, each $1" });
+  const d = { restaurant: "X", meal: "lunch", days: ["mon"], deal_price: 30, price: 30, required_supplements: 0, courses: 2, price_per_course: 15 };
+  assert.equal(popupText(d).price, "Lunch set menu $30");
 });

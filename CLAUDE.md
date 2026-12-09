@@ -8,8 +8,9 @@ A public, year-round list of New York City fixed-price menus that are cheap enou
 
 ```bash
 pip install -r requirements.txt            # pytest only
-python -m pytest -q                        # ~0.3s, offline. Expect: 110 passed
+python -m pytest -q                        # ~0.8s, offline. Expect: 114 passed
 python scripts/build.py                    # -> docs/data.json, docs/links.json + data/recheck_list.md (fetches nyc-restaurants' public season index; free)
+python scripts/build_subway.py             # MTA GTFS (free) -> docs/subway.json, the map's subway layer. Rerun when the MTA changes service
 python scripts/recheck.py                  # fetch every research Proof page (Set Menus and Happy Hours) -> data/checks.json (free)
 python scripts/find_happy_hours.py --eats <nyc-eats restaurants.json> --borough Bronx [--near-lines 1,2,3,4,5,6]   # free crawl of restaurants' own sites -> research/candidates/ (run on the owner's PC; the cloud can't reach them)
 python scripts/match_places.py [--write]   # free place_ids from NYC Eats' published data (same building, ZIP, name >= 0.80)
@@ -34,6 +35,8 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 | `docs/family.js` | Badges from the other sites + `#place=` links. Copied identically into nyc-eats, nyc-restaurants and omakase |
 | `deals/google_ledger.py` | Counts each billed lookup in the Google ledger shared with omakase, nyc-restaurants and nyc-eats |
 | `deals/geo.py` | Neighborhood from coordinates (copied from Omakase; NTA file in `data/geo/`) |
+| `deals/subway.py` | MTA GTFS -> subway lines and stations for the map (weekday daytime service; 6X/7X/FX folded into 6/7/F) |
+| `docs/vendor/leaflet-1.9.4/` | Leaflet, vendored from npm (integrity checked), loaded only when the map opens. Tiles: CARTO a/b/c (in the page's CSP `img-src`) |
 | `deals/site.py` | Builds the site's data and the Recheck List; counts everything left out |
 | `scripts/*.py` | The commands above |
 | `data/set_menus.json` | **Source of truth**: research Set Menus, each added after the owner checked its Proof |
@@ -59,11 +62,11 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 - `courses_basis` (the Restaurant Week course rule) is set only by the importer; a research row naming it is refused. The page also hides any Deal past 30 days on its own, in case the weekly rebuild didn't run.
 - **Home-screen app**: `docs/app.webmanifest` and `docs/icons/` (plain PNGs, no service worker, so the page always loads fresh data). The page's Content-Security-Policy needs `manifest-src 'self'`, or `default-src 'none'` blocks the manifest; `tests/test_home_screen.py` checks both.
 - `docs/data.json` changes on every build (its `generated_at`). That's expected.
-- **Do not read into context:** `data/geo/nyc_nta_2020.geojson` (2.4 MB), `data/rankings.json` (1.7 MB). Inspect them with `python -c`.
+- **Do not read into context:** `data/geo/nyc_nta_2020.geojson` (2.4 MB), `data/rankings.json` (1.7 MB), `docs/subway.json`, `docs/vendor/`. Inspect them with `python -c`.
 
 ## Before you finish any task
 
-1. `python -m pytest -q` -> `110 passed` (more if you added tests).
+1. `python -m pytest -q` -> `114 passed` (more if you added tests).
 2. `python scripts/build.py` -> exits 0. Read the counts. Out of season, expect `no Restaurant Week season running: 1`.
 3. `git diff --stat` -> only intended files, plus `docs/data.json`, `docs/links.json` and `data/recheck_list.md`.
 

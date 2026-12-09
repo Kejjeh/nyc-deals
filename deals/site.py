@@ -26,6 +26,12 @@ def _hh_sort_key(h: dict):
     return (h["cheapest"], h["restaurant"], h["id"])
 
 
+def _point(row) -> dict:
+    """The map's coordinates, 5 decimals (about a metre); null when unknown, never 0."""
+    ok = row.lat is not None and row.lng is not None
+    return {"lat": round(row.lat, 5) if ok else None, "lng": round(row.lng, 5) if ok else None}
+
+
 def build_site(menus: list[SetMenu], checks: dict, rankings_index: dict, today: date,
                happy_hours: list[HappyHour] = ()) -> tuple[dict, dict]:
     ranked, ranking_report = attach(list(menus) + list(happy_hours), rankings_index)
@@ -56,6 +62,7 @@ def build_site(menus: list[SetMenu], checks: dict, rankings_index: dict, today: 
             "borough": area.borough if area else None, "neighborhood": area.name if area else None,
             "proof_url": m.proof_url, "checked_on": checked_on, "source": m.source,
             "saving_usd": m.saving_usd, "notes": m.notes, "rankings": ranked[m.id], "place_id": m.place_id,
+            **_point(m),
         })
     deals.sort(key=_sort_key)
     counts["Deals published"] = len(deals)
@@ -84,6 +91,7 @@ def build_site(menus: list[SetMenu], checks: dict, rankings_index: dict, today: 
             "borough": area.borough if area else None, "neighborhood": area.name if area else None,
             "proof_url": h.proof_url, "checked_on": checked_on, "notes": h.notes,
             "rankings": ranked[h.id], "place_id": h.place_id,
+            **_point(h),
         })
     hours.sort(key=_hh_sort_key)
     counts["Happy Hours published"] = len(hours)
