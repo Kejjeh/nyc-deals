@@ -44,3 +44,13 @@ def test_content_security_policy_lets_the_manifest_load():
     # default-src 'none' would otherwise block the manifest fetch.
     csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', PAGE).group(1)
     assert "manifest-src 'self'" in csp
+
+
+def test_the_free_map_uses_tiles_that_need_no_key():
+    """CARTO's free tiles began showing "API KEY REQUIRED" in 2026 and the map looked broken (thread of 2026-12-09).
+    The free map uses OpenStreetMap's tiles; the Google map lives in its own page in an iframe."""
+    csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', PAGE).group(1)
+    assert "cartocdn" not in csp and "https://tile.openstreetmap.org" in csp
+    assert "frame-src 'self'" in csp
+    app = (DOCS / "app.js").read_text(encoding="utf-8")
+    assert "cartocdn" not in app and "https://tile.openstreetmap.org/{z}/{x}/{y}.png" in app

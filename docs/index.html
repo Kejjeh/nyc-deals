@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data: https://a.basemaps.cartocdn.com https://b.basemaps.cartocdn.com https://c.basemaps.cartocdn.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; frame-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="description" content="Fixed-price restaurant menus and happy hours in New York City that are cheap enough to count, each checked against the restaurant's own page.">
 <title>NYC Deals</title>
 <!-- Home-screen app: the manifest, plus the icon iOS uses for Add to Home Screen. -->
@@ -67,7 +67,17 @@ h2.section { font: 600 18px Georgia, serif; margin: 22px 0 10px; }
 #map-box .tools select { padding: 5px 6px; font-size: 13px; }
 .btn { font: inherit; font-size: 13px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); cursor: pointer; }
 .btn:disabled { opacity: .6; cursor: progress; }
-#map { height: min(72vh, 640px); min-height: 380px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.maps { display: grid; gap: 10px; }
+.maps.both { grid-template-columns: 1fr 1fr; }
+@media (max-width: 760px) { .maps.both { grid-template-columns: 1fr; } .maps.both > * { height: 52vh; min-height: 300px; } }
+#map, #gmap { height: min(72vh, 640px); min-height: 380px; width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+#gmap { display: block; }
+#map[hidden], #gmap[hidden] { display: none; }
+/* OpenStreetMap has no dark style: darken its tiles instead, leaving the dots and lines as they are. */
+:root[data-theme="dark"] #map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.9) contrast(.9); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.9) contrast(.9); } }
+#gmap-detail:empty { display: none; }
+#gmap-detail { margin: 8px 0 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
 .legend { display: inline-flex; gap: 12px; align-items: center; }
 .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; vertical-align: -1px; margin-right: 4px; }
 .dot.hh { background: var(--accent); } .dot.sm { background: #2f6f5e; }
@@ -125,9 +135,18 @@ footer a { color: var(--ink-2); }
         <select id="subway"><option value="all">All lines</option><option value="123456">1 2 3 and 4 5 6</option><option value="off">Hide</option></select>
       </label>
       <button type="button" class="btn" id="near-me">Near me</button>
+      <span class="seg" role="group" aria-label="Map to show">
+        <button type="button" data-engine="free" aria-pressed="true">Free map</button>
+        <button type="button" data-engine="google" aria-pressed="false">Google</button>
+        <button type="button" data-engine="both" aria-pressed="false">Side by side</button>
+      </span>
     </div>
-    <div id="map"></div>
+    <div class="maps" id="maps">
+      <div id="map"></div>
+      <iframe id="gmap" title="Google map" allow="geolocation; fullscreen" hidden></iframe>
+    </div>
     <p class="map-note" id="map-note" aria-live="polite"></p>
+    <div id="gmap-detail" aria-live="polite"></div>
   </section>
   <h2 class="section" id="deals-head" hidden>Set menus</h2>
   <ul id="list"></ul>
@@ -141,6 +160,6 @@ footer a { color: var(--ink-2); }
   </footer>
 </div>
 <script src="family.js?v=4"></script>
-<script type="module" src="app.js?v=4"></script>
+<script type="module" src="app.js?v=5"></script>
 </body>
 </html>
