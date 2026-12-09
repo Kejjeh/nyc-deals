@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { boroughs, familyBadges, forPlace, formatDays, formatTime, inWindow, isFresh, matches, matchesHappyHour, money, nycIsoDate, nycNow,
-  nycWeekday, offersLine, onMap, popupText, priceLine, subwayLayer, windowText } from "../../docs/app.js";
+  mapFit, nycWeekday, offersLine, onMap, popupText, priceLine, subwayLayer, windowText } from "../../docs/app.js";
 
 const Family = createRequire(import.meta.url)("../../docs/family.js");
 
@@ -201,4 +201,11 @@ test("a map popup reads like its card", () => {
   assert.deepEqual(popupText(hh), { title: "Ten Bells", price: "Happy hour from $1", when: "Mon–Fri, 4–7pm · bar only", detail: "Oysters, each $1" });
   const d = { restaurant: "X", meal: "lunch", days: ["mon"], deal_price: 30, price: 30, required_supplements: 0, courses: 2, price_per_course: 15 };
   assert.equal(popupText(d).price, "Lunch set menu $30");
+});
+
+test("both maps look at the same place: one restaurant up close, else the box around them all", () => {
+  assert.equal(mapFit([], "k"), null);
+  assert.deepEqual(mapFit([{ lat: 40.7, lng: -74 }], "k"), { key: "k", center: [40.7, -74], zoom: 16 });
+  assert.deepEqual(mapFit([{ lat: 40.8, lng: -73.9 }, { lat: 40.7, lng: -74 }], "k"),
+    { key: "k", bounds: [[40.7, -74], [40.8, -73.9]] });
 });

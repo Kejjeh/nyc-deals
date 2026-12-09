@@ -39,7 +39,14 @@ Next: run `python scripts/recheck.py --accept <ids>` for any row whose proof isn
 
 ## Map (2026-12-08)
 
-The page has a List / Map switch (remembered per browser). The map shows whatever the filters show, as dots (happy hours orange, set menus green) with a popup linking to the card (`#place=`) and the restaurant's page; a "Near me" button; and the subway in MTA colors, with a choice of all lines, only the 1 2 3 and 4 5 6, or none. Stations appear from zoom 13. Leaflet is vendored in `docs/vendor/`; tiles are CARTO's free basemap (the same as nyc-restaurants' Restaurant Week map); no Google. `docs/subway.json` comes from the MTA's GTFS feed via `scripts/build_subway.py` (fall 2026 pick); rerun it when service changes. `data.json` now carries `lat`/`lng` (null when unknown).
+The page has a List / Map switch (remembered per browser). The map shows whatever the filters show, as dots (happy hours orange, set menus green) with a popup linking to the card (`#place=`) and the restaurant's page; a "Near me" button; and the subway in MTA colors, with a choice of all lines, only the 1 2 3 and 4 5 6, or none. Stations appear from zoom 13. Leaflet is vendored in `docs/vendor/`; tiles were CARTO's free basemap until 2026-12-09 (see below). `docs/subway.json` comes from the MTA's GTFS feed via `scripts/build_subway.py` (fall 2026 pick); rerun it when service changes. `data.json` now carries `lat`/`lng` (null when unknown).
+
+
+### Free map tiles and the Google map (2026-12-09)
+
+CARTO's free tiles began stamping "API KEY REQUIRED" on every tile in 2026, so the map looked broken. The free map now uses OpenStreetMap's own tiles (`tile.openstreetmap.org`: no key, light use with the attribution shown; the tile request sends the site's origin as Referer, as their policy asks; dark mode darkens the tiles with a CSS filter).
+
+The map also has a Free map / Google / Side by side switch while the owner compares the two. Google's map runs in `docs/google-map.html` + `docs/google-map.js`, an iframe with its own Content-Security-Policy, so this page's policy only adds `frame-src 'self'`. The page sends it the dots, subway and fit with postMessage; a click comes back and shows the restaurant below the map. Those two files are the same in nyc-deals and nyc-eats: keep them identical. Until `KEY` in `google-map.js` is set, the Google side says it has no key. The key must be a browser key restricted to the Maps JavaScript API and the websites `https://kejjeh.github.io/*`, never the Places key. Dynamic Maps loads are free up to 10,000 a month per Google's pricing page, then billed; they happen in visitors' browsers, so the shared ledger can't count them: a daily quota on the key's map loads in the Cloud console is the guard.
 
 ## Next, in order
 

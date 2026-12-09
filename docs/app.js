@@ -147,6 +147,18 @@ export function onMap(rows) {
 /** The lines the "Subway" choice asks for: "all", "123456" (the 1/2/3 and 4/5/6) or "off". */
 export const SUBWAY_CHOICES = { all: null, "123456": ["1", "2", "3", "4", "5", "6"], off: [] };
 
+/** Which map to show: the free one (OpenStreetMap), Google's, or both side by side. */
+export const MAP_ENGINES = ["free", "google", "both"];
+
+/** Where a map should look for these rows, and a key that changes only when that should change:
+ * one restaurant up close, else the box around every row. Null with no rows. */
+export function mapFit(placed, key) {
+  if (!placed.length) return null;
+  if (placed.length === 1) return { key, center: [placed[0].lat, placed[0].lng], zoom: 16 };
+  const lats = placed.map((r) => r.lat), lngs = placed.map((r) => r.lng);
+  return { key, bounds: [[Math.min(...lats), Math.min(...lngs)], [Math.max(...lats), Math.max(...lngs)]] };
+}
+
 /** The subway layer for a choice: the lines drawn and the stations shown, each station keeping only
  * the chosen routes. Routes are display names, so the S shuttles share one label. */
 export function subwayLayer(subway, choice) {
@@ -177,10 +189,11 @@ export function popupText(row) {
 if (typeof document !== "undefined") {
   const $ = (id) => document.getElementById(id);
   const state = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, hhMax: 10, data: null, place: null, family: null,
-    view: "list", subway: "all" };
-  const VIEW_KEY = "nyc-deals.view", SUBWAY_KEY = "nyc-deals.subway";
+    view: "list", subway: "all", engine: "free" };
+  const VIEW_KEY = "nyc-deals.view", SUBWAY_KEY = "nyc-deals.subway", ENGINE_KEY = "nyc-deals.map";
   try {
     if (localStorage.getItem(VIEW_KEY) === "map") state.view = "map";
+    if (MAP_ENGINES.includes(localStorage.getItem(ENGINE_KEY))) state.engine = localStorage.getItem(ENGINE_KEY);
     if (localStorage.getItem(SUBWAY_KEY) in SUBWAY_CHOICES) state.subway = localStorage.getItem(SUBWAY_KEY);
   } catch { /* storage blocked: defaults */ }
   // A link from another of the owner's sites opens one restaurant: #place=<place_id> (family.js).
@@ -266,6 +279,11 @@ if (typeof document !== "undefined") {
   const LEAFLET = "vendor/leaflet-1.9.4/";
   const NYC = [[40.70, -74.02], [40.88, -73.86]];
   const map = { ready: null, L: null, m: null, tiles: null, places: null, subway: null, subwayData: null, drawnSubway: null, fitKey: null, me: null };
+  const gmap = { started: false, ready: false, last: null, rows: [] };
+  let subwayLoad = null;
+  const loadSubway = () => (subwayLoad ||= fetch("subway.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)
+    .then((sub) => { map.subwayData = sub; return sub; }));
+  const shows = (engine) => state.engine === engine || state.engine === "both";
 
   function loadLeaflet() {
     if (map.ready) return map.ready;
@@ -277,8 +295,7 @@ if (typeof document !== "undefined") {
       tag.src = LEAFLET + "leaflet.js"; tag.onload = ok; tag.onerror = () => fail(new Error("leaflet"));
       document.head.append(tag);
     });
-    const subway = fetch("subway.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    map.ready = Promise.all([js, subway]).then(([, sub]) => { map.subwayData = sub; setUpMap(); });
+    map.ready = Promise.all([js, loadSubway()]).then(() => setUpMap());
     return map.ready;
   }
 
@@ -291,9 +308,11 @@ if (typeof document !== "undefined") {
     const L = (map.L = globalThis.L);
     const m = (map.m = L.map("map", { zoomControl: true, attributionControl: true }).fitBounds(NYC));
     m.createPane("subway").style.zIndex = 350;   // under the restaurants (overlayPane is 400)
-    map.tiles = L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark() ? "dark_all" : "light_all"}/{z}/{x}/{y}{r}.png`, {
-      subdomains: "abc", maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a> · Subway: MTA',
+    // OpenStreetMap's own tiles: free, no key, for light use with the attribution shown (CARTO's began asking
+    // for a key in 2026). Their policy wants the site's address in the Referer, which browsers send by default.
+    map.tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19, referrerPolicy: "strict-origin-when-cross-origin",
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Subway: MTA',
     }).addTo(m);
     map.subway = L.layerGroup().addTo(m);
     map.places = L.featureGroup().addTo(m);
@@ -345,18 +364,62 @@ if (typeof document !== "undefined") {
     return box;
   }
 
+  // ------------------------------------------------ Google's map (google-map.html in an iframe)
+  function startGoogle() {
+    if (gmap.started) return;
+    gmap.started = true;
+    addEventListener("message", (e) => {
+      if (e.origin !== location.origin || e.source !== $("gmap").contentWindow || !e.data) return;
+      const m = e.data;
+      if (m.type === "gmap:ready") { gmap.ready = true; if (gmap.last) $("gmap").contentWindow.postMessage(gmap.last, location.origin); }
+      if (m.type === "gmap:status") $("map-note").textContent = m.text;
+      if (m.type === "gmap:located") {
+        $("near-me").disabled = false;
+        if (!m.ok) $("map-note").textContent = "Your location isn't available. Check the browser's permission for this site.";
+      }
+      if (m.type === "gmap:click" && gmap.rows[m.id]) { gmap.shown = gmap.rows[m.id]; $("gmap-detail").replaceChildren(popup(gmap.shown)); }
+    });
+    $("gmap").src = "google-map.html?v=1";
+  }
+
+  async function drawGoogle(placed, fit) {
+    startGoogle();
+    const sub = await loadSubway();
+    if (state.view !== "map" || !shows("google")) return;
+    const accent = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim();
+    const { lines, stations } = subwayLayer(sub, state.subway);
+    gmap.rows = placed;
+    if (!placed.includes(gmap.shown)) $("gmap-detail").replaceChildren();
+    gmap.last = {
+      type: "gmap:show", subwayKey: state.subway, lines, stations, fit, me: null,
+      dots: placed.map((r, id) => ({ id, lat: r.lat, lng: r.lng, title: r.restaurant, color: r.offers ? accent : "#2f6f5e", size: 7 })),
+    };
+    if (gmap.ready) $("gmap").contentWindow.postMessage(gmap.last, location.origin);
+  }
+
   async function drawMap(rows) {
     $("map-note").textContent = "";
+    $("map").hidden = !shows("free");
+    $("gmap").hidden = !shows("google");
+    $("maps").classList.toggle("both", state.engine === "both");
+    for (const b of document.querySelectorAll("[data-engine]")) b.setAttribute("aria-pressed", String(b.dataset.engine === state.engine));
+    const placed = onMap(rows);
+    // Refit when what's asked for changes (a borough, a linked restaurant), not on every filter tweak.
+    const fit = mapFit(placed, `${state.borough}|${state.place}`);
+    const missing = rows.length - placed.length;
+    if (missing) $("map-note").textContent = `${missing} without a known location aren't on the map.`;
+    if (shows("google")) drawGoogle(placed, fit);
+    else $("gmap-detail").replaceChildren();
+    if (!shows("free")) return;
     try { await loadLeaflet(); } catch {
       $("map-note").textContent = "The map could not be loaded. Try again in a minute, or use the list.";
       return;
     }
-    if (state.view !== "map") return;
+    if (state.view !== "map" || !shows("free")) return;
     const L = map.L;
     map.m.invalidateSize();
     drawSubway();
     map.places.clearLayers();
-    const placed = onMap(rows);
     for (const r of placed) {
       const hh = Boolean(r.offers);
       L.circleMarker([r.lat, r.lng], {
@@ -364,14 +427,10 @@ if (typeof document !== "undefined") {
         fillColor: hh ? getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() : "#2f6f5e", fillOpacity: 0.95,
       }).bindPopup(popup(r), { maxWidth: 280 }).addTo(map.places);
     }
-    const missing = rows.length - placed.length;
-    if (missing) $("map-note").textContent = `${missing} without a known location aren't on the map.`;
-    // Refit when what's asked for changes (a borough, a linked restaurant), not on every filter tweak.
-    const fitKey = `${state.borough}|${state.place}`;
-    if (fitKey !== map.fitKey && placed.length) {
-      map.fitKey = fitKey;
-      if (placed.length === 1) map.m.setView([placed[0].lat, placed[0].lng], 16);
-      else map.m.fitBounds(map.places.getBounds(), { padding: [24, 24], maxZoom: 16 });
+    if (fit && fit.key !== map.fitKey) {
+      map.fitKey = fit.key;
+      if (fit.center) map.m.setView(fit.center, fit.zoom);
+      else map.m.fitBounds(fit.bounds, { padding: [24, 24], maxZoom: 16 });
     }
   }
 
@@ -438,11 +497,20 @@ if (typeof document !== "undefined") {
       state.subway = e.target.value;
       try { localStorage.setItem(SUBWAY_KEY, state.subway); } catch { /* fine */ }
       if (map.m) { map.drawnSubway = null; drawSubway(); }
+      if (gmap.started) render();
     });
     $("near-me").addEventListener("click", () => {
-      if (!map.m) return;
+      const free = shows("free") && map.m, google = shows("google") && gmap.ready;
+      if (!free && !google) return;
       $("near-me").disabled = true;
-      map.m.locate({ setView: true, maxZoom: 15, timeout: 10000 });
+      if (free) map.m.locate({ setView: true, maxZoom: 15, timeout: 10000 });
+      if (google) $("gmap").contentWindow.postMessage({ type: "gmap:locate" }, location.origin);
+    });
+    for (const b of document.querySelectorAll("[data-engine]")) b.addEventListener("click", () => {
+      state.engine = b.dataset.engine;
+      try { localStorage.setItem(ENGINE_KEY, state.engine); } catch { /* fine */ }
+      render();
+      if (map.m) map.m.invalidateSize();
     });
     readPlace();
     addEventListener("hashchange", () => { readPlace(); render(); });
