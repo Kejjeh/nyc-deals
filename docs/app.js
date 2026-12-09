@@ -307,6 +307,7 @@ if (typeof document !== "undefined") {
   function setUpMap() {
     const L = (map.L = globalThis.L);
     const m = (map.m = L.map("map", { zoomControl: true, attributionControl: true }).fitBounds(NYC));
+    m.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');   // the credit, without its flag
     m.createPane("subway").style.zIndex = 350;   // under the restaurants (overlayPane is 400)
     // OpenStreetMap's own tiles: free, no key, for light use with the attribution shown (CARTO's began asking
     // for a key in 2026). Their policy wants the site's address in the Referer, which browsers send by default.
@@ -377,9 +378,21 @@ if (typeof document !== "undefined") {
         $("near-me").disabled = false;
         if (!m.ok) $("map-note").textContent = "Your location isn't available. Check the browser's permission for this site.";
       }
-      if (m.type === "gmap:click" && gmap.rows[m.id]) { gmap.shown = gmap.rows[m.id]; $("gmap-detail").replaceChildren(popup(gmap.shown)); }
+      if (m.type === "gmap:click" && gmap.rows[m.id]) showCard(gmap.rows[m.id]);
     });
-    $("gmap").src = "google-map.html?v=1";
+    $("gmap").src = "google-map.html?v=3";
+  }
+
+  // A Google dot's card, over the map: the same box the free map's popup shows.
+  function showCard(row) {
+    gmap.shown = row;
+    $("gmap-detail").replaceChildren(popup(row));
+    $("map-card").hidden = false;
+  }
+  function hideCard() {
+    gmap.shown = null;
+    $("gmap-detail").replaceChildren();
+    $("map-card").hidden = true;
   }
 
   async function drawGoogle(placed, fit) {
@@ -389,7 +402,7 @@ if (typeof document !== "undefined") {
     const accent = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim();
     const { lines, stations } = subwayLayer(sub, state.subway);
     gmap.rows = placed;
-    if (!placed.includes(gmap.shown)) $("gmap-detail").replaceChildren();
+    if (gmap.shown && !placed.includes(gmap.shown)) hideCard();
     gmap.last = {
       type: "gmap:show", subwayKey: state.subway, lines, stations, fit, me: null,
       dots: placed.map((r, id) => ({ id, lat: r.lat, lng: r.lng, title: r.restaurant, color: r.offers ? accent : "#2f6f5e", size: 7 })),
@@ -409,7 +422,7 @@ if (typeof document !== "undefined") {
     const missing = rows.length - placed.length;
     if (missing) $("map-note").textContent = `${missing} without a known location aren't on the map.`;
     if (shows("google")) drawGoogle(placed, fit);
-    else $("gmap-detail").replaceChildren();
+    else hideCard();
     if (!shows("free")) return;
     try { await loadLeaflet(); } catch {
       $("map-note").textContent = "The map could not be loaded. Try again in a minute, or use the list.";
@@ -425,7 +438,7 @@ if (typeof document !== "undefined") {
       L.circleMarker([r.lat, r.lng], {
         radius: 7, weight: 2, color: dark() ? "#141311" : "#fffdf9",
         fillColor: hh ? getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() : "#2f6f5e", fillOpacity: 0.95,
-      }).bindPopup(popup(r), { maxWidth: 280 }).addTo(map.places);
+      }).bindPopup(popup(r), { maxWidth: 280 }).bindTooltip(r.restaurant, { direction: "top", offset: [0, -6] }).addTo(map.places);
     }
     if (fit && fit.key !== map.fitKey) {
       map.fitKey = fit.key;
@@ -506,6 +519,7 @@ if (typeof document !== "undefined") {
       if (free) map.m.locate({ setView: true, maxZoom: 15, timeout: 10000 });
       if (google) $("gmap").contentWindow.postMessage({ type: "gmap:locate" }, location.origin);
     });
+    $("map-card-close").addEventListener("click", hideCard);
     for (const b of document.querySelectorAll("[data-engine]")) b.addEventListener("click", () => {
       state.engine = b.dataset.engine;
       try { localStorage.setItem(ENGINE_KEY, state.engine); } catch { /* fine */ }
