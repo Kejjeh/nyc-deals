@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "repository": "Kejjeh/nyc-deals",
+  "repositoryId": 1467535912,
+  "visibility": "public",
+  "defaultBranch": "main",
+  "mode": "manual",
+  "writeEnabled": false,
+  "releaseEnabled": false,
+  "maxCorrectionRounds": 2
+}
