@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T21:54:26+00:00",
- "today": "2026-12-21",
+ "generated_at": "2026-12-25T05:09:12+00:00",
+ "today": "2026-12-25",
  "caps": {
   "lunch": 45,
   "dinner": 75
@@ -165,7 +165,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://www.bluefinnyc.com/location/blue-fin/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -239,7 +239,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://www.bluefinnyc.com/location/blue-fin/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -350,7 +350,7 @@
    "borough": "Manhattan",
    "neighborhood": "East Village",
    "proof_url": "https://taogroup.com/venues/cathedrale-new-york/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -619,7 +619,7 @@
    "borough": "Manhattan",
    "neighborhood": "West Village",
    "proof_url": "https://www.jackandcharlies118.com/menus/",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -661,7 +661,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://ocean-prime.com/locations-menus/new-york-city/",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "Not on holidays.",
    "rankings": [
     {
@@ -937,7 +937,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Crown Heights (North)",
    "proof_url": "https://www.ardenbk.com/",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -1051,7 +1051,7 @@
    "borough": "Manhattan",
    "neighborhood": "Tribeca-Civic Center",
    "proof_url": "https://www.filenyc.com/menus/",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -1414,7 +1414,7 @@
    "borough": "Manhattan",
    "neighborhood": "Upper West Side (Central)",
    "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -1476,7 +1476,7 @@
    "borough": "Manhattan",
    "neighborhood": "Upper West Side (Central)",
    "proof_url": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side-menus",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "Monday all night.",
    "rankings": [
     {
@@ -1631,7 +1631,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://bondisushi.com/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "rankings": [
     {
@@ -1672,7 +1672,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown South-Flatiron-Union Square",
    "proof_url": "https://bondisushi.com/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "rankings": [
     {
@@ -1713,7 +1713,7 @@
    "borough": "Manhattan",
    "neighborhood": "Tribeca-Civic Center",
    "proof_url": "https://bondisushi.com/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "rankings": [
     {
@@ -1754,7 +1754,7 @@
    "borough": "Manhattan",
    "neighborhood": "Upper East Side-Carnegie Hill",
    "proof_url": "https://bondisushi.com/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "rankings": [
     {
@@ -1795,7 +1795,7 @@
    "borough": "Manhattan",
    "neighborhood": "Upper West Side-Lincoln Square",
    "proof_url": "https://bondisushi.com/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Drink specials too. The site states this for Bondi Sushi as a whole, not per location.",
    "rankings": [
     {
@@ -1839,8 +1839,8 @@
    "borough": "Brooklyn",
    "neighborhood": "Prospect Heights",
    "proof_url": "https://caribsoulbkny.com/events/happy-hour-menu/",
-   "checked_on": "2026-12-08",
-   "notes": "Also 5–6 PM: one hour of open bar with any appetizer bought at full price.",
+   "checked_on": "2026-12-24",
+   "notes": "Also 6–7 PM: house cocktails on the house with any appetizer bought at full price (on the site's home page).",
    "rankings": [
     {
      "site": "NYC Eats",
@@ -2168,7 +2168,7 @@
    "end": "18:00",
    "where": "",
    "cheapest": 5,
-   "cheapest_drink": 6,
+   "cheapest_drink": 7,
    "cheapest_food": 5,
    "offers": [
     {
@@ -2177,16 +2177,16 @@
      "kind": "food"
     },
     {
-     "item": "Drinks",
-     "price": 6,
+     "item": "Wine, spritz or margarita",
+     "price": 7,
      "kind": "drink"
     }
    ],
    "borough": "Manhattan",
    "neighborhood": "West Village",
    "proof_url": "https://foursomenyc.com/",
-   "checked_on": "2026-12-07",
-   "notes": "",
+   "checked_on": "2026-12-24",
+   "notes": "$1 oysters on Thursdays. A pop-up on the same page says drinks are $6.",
    "rankings": [
     {
      "site": "NYC Eats",
@@ -2234,7 +2234,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Crown Heights (North)",
    "proof_url": "https://www.greyzbistro.com/happy-hour",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -2290,7 +2290,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://cafe.hardrock.com/new-york/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -2440,7 +2440,7 @@
    "borough": "Bronx",
    "neighborhood": "Pelham Bay-Country Club-City Island",
    "proof_url": "https://iliostaverna.com/happy-hour-menu/",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -2543,7 +2543,7 @@
    "borough": "Manhattan",
    "neighborhood": "Chelsea-Hudson Yards",
    "proof_url": "https://www.marsannenyc.com/new-york-city-chelsea-marsanne-food-menu/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -2600,7 +2600,7 @@
    "borough": "Manhattan",
    "neighborhood": "Chelsea-Hudson Yards",
    "proof_url": "https://www.marsannenyc.com/new-york-city-chelsea-marsanne-food-menu/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -2757,7 +2757,7 @@
    "borough": "Bronx",
    "neighborhood": "Kingsbridge-Marble Hill",
    "proof_url": "https://www.playoffsnyc.com/our-menus",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -2808,7 +2808,7 @@
    "borough": "Manhattan",
    "neighborhood": "Washington Heights (North)",
    "proof_url": "https://www.theradiohotel.com/eat-drink/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -3038,7 +3038,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://brookfieldplace.sixpoint.com/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "Saturday: all day.",
    "rankings": [
     {
@@ -3122,10 +3122,11 @@
     "tue",
     "wed",
     "thu",
-    "fri"
+    "fri",
+    "sat"
    ],
    "start": "15:00",
-   "end": "17:00",
+   "end": "18:00",
    "where": "",
    "cheapest": 5,
    "cheapest_drink": 5,
@@ -3150,7 +3151,7 @@
    "borough": "Manhattan",
    "neighborhood": "West Village",
    "proof_url": "https://www.theclamnyc.com/menus/",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -3567,7 +3568,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Brownsville",
    "proof_url": "https://www.velvetroombk.com/about-8",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -3684,7 +3685,7 @@
    "borough": "Manhattan",
    "neighborhood": "Upper West Side-Manhattan Valley",
    "proof_url": "https://arcocafe.com/menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -3752,7 +3753,7 @@
    "borough": "Manhattan",
    "neighborhood": "Upper West Side-Lincoln Square",
    "proof_url": "https://www.artecafenyc.com/menus/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -3844,7 +3845,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Fort Greene",
    "proof_url": "https://www.blackforestbrooklyn.com/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Weekdays until 6 PM, except holidays.",
    "rankings": [
     {
@@ -3885,7 +3886,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Downtown Brooklyn-DUMBO-Boerum Hill",
    "proof_url": "https://www.blackforestbrooklyn.com/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Weekdays until 6 PM, except holidays. The site states this for Black Forest Brooklyn as a whole.",
    "rankings": [
     {
@@ -4384,7 +4385,7 @@
    "borough": "Brooklyn",
    "neighborhood": "Downtown Brooklyn-DUMBO-Boerum Hill",
    "proof_url": "https://fogodechao.com/location/brooklyn/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-22",
    "notes": "All day.",
    "rankings": [
     {
@@ -4434,7 +4435,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://fogodechao.com/location/world-trade-center/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "All day.",
    "rankings": [
     {
@@ -4485,7 +4486,7 @@
    "borough": "Manhattan",
    "neighborhood": "SoHo-Little Italy-Hudson Square",
    "proof_url": "https://www.imny.com/location/prime-soho/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -4542,7 +4543,7 @@
    "borough": "Manhattan",
    "neighborhood": "SoHo-Little Italy-Hudson Square",
    "proof_url": "https://www.imny.com/location/prime-soho/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -4596,7 +4597,7 @@
    "borough": "Manhattan",
    "neighborhood": "SoHo-Little Italy-Hudson Square",
    "proof_url": "https://www.imny.com/location/prime-soho/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -4928,7 +4929,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.maddogandbeans.com/financial-district-menu/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -5028,7 +5029,7 @@
    "borough": "Manhattan",
    "neighborhood": "Greenwich Village",
    "proof_url": "https://ribaltanyc.com/menu/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -5276,7 +5277,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://www.amavirestaurants.com/new-york-menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -5320,7 +5321,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://www.amavirestaurants.com/new-york-menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -5362,7 +5363,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://www.amavirestaurants.com/new-york-menu",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -6118,7 +6119,7 @@
    "borough": "Manhattan",
    "neighborhood": "Harlem (North)",
    "proof_url": "https://pontybistroharlem.com/new-york-harlem-ponty-bistro-happy-hours-specials",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -6232,7 +6233,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown-Times Square",
    "proof_url": "https://taogroup.com/venues/tao-uptown-new-york/lucky-hour/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "Lucky Hour.",
    "rankings": [
     {
@@ -6772,7 +6773,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.luckytigernyc.com/happy-hour",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -6828,7 +6829,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.luckytigernyc.com/happy-hour",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -6881,7 +6882,7 @@
    "borough": "Manhattan",
    "neighborhood": "Chelsea-Hudson Yards",
    "proof_url": "https://www.lullanyc.com/menus/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "Aperitivo Hour.",
    "rankings": [
     {
@@ -6936,7 +6937,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.watermarkny.com/menu/happy-hour/",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -6988,7 +6989,7 @@
    "borough": "Manhattan",
    "neighborhood": "Financial District-Battery Park City",
    "proof_url": "https://www.watermarkny.com/menu/happy-hour/",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -7334,7 +7335,7 @@
    "borough": "Manhattan",
    "neighborhood": "East Village",
    "proof_url": "https://www.coopersnyc.com/menus",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -7372,7 +7373,7 @@
    "borough": "Manhattan",
    "neighborhood": "East Village",
    "proof_url": "https://www.coopersnyc.com/menus",
-   "checked_on": "2026-12-07",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -7438,7 +7439,7 @@
    "borough": "Manhattan",
    "neighborhood": "Lower East Side",
    "proof_url": "https://www.msalicenyc.com/menu",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Called Aperitivo Hour. $2 off all beer.",
    "rankings": [
     {
@@ -7744,7 +7745,8 @@
     "tue",
     "wed",
     "thu",
-    "fri"
+    "fri",
+    "sat"
    ],
    "start": "16:00",
    "end": "18:00",
@@ -7772,7 +7774,7 @@
    "borough": "Manhattan",
    "neighborhood": "Murray Hill-Kips Bay",
    "proof_url": "https://www.leonettanyc.com/menus/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -7819,7 +7821,7 @@
    "borough": "Manhattan",
    "neighborhood": "Murray Hill-Kips Bay",
    "proof_url": "https://www.leonettanyc.com/menus/",
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -7860,7 +7862,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown South-Flatiron-Union Square",
    "proof_url": "https://www.plantarestaurants.com/new-york-city-location/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "",
    "rankings": [
     {
@@ -7902,7 +7904,7 @@
    "borough": "Manhattan",
    "neighborhood": "Midtown South-Flatiron-Union Square",
    "proof_url": "https://www.plantarestaurants.com/new-york-city-location/",
-   "checked_on": "2026-12-15",
+   "checked_on": "2026-12-24",
    "notes": "Late night happy hour.",
    "rankings": [
     {
