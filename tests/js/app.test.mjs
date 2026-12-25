@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
-import { boroughs, familyBadges, forPlace, formatDays, formatTime, inWindow, isFresh, matches, matchesHappyHour, money, nycIsoDate, nycNow,
+import { boroughs, familyBadges, filtersForPlace, forPlace, formatDays, formatTime, inWindow, isFresh, matches, matchesHappyHour, money, nycIsoDate, nycNow,
   mapFit, nycWeekday, offersLine, onMap, popupText, priceLine, subwayLayer, windowText } from "../../docs/app.js";
 
 const Family = createRequire(import.meta.url)("../../docs/family.js");
@@ -208,4 +208,29 @@ test("both maps look at the same place: one restaurant up close, else the box ar
   assert.deepEqual(mapFit([{ lat: 40.7, lng: -74 }], "k"), { key: "k", center: [40.7, -74], zoom: 16 });
   assert.deepEqual(mapFit([{ lat: 40.8, lng: -73.9 }, { lat: 40.7, lng: -74 }], "k"),
     { key: "k", bounds: [[40.7, -74], [40.8, -73.9]] });
+});
+
+// The bug: other sites' badges say "Happy hour from $12" and link to #place=<id>, but the page
+// opened with its $10 filter still on, so the linked restaurant's card never showed.
+test("a followed link opens the filters so its restaurant shows, and leaving puts them back", () => {
+  const opening = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, hhMax: 10 };
+  const row = { days: ["mon"], start: "16:00", end: "18:00", borough: "Manhattan", cheapest: 12 };
+  const monAt9 = { day: "mon", time: "09:00" };
+  assert.ok(!matchesHappyHour(row, opening, monAt9));
+
+  const opened = filtersForPlace(opening, "ChIJaaaaaaaaaa", null);
+  assert.ok(matchesHappyHour(row, opened.filters, monAt9));
+  assert.ok(matches(deal, opened.filters, "sun"));
+  assert.deepEqual(opened.saved, opening);
+
+  // Narrowed while on the link, then a second link: still the visitor's own filters that come back.
+  const narrowed = { ...opened.filters, day: "now" };
+  const second = filtersForPlace(narrowed, "ChIJbbbbbbbbbb", opened.saved);
+  assert.ok(matchesHappyHour(row, second.filters, monAt9));
+  assert.deepEqual(filtersForPlace(second.filters, null, second.saved), { filters: opening, saved: null });
+});
+
+test("with no link followed, the filters are left as they are", () => {
+  const mine = { kind: "happy_hours", meal: "any", day: "now", borough: "Bronx", maxPrice: 45, hhMax: 15 };
+  assert.deepEqual(filtersForPlace(mine, null, null), { filters: mine, saved: null });
 });

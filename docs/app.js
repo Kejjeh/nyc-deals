@@ -62,6 +62,16 @@ export function forPlace(deals, placeId) {
   return placeId ? deals.filter((d) => d.place_id === placeId) : deals;
 }
 
+const OPEN_FILTERS = { kind: "all", meal: "any", day: "any", borough: "any", maxPrice: null, hhMax: null };
+
+/** The filters to show when the followed link changes. A link opens every filter, so a badge saying
+ * "Happy hour from $12" never lands on an empty page under the opening $10 filter. `saved` holds the
+ * visitor's own filters while a link is followed; they come back when it is left. */
+export function filtersForPlace(current, placeId, saved) {
+  if (placeId) return { filters: { ...OPEN_FILTERS }, saved: saved || current };
+  return { filters: saved || current, saved: null };
+}
+
 /** Badges family.js knows for a Deal (its health grade, say) that its own Rankings don't already show. */
 export function familyBadges(family, links, d) {
   if (!family || !links || !d.place_id) return [];
@@ -197,7 +207,19 @@ if (typeof document !== "undefined") {
     if (localStorage.getItem(SUBWAY_KEY) in SUBWAY_CHOICES) state.subway = localStorage.getItem(SUBWAY_KEY);
   } catch { /* storage blocked: defaults */ }
   // A link from another of the owner's sites opens one restaurant: #place=<place_id> (family.js).
-  const readPlace = () => { state.place = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null; };
+  let savedFilters = null;   // the visitor's own filters, while a link is followed
+  const readPlace = () => {
+    const place = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null;
+    if (place === state.place) return;
+    state.place = place;
+    const { kind, meal, day, borough, maxPrice, hhMax } = state;
+    const next = filtersForPlace({ kind, meal, day, borough, maxPrice, hhMax }, place, savedFilters);
+    savedFilters = next.saved;
+    Object.assign(state, next.filters);
+    for (const id of ["kind", "meal", "day", "borough"]) $(id).value = state[id];
+    $("max").value = String(state.maxPrice ?? "any");
+    $("hhmax").value = String(state.hhMax ?? "any");
+  };
   const fmtDate = (s) => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
 
   function text(tag, cls, value) {
