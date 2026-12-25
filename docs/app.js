@@ -402,7 +402,7 @@ if (typeof document !== "undefined") {
       }
       if (m.type === "gmap:click" && gmap.rows[m.id]) showCard(gmap.rows[m.id]);
     });
-    $("gmap").src = "google-map.html?v=3";
+    $("gmap").src = "google-map.html?v=4";
   }
 
   // A Google dot's card, over the map: the same box the free map's popup shows.
