@@ -1,6 +1,6 @@
 # 0002. Rankings join on Google place_id
 
-Date: 2026-11-22. Status: accepted (owner, in the design session that started the repo).
+Date: 2026-11-22. Status: accepted (owner, in the design session that started the repo). Where the data is read from changed in ADR 0005.
 
 ## Context
 

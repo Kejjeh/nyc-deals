@@ -34,7 +34,7 @@ def evening(monkeypatch):
 @pytest.fixture
 def files(tmp_path, monkeypatch):
     monkeypatch.setattr(store, "ROOT", tmp_path)
-    for name in ("SET_MENUS", "HAPPY_HOURS", "CHECKS", "RANKINGS", "RECHECK_LIST", "SITE_DATA", "LINKS"):
+    for name in ("SET_MENUS", "HAPPY_HOURS", "CHECKS", "RECHECK_LIST", "SITE_DATA", "LINKS"):
         monkeypatch.setattr(store, name, tmp_path / getattr(store, name).name)
     # These two bind their default path when defined, so the real data/checks.json has to be swapped out here.
     save, load = store.save_checks, store.load_checks
@@ -67,13 +67,14 @@ def test_an_evening_recheck_is_dated_today_in_new_york(evening, files, monkeypat
 
 
 def test_a_season_is_still_running_on_its_last_evening(evening, files):
+    data_dir = files / "nyc-restaurants" / "docs" / "data"
+    data_dir.mkdir(parents=True)
     season = {"season_start": "2026-12-01", "program_end": "2026-12-21", "snapshot_date": "2026-12-14", "restaurants": [
         {"slug": "b", "name": "B", "meal_types_raw": ["$30 Lunch Price"], "links": {"menu": "https://b.example/m"}}]}
-    (files / "s.json").write_text(json.dumps(season), encoding="utf-8")
-    index = files / "seasons.json"
-    index.write_text(json.dumps({"seasons": [
+    (data_dir / "s.json").write_text(json.dumps(season), encoding="utf-8")
+    (data_dir / "seasons.json").write_text(json.dumps({"seasons": [
         {"code": "s", "file": "s.json", "start": "2026-12-01", "end": "2026-12-21"}]}), encoding="utf-8")
-    build.main(["--season-index", str(index)])
+    build.main(["--local", str(files)])
     data = store.read_json(store.SITE_DATA)
     assert data["today"] == "2026-12-21"
     assert "rw-b-lunch-30" in [d["id"] for d in data["deals"]]

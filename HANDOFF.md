@@ -2,7 +2,7 @@
 
 ## State (2026-11-22)
 
-Built from the design session of 2026-11-21/22 (decisions in `GLOSSARY.md` and `docs/adr/`). 56 tests pass. `data/set_menus.json` is empty, and no Restaurant Week season is running, so the site shows its empty state. `data/rankings.json` was built from the local checkouts on 2026-11-22. Counts:
+Built from the design session of 2026-11-21/22 (decisions in `GLOSSARY.md` and `docs/adr/`). 56 tests pass. `data/set_menus.json` is empty, and no Restaurant Week season is running, so the site shows its empty state. Rankings on 2026-11-22:
 
 | Source | Badges | Left out |
 |---|---|---|
@@ -65,4 +65,4 @@ The map also has a Free map / Google / Side by side switch while the owner compa
 ## Known limits
 
 - A Proof page that changes something unrelated to the menu (a new banner) shows as "changed" and goes on the Recheck List. The owner then re-accepts it.
-- Rankings are as fresh as the last `build_rankings.py` run.
+- Rankings are read from the other sites on every build (ADR 0005), so at most a week behind them.
