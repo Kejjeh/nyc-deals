@@ -27,3 +27,5 @@ ADR 0002 built the only join across the owner's sites: `data/rankings.json`, eve
 ## Amendment, 2026-12-08: more indexes in the same shape
 
 A site that publishes its own index as `{site: {name, url}, places: {place_id: {label}}}` joins by one entry in `EXTRA` in `docs/family.js`. `loadLinks()` fetches `links.json` and every `EXTRA` index in parallel and merges each as one more site key, so each site's own badge code is unchanged. One that cannot be loaded is left out. The first is `grade`, the health inspection grade from Kejjeh/nyc-health-grades (`/nyc-health-grades/grades.json`). This page shows those badges next to a Deal's Rankings.
+
+Amended 2026-12-25: `family.js` first reads `/nyc-food/family.json`, where the hub's daily build joins these indexes in a fifth of their size (nyc-food ADR 0003). When that can't be had it reads them itself, as above. So a change to `links.json` reaches the other sites' badges with the hub's next build, up to a day later.
