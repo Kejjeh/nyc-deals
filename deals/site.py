@@ -112,11 +112,16 @@ def build_site(menus: list[SetMenu], checks: dict, rankings_index: dict, today: 
     return data, report
 
 
-def recheck_list_markdown(report: dict, today: date) -> str:
+def recheck_list_markdown(report: dict, today: date, ranking_problems: list[str] = ()) -> str:
     research_stale = [(i, c) for i, c, source in report["stale"] if source == "research"]
     rw_stale = [(i, c) for i, c, source in report["stale"] if source == "restaurant_week"]
     accept = "Check its Proof page, then confirm it with `python scripts/recheck.py --accept <id>`."
     lines = [f"# Recheck List ({today.isoformat()})", "", "Deals and Happy Hours the owner needs to look at.", ""]
+    if ranking_problems:
+        lines += ["## Rankings that could not be refreshed", "",
+                  "The badges from the last build are still shown. If a smaller list is right, run "
+                  "`python scripts/build.py --allow-shrink`.", ""]
+        lines += [f"- {p}" for p in ranking_problems] + [""]
     if report["recheck"]:
         lines += ["## Proof page changed, gone or unreachable", "", accept, ""]
         lines += [f"- `{i}`: {s}" for i, s in report["recheck"]] + [""]
@@ -127,6 +132,6 @@ def recheck_list_markdown(report: dict, today: date) -> str:
         lines += [f"## Restaurant Week, stale (season snapshot more than {STALE_AFTER_DAYS} days old; off the site)", "",
                   "Nothing to accept: these come back when nyc-restaurants publishes a newer snapshot.", ""]
         lines += [f"- `{i}`: snapshot {c}" for i, c in rw_stale] + [""]
-    if not report["recheck"] and not report["stale"]:
+    if not report["recheck"] and not report["stale"] and not ranking_problems:
         lines += ["Nothing to recheck.", ""]
     return "\n".join(lines)

@@ -10,11 +10,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SET_MENUS = ROOT / "data" / "set_menus.json"
 HAPPY_HOURS = ROOT / "data" / "happy_hours.json"
 CHECKS = ROOT / "data" / "checks.json"
-RANKINGS = ROOT / "data" / "rankings.json"
 RECHECK_LIST = ROOT / "data" / "recheck_list.md"
 SITE_DATA = ROOT / "docs" / "data.json"
 LINKS = ROOT / "docs" / "links.json"  # published for the other sites (deals/links.py)
-SEASON_INDEX = "https://kejjeh.github.io/nyc-restaurants/data/seasons.json"
 
 
 def read_json(path: Path) -> dict:
