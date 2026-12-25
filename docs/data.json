@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:12:27+00:00",
+ "generated_at": "2026-12-25T05:14:28+00:00",
  "today": "2026-12-25",
  "caps": {
   "lunch": 45,
@@ -1327,11 +1327,6 @@
      "item": "Cheeseburger sliders",
      "price": 8,
      "kind": "food"
-    },
-    {
-     "item": "Cocktails, from",
-     "price": 8,
-     "kind": "drink"
     },
     {
      "item": "Chicharrón de pollo",
