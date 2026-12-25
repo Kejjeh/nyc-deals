@@ -33,7 +33,7 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 | `deals/rankings.py` | Each source -> `{place_id: badge}`; attach badges to Deals (ADR 0002) |
 | `deals/family.py` | Reads each source from what its site publishes, on every build; keeps the last published badges of one that fails (ADR 0005) |
 | `deals/links.py` | `docs/links.json`: the place_id index every site of the family reads (ADR 0003) |
-| `docs/family.js` | Badges from the other sites + `#place=` links. Copied identically into nyc-eats, nyc-restaurants and omakase |
+| `docs/family.js` | Badges from the other sites + `#place=` links, from nyc-food's `family.json` (its ADR 0003), else `links.json` and the other indexes. Copied identically into the other five sites |
 | `deals/google_ledger.py` | Counts each billed lookup in the Google ledger shared with omakase, nyc-restaurants and nyc-eats |
 | `deals/geo.py` | Neighborhood from coordinates (copied from Omakase; NTA file in `data/geo/`) |
 | `deals/subway.py` | MTA GTFS -> subway lines and stations for the map (weekday daytime service; 6X/7X/FX folded into 6/7/F) |

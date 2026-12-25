@@ -89,6 +89,23 @@ test("family.js: a missing or broken index is null, never an error", async () =>
   assert.deepEqual(await Family.loadLinks(async () => ({ ok: true, json: async () => ok })), ok);
 });
 
+test("family.js reads the packed index in one download, and links.json when it is malformed", async () => {
+  const id = "ChIJ0Zb6HANZwokRnGIntPyqjLQ";
+  const sites = { eats: { name: "NYC Eats", url: "https://kejjeh.github.io/nyc-eats/#place={place_id}" },
+                  grade: { name: "Grades", url: "https://kejjeh.github.io/nyc-health-grades/#place={place_id}" },
+                  hood: { name: "Hub", url: "https://kejjeh.github.io/nyc-food/#place={place_id}" } };
+  const packed = { sites, ids: "Hs5gQ2_aIntPyqjL", labels: { eats: { values: ["score 4.50"], at: [0, 1] } } };
+  const load = async (files) => {
+    const asked = [];
+    const links = await Family.loadLinks(async (u) => { asked.push(u); return { ok: u in files, json: async () => files[u] }; });
+    return { asked, labels: Family.badgesFor(links, id, []).map((b) => b.label) };
+  };
+  assert.deepEqual(await load({ "/nyc-food/family.json": packed }), { asked: ["/nyc-food/family.json"], labels: ["score 4.50"] });
+  const links = { sites, places: { [id]: { eats: "score 4.40" } } };
+  const fell = await load({ "/nyc-food/family.json": { ...packed, ids: "short" }, "/nyc-deals/links.json": links });
+  assert.deepEqual(fell.labels, ["score 4.40"]);
+});
+
 // ---------------------------------------------------------------- Happy Hours (ADR 0004)
 
 const hh = { days: ["mon", "tue", "wed", "thu", "fri"], start: "16:00", end: "18:00", borough: "Brooklyn", cheapest: 6,
