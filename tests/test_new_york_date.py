@@ -5,7 +5,10 @@ The bug: the scripts took `date.today()`. GitHub's runners are on UTC, so a week
 (The 2026-12-21 run was scheduled for 9am and started at 4:53pm.)
 """
 import json
+import os
 import re
+import subprocess
+import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -81,3 +84,12 @@ def test_no_script_reads_the_machines_date():
     used = [p.name for d in ("deals", "scripts") for p in sorted((root / d).glob("*.py"))
             if re.search(r"(?<!`)\bdate\.today\(\)", p.read_text(encoding="utf-8"))]
     assert used == []
+
+
+def test_a_machine_with_no_time_zone_database_is_told_what_to_install():
+    # Windows has none, so a checkout that pulled this change without reinstalling lands here.
+    code = "import sys; sys.modules['tzdata'] = None; import deals.freshness"
+    run = subprocess.run([sys.executable, "-c", code], cwd=Path(__file__).resolve().parent.parent,
+                         env={**os.environ, "PYTHONTZPATH": ""}, capture_output=True, text=True)
+    assert run.returncode != 0
+    assert "pip install -r requirements.txt" in run.stderr

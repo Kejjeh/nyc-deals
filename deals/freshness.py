@@ -11,10 +11,13 @@ decision, 2026-11-22). Checked On is the later of:
 from __future__ import annotations
 
 from datetime import date, datetime, timezone
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 STALE_AFTER_DAYS = 30
-NEW_YORK = ZoneInfo("America/New_York")
+try:
+    NEW_YORK = ZoneInfo("America/New_York")
+except ZoneInfoNotFoundError as e:  # Windows, before the tzdata package is installed
+    raise RuntimeError("No time zone database on this machine. Run: pip install -r requirements.txt") from e
 
 
 def new_york_today(now: datetime | None = None) -> date:
