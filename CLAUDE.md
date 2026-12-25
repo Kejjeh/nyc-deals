@@ -65,11 +65,21 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 - `docs/data.json` changes on every build (its `generated_at`). That's expected.
 - **Do not read into context:** `data/geo/nyc_nta_2020.geojson` (2.4 MB), `docs/subway.json`, `docs/vendor/`. Inspect them with `python -c`.
 
+## Check your work end to end
+
+Run the `verify` skill first (`node .claude/skills/verify/verify.mjs`, ~2 s, offline): it runs the real build on made-up restaurants, then opens the real page and uses it. Expect `VERIFY PASSED`. What to build, how it should look and what is worth protecting: `docs/PRODUCT.md`, `docs/DESIGN.md`, `docs/SECURITY.md`.
+
 ## Before you finish any task
 
 1. `python -m pytest -q` -> `132 passed` (more if you added tests).
 2. `python scripts/build.py` -> exits 0. Read the counts. Out of season, expect `no Restaurant Week season running: 1`.
 3. `git diff --stat` -> only intended files, plus `docs/data.json`, `docs/links.json` and `data/recheck_list.md`.
+
+## Lessons from past mistakes
+
+When a review finds a mistake that could happen again, the fix PR adds a test for it. If a test can't catch it, the PR adds one line here instead. Keep this list short. Drop a line only when a test would catch the mistake anywhere it could happen again.
+
+- A free outside service can change without notice: the old map tiles started printing "API KEY REQUIRED". Look at the live map, not only at a green build (#18).
 
 ## Model routing
 
