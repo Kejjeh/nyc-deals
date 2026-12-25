@@ -14,7 +14,7 @@ Someone in New York who wants to eat or drink well for less, tonight or this wee
 
 ## Principles
 
-1. **Proof or it isn't listed.** Every row links to the restaurant's own page. A roundup finds candidates and proves nothing.
+1. **Proof or it isn't listed.** Every row links to the restaurant's own page or, for a Restaurant Week row with no menu link, to the program's listing. A roundup finds candidates and proves nothing.
 2. **Old means gone.** A row nobody has confirmed in 30 days leaves the site by itself, even if the weekly job never ran.
 3. **The price is what you would pay.** Count a supplement you can't avoid. Count a minimum order. Before tax and tip.
 4. **Unknown is not zero.** A missing borough, location, course count or closing time is shown as unknown or left out, never guessed.

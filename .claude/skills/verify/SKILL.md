@@ -32,9 +32,9 @@ If your change adds a filter, a field or an address the page reads, add it to `w
 
 ## 3. Look at it, for anything visible
 
-Step 1 has no layout engine. It cannot see CSS, dark mode, map tiles, Google's own map or whether the page's Content-Security-Policy blocks something. For a change to markup, styles or the policy, open the page in whatever real browser this session has.
+Step 1 has no layout engine. It cannot see CSS, dark mode, map tiles, Google's own map or whether the page's Content-Security-Policy blocks something. It never hovers over a map dot. For a change to markup, styles or the policy, open the page in whatever real browser this session has.
 
-- `python -m http.server -d docs 8000`, then `http://localhost:8000/`. The other sites' badges need the live site, so expect one or two 404s here.
+- `python -m http.server -d docs 8000`, then `http://localhost:8000/`. The other sites' badges need the live site, so expect four 404s here.
 - Check a wide window and a phone width (375x812), List and Map, light and dark.
 - If the browser can't reach localhost, look at the live site after the merge and say that is what you did.
 

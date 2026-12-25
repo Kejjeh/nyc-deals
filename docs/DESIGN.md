@@ -24,4 +24,4 @@ Lines marked **(inferred)** were read from the page and its code, not from anyth
 - The view, map and subway choices are remembered on that device. **(inferred)**
 - No framework and no build step for the page. Logic goes in pure functions in `docs/app.js`, tested in `tests/js`.
 - Four files are shared copies: `docs/family.js`, `docs/google-map.html`, `docs/google-map.js` and `deals/google_ledger.py`. Keep them identical to the copies their headers name.
-- A changed script gets a new `?v=` number in `docs/index.html`. **(inferred)**
+- A changed script gets a new `?v=` number in every file that loads it. **(inferred)**

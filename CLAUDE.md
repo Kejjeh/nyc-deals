@@ -77,9 +77,8 @@ Run the `verify` skill first (`node .claude/skills/verify/verify.mjs`, ~2 s, off
 
 ## Lessons from past mistakes
 
-When a review finds a mistake that could happen again, the fix PR adds a test for it. If a test can't catch it, the PR adds one line here instead. Keep this list short, and drop a line once a test covers it.
+When a review finds a mistake that could happen again, the fix PR adds a test for it. If a test can't catch it, the PR adds one line here instead. Keep this list short. Drop a line only when a test would catch the mistake anywhere it could happen again.
 
-- Dates are New York's. CI runs in UTC, where it is already tomorrow from 7 pm (8 pm in summer). Use `new_york_today()`, never `date.today()` (#23).
 - A free outside service can change without notice: the old map tiles started printing "API KEY REQUIRED". Look at the live map, not only at a green build (#18).
 
 ## Model routing
