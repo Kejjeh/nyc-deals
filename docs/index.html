@@ -36,7 +36,9 @@ h1 { font: 600 28px/1.15 Georgia, "Times New Roman", serif; margin: 0; }
 h1 span { color: var(--accent); }
 .lede { color: var(--ink-2); margin: 8px 0 0; max-width: 62ch; font-size: 14px; }
 .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 22px 0 10px; }
-.filters label { font-size: 12px; color: var(--ink-2); display: grid; gap: 4px; }
+.filters label { font-size: 12px; color: var(--ink-2); display: grid; gap: 4px; min-width: 0; }
+.filters select { width: 100%; min-width: 0; }  /* a long choice must not push the page wider than a phone */
+@media (max-width: 420px) { .filters label:last-child { grid-column: 1 / -1; } }  /* its choices are too long for half a phone */
 select { font: inherit; font-size: 14px; padding: 7px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); }
 .count { font-size: 13px; color: var(--ink-3); margin: 0 0 10px; }
 ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
