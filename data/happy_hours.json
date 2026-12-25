@@ -1532,12 +1532,52 @@
    "where": "",
    "offers": [
     {
+     "item": "Draft beer",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "French fries",
+     "price": 4,
+     "kind": "food"
+    },
+    {
      "item": "Tacos, 2 for",
      "price": 5,
      "kind": "food"
     },
     {
+     "item": "Margarita, mojito, mimosa or sangria",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Shots",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Onion rings",
+     "price": 7,
+     "kind": "food"
+    },
+    {
      "item": "Chicken quesadilla",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Loaded nachos",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Guacamole",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Cheeseburger sliders",
      "price": 8,
      "kind": "food"
     },
@@ -1556,7 +1596,7 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
-   "notes": "",
+   "notes": "Jumbo wings are listed at $1, without saying how many.",
    "place_id": "ChIJBSmBtZfzwokRBFWXpuSb0q0",
    "lat": 40.8807045,
    "lng": -73.9026152,
@@ -2477,8 +2517,8 @@
      "kind": "food"
     },
     {
-     "item": "Drinks",
-     "price": 6,
+     "item": "Wine, spritz or margarita",
+     "price": 7,
      "kind": "drink"
     }
    ],
@@ -2486,7 +2526,7 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-07",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
-   "notes": "",
+   "notes": "$1 oysters on Thursdays. A pop-up on the same page says drinks are $6.",
    "place_id": "ChIJpwziPABZwokRSbS8krTax2s",
    "lat": 40.7323265,
    "lng": -74.0022166,
@@ -3021,10 +3061,11 @@
     "tue",
     "wed",
     "thu",
-    "fri"
+    "fri",
+    "sat"
    ],
    "start": "15:00",
-   "end": "17:00",
+   "end": "18:00",
    "where": "",
    "offers": [
     {
@@ -3487,8 +3528,28 @@
    "where": "",
    "offers": [
     {
+     "item": "Non-alcoholic IPA",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Draft beer, selected",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
      "item": "Draft cocktails",
      "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "House spirits or select wines",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Beer and a shot",
+     "price": 12,
      "kind": "drink"
     }
    ],
@@ -3517,8 +3578,28 @@
    "where": "",
    "offers": [
     {
+     "item": "Non-alcoholic IPA",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Draft beer, selected",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
      "item": "Draft cocktails",
      "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "House spirits or select wines",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Beer and a shot",
+     "price": 12,
      "kind": "drink"
     }
    ],
@@ -5276,7 +5357,8 @@
     "tue",
     "wed",
     "thu",
-    "fri"
+    "fri",
+    "sat"
    ],
    "start": "16:00",
    "end": "18:00",
@@ -6659,7 +6741,7 @@
    "seen_on": "2026-12-08",
    "checked_on": "2026-12-08",
    "discovered_via": "find_happy_hours.py crawl of the restaurant's own site",
-   "notes": "Also 5–6 PM: one hour of open bar with any appetizer bought at full price.",
+   "notes": "Also 6–7 PM: house cocktails on the house with any appetizer bought at full price (on the site's home page).",
    "place_id": "ChIJQf-K2qZbwokRDcKVp-mM5Ig",
    "lat": 40.6783212,
    "lng": -73.9641432,

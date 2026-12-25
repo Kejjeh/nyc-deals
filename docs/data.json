@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T21:54:26+00:00",
- "today": "2026-12-21",
+ "generated_at": "2026-12-25T05:14:28+00:00",
+ "today": "2026-12-25",
  "caps": {
   "lunch": 45,
   "dinner": 75
@@ -1261,6 +1261,102 @@
    "lng": -73.90156
   },
   {
+   "id": "playoffs-sport-lounge-hh",
+   "restaurant": "Playoffs Sport Lounge",
+   "address": "5668 Broadway, Bronx, NY 10463",
+   "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri"
+   ],
+   "start": "17:00",
+   "end": "20:00",
+   "where": "",
+   "cheapest": 4,
+   "cheapest_drink": 4,
+   "cheapest_food": 4,
+   "offers": [
+    {
+     "item": "Draft beer",
+     "price": 4,
+     "kind": "drink"
+    },
+    {
+     "item": "French fries",
+     "price": 4,
+     "kind": "food"
+    },
+    {
+     "item": "Tacos, 2 for",
+     "price": 5,
+     "kind": "food"
+    },
+    {
+     "item": "Margarita, mojito, mimosa or sangria",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Shots",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Onion rings",
+     "price": 7,
+     "kind": "food"
+    },
+    {
+     "item": "Chicken quesadilla",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Loaded nachos",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Guacamole",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Cheeseburger sliders",
+     "price": 8,
+     "kind": "food"
+    },
+    {
+     "item": "Chicharrón de pollo",
+     "price": 10,
+     "kind": "food"
+    },
+    {
+     "item": "Classic burger",
+     "price": 15,
+     "kind": "food"
+    }
+   ],
+   "borough": "Bronx",
+   "neighborhood": "Kingsbridge-Marble Hill",
+   "proof_url": "https://www.playoffsnyc.com/our-menus",
+   "checked_on": "2026-12-07",
+   "notes": "Jumbo wings are listed at $1, without saying how many.",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.23",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJBSmBtZfzwokRBFWXpuSb0q0"
+    }
+   ],
+   "place_id": "ChIJBSmBtZfzwokRBFWXpuSb0q0",
+   "lat": 40.8807,
+   "lng": -73.90262
+  },
+  {
    "id": "royal-fusion-hh",
    "restaurant": "Royal Fusion",
    "address": "3168 E Tremont Ave, Bronx, NY 10461",
@@ -1840,7 +1936,7 @@
    "neighborhood": "Prospect Heights",
    "proof_url": "https://caribsoulbkny.com/events/happy-hour-menu/",
    "checked_on": "2026-12-08",
-   "notes": "Also 5–6 PM: one hour of open bar with any appetizer bought at full price.",
+   "notes": "Also 6–7 PM: house cocktails on the house with any appetizer bought at full price (on the site's home page).",
    "rankings": [
     {
      "site": "NYC Eats",
@@ -1908,6 +2004,123 @@
    "place_id": "ChIJD1nl_lBawokRmefauQpPr7Q",
    "lat": 40.68459,
    "lng": -73.99214
+  },
+  {
+   "id": "coopers-hh",
+   "restaurant": "Cooper's Craft & Cocktails",
+   "address": "87 2nd Ave, New York, NY 10003",
+   "days": [
+    "mon",
+    "tue",
+    "wed"
+   ],
+   "start": "12:00",
+   "end": "21:00",
+   "where": "",
+   "cheapest": 5,
+   "cheapest_drink": 5,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Non-alcoholic IPA",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Draft beer, selected",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Draft cocktails",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "House spirits or select wines",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Beer and a shot",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "East Village",
+   "proof_url": "https://www.coopersnyc.com/menus",
+   "checked_on": "2026-12-07",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.42",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGSGOWZtZwokRlIEcbFo4FjE"
+    }
+   ],
+   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
+   "lat": 40.72698,
+   "lng": -73.98906
+  },
+  {
+   "id": "coopers-hh-thu-fri",
+   "restaurant": "Cooper's Craft & Cocktails",
+   "address": "87 2nd Ave, New York, NY 10003",
+   "days": [
+    "thu",
+    "fri"
+   ],
+   "start": "12:00",
+   "end": "19:00",
+   "where": "",
+   "cheapest": 5,
+   "cheapest_drink": 5,
+   "cheapest_food": null,
+   "offers": [
+    {
+     "item": "Non-alcoholic IPA",
+     "price": 5,
+     "kind": "drink"
+    },
+    {
+     "item": "Draft beer, selected",
+     "price": 7,
+     "kind": "drink"
+    },
+    {
+     "item": "Draft cocktails",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "House spirits or select wines",
+     "price": 10,
+     "kind": "drink"
+    },
+    {
+     "item": "Beer and a shot",
+     "price": 12,
+     "kind": "drink"
+    }
+   ],
+   "borough": "Manhattan",
+   "neighborhood": "East Village",
+   "proof_url": "https://www.coopersnyc.com/menus",
+   "checked_on": "2026-12-07",
+   "notes": "",
+   "rankings": [
+    {
+     "site": "NYC Eats",
+     "key": "eats",
+     "label": "NYC Eats score 4.42",
+     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGSGOWZtZwokRlIEcbFo4FjE"
+    }
+   ],
+   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
+   "lat": 40.72698,
+   "lng": -73.98906
   },
   {
    "id": "drips-hh",
@@ -2168,7 +2381,7 @@
    "end": "18:00",
    "where": "",
    "cheapest": 5,
-   "cheapest_drink": 6,
+   "cheapest_drink": 7,
    "cheapest_food": 5,
    "offers": [
     {
@@ -2177,8 +2390,8 @@
      "kind": "food"
     },
     {
-     "item": "Drinks",
-     "price": 6,
+     "item": "Wine, spritz or margarita",
+     "price": 7,
      "kind": "drink"
     }
    ],
@@ -2186,7 +2399,7 @@
    "neighborhood": "West Village",
    "proof_url": "https://foursomenyc.com/",
    "checked_on": "2026-12-07",
-   "notes": "",
+   "notes": "$1 oysters on Thursdays. A pop-up on the same page says drinks are $6.",
    "rankings": [
     {
      "site": "NYC Eats",
@@ -2716,62 +2929,6 @@
    "lng": -73.98034
   },
   {
-   "id": "playoffs-sport-lounge-hh",
-   "restaurant": "Playoffs Sport Lounge",
-   "address": "5668 Broadway, Bronx, NY 10463",
-   "days": [
-    "mon",
-    "tue",
-    "wed",
-    "thu",
-    "fri"
-   ],
-   "start": "17:00",
-   "end": "20:00",
-   "where": "",
-   "cheapest": 5,
-   "cheapest_drink": null,
-   "cheapest_food": 5,
-   "offers": [
-    {
-     "item": "Tacos, 2 for",
-     "price": 5,
-     "kind": "food"
-    },
-    {
-     "item": "Chicken quesadilla",
-     "price": 8,
-     "kind": "food"
-    },
-    {
-     "item": "Chicharrón de pollo",
-     "price": 10,
-     "kind": "food"
-    },
-    {
-     "item": "Classic burger",
-     "price": 15,
-     "kind": "food"
-    }
-   ],
-   "borough": "Bronx",
-   "neighborhood": "Kingsbridge-Marble Hill",
-   "proof_url": "https://www.playoffsnyc.com/our-menus",
-   "checked_on": "2026-12-07",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.23",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJBSmBtZfzwokRBFWXpuSb0q0"
-    }
-   ],
-   "place_id": "ChIJBSmBtZfzwokRBFWXpuSb0q0",
-   "lat": 40.8807,
-   "lng": -73.90262
-  },
-  {
    "id": "radio-restaurant-hh",
    "restaurant": "Radio Restaurant",
    "address": "2420 Amsterdam Ave, New York, NY 10033",
@@ -3122,10 +3279,11 @@
     "tue",
     "wed",
     "thu",
-    "fri"
+    "fri",
+    "sat"
    ],
    "start": "15:00",
-   "end": "17:00",
+   "end": "18:00",
    "where": "",
    "cheapest": 5,
    "cheapest_drink": 5,
@@ -7310,83 +7468,6 @@
    "lng": -73.8997
   },
   {
-   "id": "coopers-hh",
-   "restaurant": "Cooper's Craft & Cocktails",
-   "address": "87 2nd Ave, New York, NY 10003",
-   "days": [
-    "mon",
-    "tue",
-    "wed"
-   ],
-   "start": "12:00",
-   "end": "21:00",
-   "where": "",
-   "cheapest": 10,
-   "cheapest_drink": 10,
-   "cheapest_food": null,
-   "offers": [
-    {
-     "item": "Draft cocktails",
-     "price": 10,
-     "kind": "drink"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "East Village",
-   "proof_url": "https://www.coopersnyc.com/menus",
-   "checked_on": "2026-12-07",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.42",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGSGOWZtZwokRlIEcbFo4FjE"
-    }
-   ],
-   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
-   "lat": 40.72698,
-   "lng": -73.98906
-  },
-  {
-   "id": "coopers-hh-thu-fri",
-   "restaurant": "Cooper's Craft & Cocktails",
-   "address": "87 2nd Ave, New York, NY 10003",
-   "days": [
-    "thu",
-    "fri"
-   ],
-   "start": "12:00",
-   "end": "19:00",
-   "where": "",
-   "cheapest": 10,
-   "cheapest_drink": 10,
-   "cheapest_food": null,
-   "offers": [
-    {
-     "item": "Draft cocktails",
-     "price": 10,
-     "kind": "drink"
-    }
-   ],
-   "borough": "Manhattan",
-   "neighborhood": "East Village",
-   "proof_url": "https://www.coopersnyc.com/menus",
-   "checked_on": "2026-12-07",
-   "notes": "",
-   "rankings": [
-    {
-     "site": "NYC Eats",
-     "key": "eats",
-     "label": "NYC Eats score 4.42",
-     "url": "https://kejjeh.github.io/nyc-eats/#place=ChIJGSGOWZtZwokRlIEcbFo4FjE"
-    }
-   ],
-   "place_id": "ChIJGSGOWZtZwokRlIEcbFo4FjE",
-   "lat": 40.72698,
-   "lng": -73.98906
-  },
-  {
    "id": "ms-alice-hh",
    "restaurant": "Ms. Alice",
    "address": "79 Rivington St, New York, NY 10002",
@@ -7744,7 +7825,8 @@
     "tue",
     "wed",
     "thu",
-    "fri"
+    "fri",
+    "sat"
    ],
    "start": "16:00",
    "end": "18:00",
