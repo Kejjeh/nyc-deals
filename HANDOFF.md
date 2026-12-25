@@ -25,7 +25,7 @@ Bronx (added later the same day): Royal Fusion, Bronx Alehouse and Suyo Gastrofu
 
 All 20 were accepted 2026-12-08 (PR 12).
 
-### More happy hours near the owner (2026-12-08, second pass)
+### More happy hours (2026-12-08, second pass)
 
 Search priority: 1) the Bronx, 2) Manhattan near the 1/2/3 or 4/5/6, 3) Brooklyn near the same lines. `scripts/find_happy_hours.py` crawled every NYC Eats restaurant's own site in those areas on the owner's PC (`research/candidates/`: Bronx 34 of 583 sites mention a happy hour, Manhattan within 400 m of a 1/2/3/4/5/6 station 465 of 2,356, Brooklyn 35 of 246). Claude added the ones whose own page gives days, times and prices: 69 rows (Bronx 15 rows for 10 restaurants, Brooklyn 10, Manhattan 44 for 37 restaurants). 66 got place_ids free from NYC Eats; The Rutherford has no building number in NYC Eats.
 
