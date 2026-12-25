@@ -8,7 +8,7 @@ A public, year-round list of New York City fixed-price menus that are cheap enou
 
 ```bash
 pip install -r requirements.txt            # pytest only
-python -m pytest -q                        # ~0.8s, offline. Expect: 114 passed
+python -m pytest -q                        # ~0.8s, offline. Expect: 120 passed
 python scripts/build.py                    # -> docs/data.json, docs/links.json + data/recheck_list.md (fetches nyc-restaurants' public season index; free)
 python scripts/build_subway.py             # MTA GTFS (free) -> docs/subway.json, the map's subway layer. Rerun when the MTA changes service
 python scripts/recheck.py                  # fetch every research Proof page (Set Menus and Happy Hours) -> data/checks.json (free)
@@ -66,7 +66,7 @@ python -m http.server -d docs 8000         # view the site (file:// can't fetch 
 
 ## Before you finish any task
 
-1. `python -m pytest -q` -> `114 passed` (more if you added tests).
+1. `python -m pytest -q` -> `120 passed` (more if you added tests).
 2. `python scripts/build.py` -> exits 0. Read the counts. Out of season, expect `no Restaurant Week season running: 1`.
 3. `git diff --stat` -> only intended files, plus `docs/data.json`, `docs/links.json` and `data/recheck_list.md`.
 

@@ -19,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from deals import store  # noqa: E402
+from deals.freshness import new_york_today  # noqa: E402
 from deals.restaurant_week import set_menus_from_season  # noqa: E402
 from deals.links import build_links  # noqa: E402
 from deals.site import build_site, recheck_list_markdown  # noqa: E402
@@ -47,7 +48,7 @@ def restaurant_week(index_source: str, today: date):
 
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--today", type=date.fromisoformat, default=date.today())
+    ap.add_argument("--today", type=date.fromisoformat, default=new_york_today())
     ap.add_argument("--season-index", default=store.SEASON_INDEX)
     ap.add_argument("--no-restaurant-week", action="store_true")
     args = ap.parse_args(argv)

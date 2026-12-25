@@ -31,11 +31,11 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import urllib.robotparser
-from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from deals.freshness import new_york_today  # noqa: E402
 from deals.recheck import visible_text  # noqa: E402
 
 STATIONS_URL = "https://data.ny.gov/api/views/39hk-dx4f/rows.csv?accessType=DOWNLOAD"
@@ -210,11 +210,11 @@ def main(argv=None) -> None:
             if res["pages"]:
                 print(f"  [{i}/{len(todo)}] {res['name']}: {sum(len(p['snippets']) for p in res['pages'])} mention(s)")
     hits = [r for r in results if r["pages"]]
-    out = Path(args.out or f"research/candidates/{args.borough.lower()}-{date.today().isoformat()}.json")
+    out = Path(args.out or f"research/candidates/{args.borough.lower()}-{new_york_today().isoformat()}.json")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"_doc": "Happy hour CANDIDATES from scripts/find_happy_hours.py: text from each "
                                "restaurant's own pages. Not rows; read each before adding it to data/happy_hours.json.",
-                               "made": date.today().isoformat(), "borough": args.borough, "near_lines": args.near_lines,
+                               "made": new_york_today().isoformat(), "borough": args.borough, "near_lines": args.near_lines,
                                "read": len(results), "errors": sum(1 for r in results if r["error"]),
                                "candidates": hits}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(hits)} of {len(results)} sites mention a happy hour -> {out}")

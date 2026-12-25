@@ -18,6 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from deals import store  # noqa: E402
+from deals.freshness import new_york_today  # noqa: E402
 from deals.recheck import Check, Fetched, classify, fetch  # noqa: E402
 
 
@@ -64,7 +65,7 @@ def accept(path: Path, menu_ids: list[str], fetch_fn, today: date, happy_hours: 
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--accept", nargs="+", metavar="ID")
-    ap.add_argument("--today", type=date.fromisoformat, default=date.today())
+    ap.add_argument("--today", type=date.fromisoformat, default=new_york_today())
     args = ap.parse_args(argv)
     if args.accept:
         for mid in accept(store.SET_MENUS, args.accept, fetch, args.today):
