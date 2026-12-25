@@ -23,7 +23,7 @@ AWARDS_URL = "https://kejjeh.github.io/nyc-restaurants/#place={pid}"
 OMAKASE_LIST_NAMES = {"dimsum": "Dim sum"}
 
 
-def omakase_badges(rows: list[dict], ratings_cache: dict, list_name: str) -> tuple[dict, dict]:
+def omakase_badges(rows: list[dict], list_name: str) -> tuple[dict, dict]:
     """One Omakase cuisine list: rank by composite rating; only trusted Google matches carry a place_id."""
     ranked = sorted((r for r in rows if r.get("composite_rating") is not None),
                     key=lambda r: r["composite_rating"], reverse=True)
@@ -33,7 +33,7 @@ def omakase_badges(rows: list[dict], ratings_cache: dict, list_name: str) -> tup
         if not r.get("google_trusted"):
             report["untrusted Google match"] += 1
             continue
-        pid = (ratings_cache.get(r["name"]) or {}).get("place_id")
+        pid = r.get("place_id")
         if not pid:
             report["no place_id"] += 1
             continue
@@ -56,9 +56,10 @@ def nyc_eats_badges(rows: list[dict]) -> tuple[dict, dict]:
     return badges, dict(report)
 
 
-def nyc_restaurants_badges(venues: list[dict], top_honor_labels: dict) -> tuple[dict, dict]:
+def nyc_restaurants_badges(venues: list[dict]) -> tuple[dict, dict]:
     """The award roster: each open venue's top honor. A place_id two venues share is
-    left out, because one of the two Google matches is wrong and we cannot tell which."""
+    left out, because one of the two Google matches is wrong and we cannot tell which. (The
+    roster already publishes such a place_id as null; this holds if it ever stops.)"""
     counts = Counter(v["place_id"] for v in venues if v.get("place_id"))
     badges, report = {}, Counter()
     for v in venues:
@@ -69,10 +70,10 @@ def nyc_restaurants_badges(venues: list[dict], top_honor_labels: dict) -> tuple[
             report["shared place_id (left out)"] += 1
         elif v.get("status") == "closed":
             report["closed"] += 1
-        elif not top_honor_labels.get(v["venue_slug"]):
+        elif not v.get("top_honor_label"):
             report["no award"] += 1
         else:
-            badges[pid] = {"site": "NYC award roster", "key": "roster", "label": top_honor_labels[v["venue_slug"]],
+            badges[pid] = {"site": "NYC award roster", "key": "roster", "label": v["top_honor_label"],
                            "url": AWARDS_URL.format(pid=pid)}
             report["badges"] += 1
     return badges, dict(report)

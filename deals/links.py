@@ -43,7 +43,7 @@ def build_links(rankings_index: dict[str, list[dict]], deals: list[dict], happy_
     for pid, badges in rankings_index.items():
         for b in badges:
             if b.get("key") not in SITES:
-                raise ValueError(f"badge for {pid} has no known key ({b.get('key')!r}); rebuild data/rankings.json")
+                raise ValueError(f"badge for {pid} has no known key ({b.get('key')!r}); add it to SITES")
             places.setdefault(pid, {})[b["key"]] = b["label"]
     # Deals are sorted cheapest first per course, so the first Deal of a place is its best one.
     for d in deals:
@@ -56,7 +56,7 @@ def build_links(rankings_index: dict[str, list[dict]], deals: list[dict], happy_
     kept = {pid: v for pid, v in sorted(places.items()) if len(v) >= 2 or "deal" in v or "happy_hour" in v}
     return {
         "_doc": "place_id -> what each site of the family says about it. Built by scripts/build.py "
-                "from data/rankings.json and the Deals. Do not hand-edit. Format: deals/links.py.",
+                "from the sites' published data and the Deals. Do not hand-edit. Format: deals/links.py.",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "sites": SITES,
         "places": kept,

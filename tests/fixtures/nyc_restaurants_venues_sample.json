@@ -1,23 +1,23 @@
 [
  {
-  "venue_slug": "100-feast",
+  "slug": "le-bernardin",
+  "name": "Le Bernardin",
+  "place_id": "ChIJV7QQ6kdZwokRax4615zpSGU",
+  "status": "open",
+  "top_honor_label": "Three Michelin stars"
+ },
+ {
+  "slug": "100-feast",
   "name": "100 Feast",
   "place_id": "ChIJf83T8ghbwokRZ8mODC62yPI",
-  "top_honor": null,
-  "status": "open"
+  "status": "open",
+  "top_honor_label": null
  },
  {
-  "venue_slug": "1803-nyc",
-  "name": "1803 NYC",
-  "place_id": "ChIJ0yKXaB9awokR6WFqdEE9aBY",
-  "top_honor": null,
-  "status": "open"
- },
- {
-  "venue_slug": "five-napkin-burger-hells-kitchen",
+  "slug": "five-napkin-burger-hells-kitchen",
   "name": "5 Napkin Burger - Hell's Kitchen",
   "place_id": null,
-  "top_honor": null,
-  "status": "open"
+  "status": "open",
+  "top_honor_label": null
  }
 ]

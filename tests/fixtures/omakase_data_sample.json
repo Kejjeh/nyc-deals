@@ -49,7 +49,8 @@
   "closed_override": null,
   "temporarily_closed": false,
   "business_status": "OPERATIONAL",
-  "caveat": null
+  "caveat": null,
+  "place_id": "ChIJw47zKvxYwokRgD1Zt5Licyo"
  },
  {
   "name": "Akimori",
@@ -100,7 +101,8 @@
   "closed_override": null,
   "temporarily_closed": false,
   "business_status": "OPERATIONAL",
-  "caveat": null
+  "caveat": null,
+  "place_id": "ChIJNSEUTU9ZwokRyxzObSHsO3Y"
  },
  {
   "name": "Inase",
@@ -156,6 +158,7 @@
   "closed_override": true,
   "temporarily_closed": false,
   "business_status": "OPERATIONAL",
-  "caveat": null
+  "caveat": null,
+  "place_id": null
  }
 ]

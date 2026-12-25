@@ -2,7 +2,7 @@
 
 ## State (2026-11-22)
 
-Built from the design session of 2026-11-21/22 (decisions in `GLOSSARY.md` and `docs/adr/`). 56 tests pass. `data/set_menus.json` is empty, and no Restaurant Week season is running, so the site shows its empty state. `data/rankings.json` was built from the local checkouts on 2026-11-22. Counts:
+Built from the design session of 2026-11-21/22 (decisions in `GLOSSARY.md` and `docs/adr/`). 56 tests pass. `data/set_menus.json` is empty, and no Restaurant Week season is running, so the site shows its empty state. Rankings on 2026-11-22:
 
 | Source | Badges | Left out |
 |---|---|---|
@@ -39,7 +39,7 @@ Next: run `python scripts/recheck.py --accept <ids>` for any row whose proof isn
 
 ### Happy hours re-read (2026-12-24)
 
-The December 21 Recheck marked 59 of 148 happy hours "changed" and could not reach one more. Claude re-read those pages (WebFetch, and Chrome for a few). 54 rows have a new Checked On: 50 still say the same, and The Clam, Leonetta, Foursome and Carib-Soul BK were corrected. Six could not be confirmed and keep their old date, so they drop off the site 30 days after it: El Vez (2 rows), Dos Caminos Lexington (3) and Toast 125. The stored fingerprints were not touched (`recheck.py --accept` needs the owner's PC), so these rows stay on the Recheck List.
+The December 21 Recheck marked 59 of 148 happy hours "changed" and could not reach one more. Claude re-read those pages (WebFetch, and Chrome for a few). 54 rows have a new Checked On: 50 still say the same, and The Clam, Leonetta, Foursome and Carib-Soul BK were corrected. The owner accepted these 54 once, on 2026-12-25; the rule in `GLOSSARY.md` (only an unchanged Recheck or the owner renews Checked On) stays, and issue 26 is still open. Six could not be confirmed and keep their old date, so they drop off the site 30 days after it: El Vez (2 rows), Dos Caminos Lexington (3) and Toast 125. The stored fingerprints were not touched (`recheck.py --accept` needs the owner's PC), so these rows stay on the Recheck List.
 
 ## Map (2026-12-08)
 
@@ -69,4 +69,4 @@ The map also has a Free map / Google / Side by side switch while the owner compa
 ## Known limits
 
 - A Proof page that changes something unrelated to the menu (a new banner) shows as "changed" and goes on the Recheck List. The owner then re-accepts it.
-- Rankings are as fresh as the last `build_rankings.py` run.
+- Rankings are read from the other sites on every build (ADR 0005), so at most a week behind them.
