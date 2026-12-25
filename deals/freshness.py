@@ -10,9 +10,23 @@ decision, 2026-11-22). Checked On is the later of:
 """
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 STALE_AFTER_DAYS = 30
+try:
+    NEW_YORK = ZoneInfo("America/New_York")
+except ZoneInfoNotFoundError as e:  # Windows, before the tzdata package is installed
+    raise RuntimeError("No time zone database on this machine. Run: pip install -r requirements.txt") from e
+
+
+def new_york_today(now: datetime | None = None) -> date:
+    """Today's date in New York. Every date the project stores or compares is a New York date, and
+    `date.today()` is the machine's: on GitHub's UTC runners it is already tomorrow from 7 or 8pm."""
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        raise ValueError("new_york_today needs an aware datetime")
+    return now.astimezone(NEW_YORK).date()
 
 
 def effective_checked_on(owner_checked_on: str, proof_hash: str | None, check) -> str:

@@ -25,13 +25,13 @@ import re
 import sys
 import unicodedata
 import urllib.request
-from datetime import date
 from difflib import SequenceMatcher
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from deals import store  # noqa: E402
+from deals.freshness import new_york_today  # noqa: E402
 from deals.google_ledger import QuotaExhausted, reserve  # noqa: E402
 
 COST_PER_LOOKUP = 0.032
@@ -88,7 +88,7 @@ def search(name: str, address: str, key: str) -> dict | None:
 
 def decide(menu_name: str, place: dict | None) -> dict:
     """Fields to store for one lookup result: trusted match, or only a note."""
-    today = date.today().isoformat()
+    today = new_york_today().isoformat()
     if not place:
         return {"place_match": f"no Google result ({today})"}
     google_name = (place.get("displayName") or {}).get("text", "")

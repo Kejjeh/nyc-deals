@@ -20,12 +20,12 @@ import re
 import sys
 import unicodedata
 import urllib.request
-from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from deals import store  # noqa: E402
+from deals.freshness import new_york_today  # noqa: E402
 
 NYC_EATS_DATA = "https://kejjeh.github.io/nyc-eats/data/restaurants.json"
 THRESHOLD = 0.80
@@ -86,7 +86,7 @@ def match(name: str, address: str, index: dict) -> tuple[dict | None, str]:
     r = same[0]
     return {"place_id": r["id"], "lat": r.get("lat"), "lng": r.get("lng"), "google_name": r["name"],
             "place_match": f"trusted: NYC Eats, same building and ZIP, name {name_similarity(name, r['name']):.2f} "
-                           f"({date.today().isoformat()})"}, "matched"
+                           f"({new_york_today().isoformat()})"}, "matched"
 
 
 def _read(source: str) -> list[dict]:

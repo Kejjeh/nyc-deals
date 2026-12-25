@@ -1,1 +1,2 @@
 pytest
+tzdata; sys_platform == "win32"  # New York and Pacific dates: Windows has no time zone database
